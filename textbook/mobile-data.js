@@ -50862,72 +50862,206 @@ const MOBILE_ITEMS = [
         ]
       },
       {
-        "title": "縦列駐車の駐車範囲への収め方",
-        "ja": [
-          {"label":"説明","text":"入りやすい角度になったら、ハンドルを戻してまっすぐ後退します。車の右後部が駐車範囲に差しかかるあたりでハンドルを右に回し、左前部の安全を確かめ、車体が駐車範囲に収まるように後退します。"},
-          {"label":"教官ワンポイント","text":"右後部の位置をよく確認し、ハンドルを急に回さず、ゆっくり操作します。"},
-          {"label":"検定ポイント","text":"車体と駐車範囲の左右の間隔を確認しながら、安全に駐車できることが大切です。"},
-          {"label":"よくある失敗","text":"ハンドルを回す時期が早すぎたり遅すぎたりして、車体が駐車範囲からずれることがあります。"},
-          {"label":"覚えておきたいこと","text":"右後部だけでなく、車体の前部が外側に振れる動きにも注意します。"},
-          {"label":"教習で使う一言","text":"右後部の位置を確認しながら、ゆっくりハンドルを右に回してください。"}
-        ],
-        "vi": [
-          {"label":"Giải thích","text":"Khi đã có góc thuận lợi để lùi vào, hãy trả vô lăng về thẳng và lùi thẳng. Khi phần sau bên phải của xe bắt đầu đi vào phạm vi đỗ xe, hãy xoay vô lăng sang phải, kiểm tra an toàn phía trước bên trái và tiếp tục lùi để đưa xe vào đúng phạm vi đỗ."},
-          {"label":"Lời khuyên của giáo viên","text":"Quan sát kỹ vị trí phía sau bên phải của xe và thao tác từ từ, không xoay vô lăng đột ngột."},
-          {"label":"Điểm kiểm tra","text":"Điều quan trọng là đỗ xe an toàn trong khi kiểm tra khoảng cách ở cả hai bên xe với phạm vi đỗ."},
-          {"label":"Lỗi thường gặp","text":"Xoay vô lăng quá sớm hoặc quá muộn khiến xe bị lệch khỏi phạm vi đỗ."},
-          {"label":"Điểm cần nhớ","text":"Không chỉ chú ý phần sau bên phải mà còn phải chú ý phần đầu xe văng ra phía ngoài."},
-          {"label":"Câu nói dùng khi dạy lái","text":"Hãy quan sát vị trí phía sau bên phải và từ từ xoay vô lăng sang phải."}
-        ],
-        "en": [
-          {"label":"Explanation","text":"When you have a suitable angle for entering the space, straighten the steering wheel and reverse straight back. When the right rear of the vehicle begins to reach the parking area, turn the steering wheel to the right, check that the front left side is clear, and continue reversing until the vehicle is within the parking area."},
-          {"label":"Instructor tip","text":"Watch the position of the right rear of the vehicle carefully, and turn the steering wheel slowly without making sudden movements."},
-          {"label":"Test point","text":"It is important to park safely while checking the clearance on both sides of the vehicle within the parking area."},
-          {"label":"Common mistake","text":"Turning the steering wheel too early or too late can cause the vehicle to move out of the parking area."},
-          {"label":"Key point to remember","text":"Watch not only the right rear of the vehicle but also the front end as it swings outward."},
-          {"label":"Useful instruction phrase","text":"Watch the right rear of the vehicle and slowly turn the steering wheel to the right."}
-        ],
-        "zh": [
-          {"label":"说明","text":"当车辆达到容易驶入的角度时，将方向盘回正并直线倒车。当车辆右后部接近停车范围时，向右转动方向盘，确认左前部安全后，继续倒车，使车辆停入停车范围内。"},
-          {"label":"教练提示","text":"仔细观察车辆右后部的位置，不要突然转动方向盘，要缓慢操作。"},
-          {"label":"考试重点","text":"倒车时要确认车辆与停车范围左右两侧的间距，确保安全停车。"},
-          {"label":"常见错误","text":"方向盘转动过早或过晚，可能导致车辆偏离停车范围。"},
-          {"label":"需要记住的事","text":"不仅要注意右后部，还要注意车头向外侧摆动的情况。"},
-          {"label":"教习中常用一句话","text":"确认车辆右后部的位置，然后慢慢向右转动方向盘。"}
-        ],
-        "pt": [
-          {"label":"Explicação","text":"Quando o veículo estiver em um ângulo adequado para entrar na vaga, endireite o volante e dê marcha à ré em linha reta. Quando a parte traseira direita do veículo começar a alcançar a área de estacionamento, vire o volante para a direita, verifique se a parte dianteira esquerda está livre e continue dando marcha à ré até posicionar o veículo dentro da vaga."},
-          {"label":"Dica do instrutor","text":"Observe atentamente a posição da parte traseira direita do veículo e gire o volante devagar, sem movimentos bruscos."},
-          {"label":"Ponto do exame","text":"É importante estacionar com segurança, verificando a distância entre os dois lados do veículo e os limites da vaga."},
-          {"label":"Erro comum","text":"Virar o volante muito cedo ou muito tarde pode fazer com que o veículo saia da área de estacionamento."},
-          {"label":"Ponto para lembrar","text":"Preste atenção não apenas à parte traseira direita, mas também ao movimento da dianteira do veículo para fora."},
-          {"label":"Frase útil na instrução","text":"Observe a posição da parte traseira direita e vire o volante lentamente para a direita."}
-        ],
-        "id": [
-          {"label":"Penjelasan","text":"Setelah mendapatkan sudut yang sesuai untuk masuk, luruskan setir dan mundur lurus. Saat bagian belakang kanan kendaraan mulai mencapai area parkir, putar setir ke kanan, pastikan bagian depan kiri aman, lalu terus mundur hingga kendaraan berada di dalam area parkir."},
-          {"label":"Poin instruktur","text":"Perhatikan posisi bagian belakang kanan kendaraan dengan saksama dan putar setir perlahan, jangan secara tiba-tiba."},
-          {"label":"Poin ujian","text":"Penting untuk parkir dengan aman sambil memeriksa jarak antara kedua sisi kendaraan dan batas area parkir."},
-          {"label":"Kesalahan umum","text":"Memutar setir terlalu cepat atau terlalu lambat dapat menyebabkan kendaraan keluar dari area parkir."},
-          {"label":"Hal yang perlu diingat","text":"Perhatikan bukan hanya bagian belakang kanan, tetapi juga bagian depan kendaraan yang bergerak ke arah luar."},
-          {"label":"Ungkapan saat pelajaran","text":"Perhatikan posisi bagian belakang kanan kendaraan, lalu putar setir perlahan ke kanan."}
-        ],
-        "ne": [
-          {"label":"व्याख्या","text":"गाडी पार्किङ क्षेत्रमा सजिलै पस्न सक्ने कोणमा पुगेपछि स्टेयरिङ सिधा पारेर सीधा पछाडि जानुहोस्। गाडीको दायाँ पछाडिको भाग पार्किङ क्षेत्रको नजिक पुगेपछि स्टेयरिङ दायाँ घुमाउनुहोस्, बायाँ अगाडिको भाग सुरक्षित छ कि छैन जाँच गर्नुहोस् र गाडी पार्किङ क्षेत्रमा पर्ने गरी पछाडि जानुहोस्।"},
-          {"label":"प्रशिक्षकको सुझाव","text":"गाडीको दायाँ पछाडिको भागको स्थान राम्ररी हेर्नुहोस् र स्टेयरिङ अचानक नघुमाई बिस्तारै चलाउनुहोस्।"},
-          {"label":"परीक्षण बुँदा","text":"पार्किङ क्षेत्रको दायाँ र बायाँ दूरी जाँच गर्दै सुरक्षित रूपमा पार्क गर्न सक्नु महत्त्वपूर्ण छ।"},
-          {"label":"सामान्य गल्तीहरू","text":"स्टेयरिङ धेरै चाँडो वा ढिलो घुमाउँदा गाडी पार्किङ क्षेत्रबाट बाहिर सर्न सक्छ।"},
-          {"label":"याद राख्नुपर्ने कुरा","text":"दायाँ पछाडिको भाग मात्र होइन, गाडीको अगाडिको भाग बाहिरतिर घुम्ने चालमा पनि ध्यान दिनुहोस्।"},
-          {"label":"प्रशिक्षणमा प्रयोग हुने वाक्य","text":"दायाँ पछाडिको भागको स्थान हेर्दै स्टेयरिङ बिस्तारै दायाँ घुमाउनुहोस्।"}
-        ],
-        "my": [
-          {"label":"ရှင်းလင်းချက်","text":"ကားရပ်ရန် လွယ်ကူသော ထောင့်အနေအထားရောက်ပါက စတီယာရင်ကို ပြန်တည့်ပြီး နောက်သို့ တည့်တည့်ဆုတ်ပါ။ ကား၏ညာဘက်နောက်ပိုင်းသည် ကားရပ်ရန်နေရာသို့ စတင်ရောက်လာသောအခါ စတီယာရင်ကို ညာဘက်သို့ လှည့်ပါ။ ဘယ်ဘက်ရှေ့ပိုင်း၏ ဘေးကင်းမှုကို စစ်ဆေးပြီး ကားရပ်ရန်နေရာအတွင်း ဝင်အောင် ဆက်လက်နောက်ဆုတ်ပါ။"},
-          {"label":"နည်းပြအကြံပြုချက်","text":"ကား၏ညာဘက်နောက်ပိုင်းတည်နေရာကို သေချာကြည့်ပြီး စတီယာရင်ကို ရုတ်တရက်မလှည့်ဘဲ ဖြည်းဖြည်းချင်း လှည့်ပါ။"},
-          {"label":"စာမေးပွဲအချက်","text":"ကားရပ်ရန်နေရာ၏ ဘယ်ညာအကွာအဝေးကို စစ်ဆေးရင်း ဘေးကင်းစွာ ကားရပ်နိုင်ရန် အရေးကြီးပါသည်။"},
-          {"label":"အဖြစ်များသောအမှားများ","text":"စတီယာရင်ကို စောလွန်းစွာ သို့မဟုတ် နောက်ကျလွန်းစွာ လှည့်ပါက ကားသည် ကားရပ်ရန်နေရာမှ လွဲချော်နိုင်ပါသည်။"},
-          {"label":"မှတ်သားရန်","text":"ညာဘက်နောက်ပိုင်းသာမက ကားရှေ့ပိုင်း အပြင်ဘက်သို့ ရွေ့သွားခြင်းကိုလည်း သတိပြုပါ။"},
-          {"label":"သင်ခန်းစာတွင်သုံးသောစကား","text":"ညာဘက်နောက်ပိုင်း၏ တည်နေရာကို ကြည့်ပြီး စတီယာရင်ကို ညာဘက်သို့ ဖြည်းဖြည်းချင်း လှည့်ပါ။"}
-        ]
-      },
+  "title": "縦列駐車の車体をまっすぐにする",
+  "ja": [
+    {"label":"説明","text":"入りやすい角度になったら、ハンドルを戻して車体をまっすぐに近づけながら後退します。"},
+    {"label":"教官ワンポイント","text":"車体の向きを確認しながら、ハンドルをゆっくり戻しましょう。"},
+    {"label":"検定ポイント","text":"車体の角度を確認し、適切にハンドルを戻せていることが大切です。"},
+    {"label":"よくある失敗","text":"ハンドルを戻すのが遅れ、車体が斜めのまま後退してしまうことがあります。"},
+    {"label":"覚えておきたいこと","text":"後退するときは、車体の角度を確認しながら操作します。"},
+    {"label":"教習で使う一言","text":"ハンドルを戻して、車体をまっすぐにしてください。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Khi xe đã ở góc thuận lợi để lùi vào, hãy trả vô lăng về vị trí thẳng và lùi xe, đồng thời đưa thân xe dần về hướng thẳng."},
+    {"label":"Lời khuyên của giáo viên","text":"Hãy quan sát hướng của xe và từ từ trả vô lăng về vị trí thẳng."},
+    {"label":"Điểm kiểm tra","text":"Điều quan trọng là kiểm tra góc của xe và trả vô lăng đúng cách."},
+    {"label":"Lỗi thường gặp","text":"Nếu trả vô lăng quá muộn, xe có thể tiếp tục lùi trong khi thân xe vẫn còn nghiêng."},
+    {"label":"Điểm cần nhớ","text":"Khi lùi xe, hãy quan sát góc của thân xe trong lúc thao tác."},
+    {"label":"Câu nói dùng khi dạy lái","text":"Hãy trả vô lăng về thẳng và đưa xe về hướng thẳng."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"When the vehicle is at a suitable angle for entering the space, straighten the steering wheel and reverse while gradually bringing the vehicle into a straight position."},
+    {"label":"Instructor tip","text":"Check the direction of the vehicle and slowly straighten the steering wheel."},
+    {"label":"Test point","text":"It is important to check the vehicle's angle and straighten the steering wheel appropriately."},
+    {"label":"Common mistake","text":"If you straighten the steering wheel too late, the vehicle may continue reversing while still at an angle."},
+    {"label":"Key point to remember","text":"While reversing, keep checking the angle of the vehicle."},
+    {"label":"Useful instruction phrase","text":"Straighten the steering wheel and bring the vehicle into a straight position."}
+  ],
+  "zh": [
+    {"label":"说明","text":"当车辆达到容易驶入的角度时，将方向盘回正，倒车的同时逐渐使车身接近笔直的状态。"},
+    {"label":"教练提示","text":"一边确认车身的方向，一边慢慢将方向盘回正。"},
+    {"label":"考试重点","text":"确认车身角度，并适当地将方向盘回正非常重要。"},
+    {"label":"常见错误","text":"如果方向盘回正得太晚，车身可能仍然倾斜着继续倒车。"},
+    {"label":"需要记住的事","text":"倒车时，要一边操作一边确认车身的角度。"},
+    {"label":"教习中常用一句话","text":"请将方向盘回正，让车身摆正。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Quando o veículo estiver em um ângulo adequado para entrar na vaga, endireite o volante e dê marcha à ré, aproximando gradualmente o veículo de uma posição reta."},
+    {"label":"Dica do instrutor","text":"Observe a direção do veículo e endireite o volante lentamente."},
+    {"label":"Ponto do exame","text":"É importante verificar o ângulo do veículo e endireitar o volante corretamente."},
+    {"label":"Erro comum","text":"Se endireitar o volante muito tarde, o veículo poderá continuar dando marcha à ré ainda inclinado."},
+    {"label":"Ponto para lembrar","text":"Ao dar marcha à ré, verifique o ângulo do veículo durante a manobra."},
+    {"label":"Frase útil na instrução","text":"Endireite o volante e deixe o veículo reto."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Setelah kendaraan berada pada sudut yang sesuai untuk masuk, luruskan setir dan mundur sambil secara bertahap meluruskan posisi kendaraan."},
+    {"label":"Poin instruktur","text":"Perhatikan arah kendaraan sambil perlahan meluruskan setir."},
+    {"label":"Poin ujian","text":"Penting untuk memeriksa sudut kendaraan dan meluruskan setir dengan tepat."},
+    {"label":"Kesalahan umum","text":"Jika setir terlambat diluruskan, kendaraan dapat terus mundur dalam posisi miring."},
+    {"label":"Hal yang perlu diingat","text":"Saat mundur, perhatikan sudut posisi kendaraan selama melakukan manuver."},
+    {"label":"Ungkapan saat pelajaran","text":"Luruskan setir dan posisikan kendaraan agar lurus."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"गाडी पार्किङ क्षेत्रमा पस्न उपयुक्त कोणमा पुगेपछि स्टेयरिङ सिधा पार्नुहोस् र गाडीलाई बिस्तारै सीधा बनाउँदै पछाडि जानुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडीको दिशा हेर्दै स्टेयरिङ बिस्तारै सिधा पार्नुहोस्।"},
+    {"label":"परीक्षण बुँदा","text":"गाडीको कोण जाँचेर स्टेयरिङ उचित रूपमा सिधा पार्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्तीहरू","text":"स्टेयरिङ ढिलो सिधा पार्दा गाडी अझै तेर्सो अवस्थामै पछाडि जान सक्छ।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"पछाडि जाँदा गाडीको कोण जाँच्दै चलाउनुहोस्।"},
+    {"label":"प्रशिक्षणमा प्रयोग हुने वाक्य","text":"स्टेयरिङ सिधा पारेर गाडीलाई सीधा बनाउनुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ကားရပ်ရန်နေရာသို့ ဝင်ရန် သင့်တော်သော ထောင့်အနေအထားရောက်ပါက စတီယာရင်ကို ပြန်တည့်ပြီး ကားကို တဖြည်းဖြည်း တည့်မတ်လာအောင် နောက်သို့ဆုတ်ပါ။"},
+    {"label":"နည်းပြအကြံပြုချက်","text":"ကား၏ ဦးတည်ရာကို ကြည့်ရင်း စတီယာရင်ကို ဖြည်းဖြည်းချင်း ပြန်တည့်ပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ကား၏ ထောင့်အနေအထားကို စစ်ဆေးပြီး စတီယာရင်ကို သင့်တော်စွာ ပြန်တည့်နိုင်ရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှားများ","text":"စတီယာရင်ကို ပြန်တည့်ရန် နောက်ကျပါက ကားသည် စောင်းနေသည့်အနေအထားဖြင့် ဆက်လက်နောက်ဆုတ်နိုင်ပါသည်။"},
+    {"label":"မှတ်သားရန်","text":"နောက်သို့ဆုတ်နေစဉ် ကား၏ ထောင့်အနေအထားကို အမြဲစစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင်သုံးသောစကား","text":"စတီယာရင်ကို ပြန်တည့်ပြီး ကားကို တည့်မတ်အောင်လုပ်ပါ။"}
+  ]
+},
+{
+  "title": "縦列駐車で右後部の位置を確認する",
+  "ja": [
+    {"label":"説明","text":"車の右後部が駐車範囲に差しかかるあたりで、ハンドルを右に回します。"},
+    {"label":"教官ワンポイント","text":"右後部の位置をよく確認し、ハンドルを急に回さず、ゆっくり操作しましょう。"},
+    {"label":"検定ポイント","text":"車体と駐車範囲の位置関係を確認しながら操作できることが大切です。"},
+    {"label":"よくある失敗","text":"ハンドルを右に回す時期が早すぎたり、遅すぎたりすることがあります。"},
+    {"label":"覚えておきたいこと","text":"右後部の位置を目安に、ハンドルを回す時期を判断します。"},
+    {"label":"教習で使う一言","text":"右後部の位置を確認して、ハンドルを右に回してください。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Khi phần sau bên phải của xe bắt đầu đến gần phạm vi đỗ xe, hãy xoay vô lăng sang phải."},
+    {"label":"Lời khuyên của giáo viên","text":"Quan sát kỹ vị trí phía sau bên phải của xe và thao tác từ từ, không xoay vô lăng đột ngột."},
+    {"label":"Điểm kiểm tra","text":"Điều quan trọng là có thể thao tác trong khi kiểm tra vị trí tương quan giữa xe và phạm vi đỗ."},
+    {"label":"Lỗi thường gặp","text":"Có thể xoay vô lăng sang phải quá sớm hoặc quá muộn."},
+    {"label":"Điểm cần nhớ","text":"Dựa vào vị trí phía sau bên phải của xe để quyết định thời điểm xoay vô lăng."},
+    {"label":"Câu nói dùng khi dạy lái","text":"Hãy kiểm tra vị trí phía sau bên phải của xe rồi xoay vô lăng sang phải."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"When the right rear of the vehicle reaches the edge of the parking area, turn the steering wheel to the right."},
+    {"label":"Instructor tip","text":"Watch the right rear of the vehicle carefully and turn the steering wheel slowly without sudden movements."},
+    {"label":"Test point","text":"It is important to operate the vehicle while checking its position in relation to the parking area."},
+    {"label":"Common mistake","text":"The steering wheel may be turned to the right too early or too late."},
+    {"label":"Key point to remember","text":"Use the position of the right rear of the vehicle as a guide for deciding when to turn the steering wheel."},
+    {"label":"Useful instruction phrase","text":"Check the position of the right rear of the vehicle, then turn the steering wheel to the right."}
+  ],
+  "zh": [
+    {"label":"说明","text":"当车辆右后部接近停车范围时，将方向盘向右转动。"},
+    {"label":"教练提示","text":"仔细确认车辆右后部的位置，不要突然转动方向盘，要慢慢操作。"},
+    {"label":"考试重点","text":"操作时能够确认车身与停车范围之间的位置关系非常重要。"},
+    {"label":"常见错误","text":"向右转动方向盘的时机可能过早或过晚。"},
+    {"label":"需要记住的事","text":"以车辆右后部的位置为参考，判断转动方向盘的时机。"},
+    {"label":"教习中常用一句话","text":"确认车辆右后部的位置，然后将方向盘向右转动。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Quando a parte traseira direita do veículo se aproximar do limite da vaga, vire o volante para a direita."},
+    {"label":"Dica do instrutor","text":"Observe atentamente a posição da parte traseira direita do veículo e gire o volante devagar, sem movimentos bruscos."},
+    {"label":"Ponto do exame","text":"É importante realizar a manobra verificando a posição do veículo em relação à vaga."},
+    {"label":"Erro comum","text":"O volante pode ser virado para a direita muito cedo ou muito tarde."},
+    {"label":"Ponto para lembrar","text":"Use a posição da parte traseira direita do veículo como referência para decidir quando virar o volante."},
+    {"label":"Frase útil na instrução","text":"Observe a posição da parte traseira direita e vire o volante para a direita."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Saat bagian belakang kanan kendaraan mulai mencapai batas area parkir, putar setir ke kanan."},
+    {"label":"Poin instruktur","text":"Perhatikan posisi bagian belakang kanan kendaraan dengan saksama dan putar setir perlahan, jangan secara tiba-tiba."},
+    {"label":"Poin ujian","text":"Penting untuk melakukan manuver sambil memeriksa posisi kendaraan terhadap area parkir."},
+    {"label":"Kesalahan umum","text":"Setir dapat diputar ke kanan terlalu cepat atau terlalu lambat."},
+    {"label":"Hal yang perlu diingat","text":"Gunakan posisi bagian belakang kanan kendaraan sebagai patokan untuk menentukan kapan harus memutar setir."},
+    {"label":"Ungkapan saat pelajaran","text":"Periksa posisi bagian belakang kanan kendaraan, lalu putar setir ke kanan."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"गाडीको दायाँ पछाडिको भाग पार्किङ क्षेत्रको नजिक पुगेपछि स्टेयरिङ दायाँ घुमाउनुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडीको दायाँ पछाडिको भागको स्थान राम्ररी हेर्नुहोस् र स्टेयरिङ अचानक नघुमाई बिस्तारै चलाउनुहोस्।"},
+    {"label":"परीक्षण बुँदा","text":"गाडी र पार्किङ क्षेत्रको आपसी स्थान जाँच्दै सही तरिकाले चलाउनु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्तीहरू","text":"स्टेयरिङ दायाँ घुमाउने समय धेरै चाँडो वा ढिलो हुन सक्छ।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"स्टेयरिङ घुमाउने समय निर्धारण गर्न गाडीको दायाँ पछाडिको भागको स्थानलाई आधार बनाउनुहोस्।"},
+    {"label":"प्रशिक्षणमा प्रयोग हुने वाक्य","text":"गाडीको दायाँ पछाडिको भागको स्थान जाँचेर स्टेयरिङ दायाँ घुमाउनुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ကား၏ ညာဘက်နောက်ပိုင်းသည် ကားရပ်ရန်နေရာအနီးသို့ ရောက်လာသောအခါ စတီယာရင်ကို ညာဘက်သို့ လှည့်ပါ။"},
+    {"label":"နည်းပြအကြံပြုချက်","text":"ကား၏ ညာဘက်နောက်ပိုင်းတည်နေရာကို သေချာကြည့်ပြီး စတီယာရင်ကို ရုတ်တရက်မလှည့်ဘဲ ဖြည်းဖြည်းချင်း လှည့်ပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ကားနှင့် ကားရပ်ရန်နေရာတို့၏ တည်နေရာဆက်စပ်မှုကို စစ်ဆေးရင်း မောင်းနှင်နိုင်ရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှားများ","text":"စတီယာရင်ကို ညာဘက်သို့ လှည့်သည့်အချိန်သည် စောလွန်းခြင်း သို့မဟုတ် နောက်ကျလွန်းခြင်း ဖြစ်နိုင်ပါသည်။"},
+    {"label":"မှတ်သားရန်","text":"စတီယာရင်လှည့်ရမည့်အချိန်ကို ဆုံးဖြတ်ရန် ကား၏ ညာဘက်နောက်ပိုင်းတည်နေရာကို အခြေခံပါ။"},
+    {"label":"သင်ခန်းစာတွင်သုံးသောစကား","text":"ကား၏ ညာဘက်နောက်ပိုင်းတည်နေရာကို စစ်ဆေးပြီး စတီယာရင်ကို ညာဘက်သို့ လှည့်ပါ။"}
+  ]
+},
+{
+  "title": "縦列駐車で左前部の安全を確認する",
+  "ja": [
+    {"label":"説明","text":"ハンドルを右に回したら、左前部が周囲に接触しないか確認しながら、車体が駐車範囲に収まるように後退します。"},
+    {"label":"教官ワンポイント","text":"右後部だけでなく、ハンドル操作で外側に動く左前部にも注意しましょう。"},
+    {"label":"検定ポイント","text":"車体の前後左右の安全を確認しながら、駐車範囲に収められることが大切です。"},
+    {"label":"よくある失敗","text":"右後部ばかりに注意して、左前部の安全確認を忘れることがあります。"},
+    {"label":"覚えておきたいこと","text":"後退中は車体の後部と前部の両方の動きを確認します。"},
+    {"label":"教習で使う一言","text":"左前部の安全を確認しながら、ゆっくり後退してください。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Sau khi xoay vô lăng sang phải, hãy kiểm tra để phần trước bên trái không va chạm với xung quanh, đồng thời lùi xe để đưa xe vào trong phạm vi đỗ."},
+    {"label":"Lời khuyên của giáo viên","text":"Đừng chỉ chú ý phần sau bên phải; hãy chú ý cả phần trước bên trái đang văng ra ngoài khi xoay vô lăng."},
+    {"label":"Điểm kiểm tra","text":"Điều quan trọng là đưa xe vào đúng phạm vi đỗ trong khi kiểm tra an toàn phía trước, phía sau, bên trái và bên phải."},
+    {"label":"Lỗi thường gặp","text":"Chỉ chú ý phần sau bên phải và quên kiểm tra an toàn phía trước bên trái."},
+    {"label":"Điểm cần nhớ","text":"Khi lùi xe, hãy quan sát chuyển động của cả phần sau và phần trước xe."},
+    {"label":"Câu nói dùng khi dạy lái","text":"Hãy kiểm tra an toàn phía trước bên trái và từ từ lùi xe."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"After turning the steering wheel to the right, check that the front left side will not hit anything nearby, and continue reversing until the vehicle is within the parking area."},
+    {"label":"Instructor tip","text":"Watch not only the right rear of the vehicle but also the front left side, which moves outward when you turn the steering wheel."},
+    {"label":"Test point","text":"It is important to park within the designated area while checking safety around the front, rear, left, and right sides of the vehicle."},
+    {"label":"Common mistake","text":"Focusing only on the right rear and forgetting to check the safety of the front left side."},
+    {"label":"Key point to remember","text":"While reversing, check the movement of both the rear and the front of the vehicle."},
+    {"label":"Useful instruction phrase","text":"Check that the front left side is clear, and reverse slowly."}
+  ],
+  "zh": [
+    {"label":"说明","text":"将方向盘向右转动后，一边确认左前部不会碰到周围物体，一边倒车，使车身进入停车范围。"},
+    {"label":"教练提示","text":"不仅要注意右后部，也要注意转动方向盘时向外侧摆动的左前部。"},
+    {"label":"考试重点","text":"在确认车身前后左右安全的同时，将车辆停入停车范围非常重要。"},
+    {"label":"常见错误","text":"只注意右后部，而忘记确认左前部的安全。"},
+    {"label":"需要记住的事","text":"倒车时，要同时确认车身后部和前部的移动情况。"},
+    {"label":"教习中常用一句话","text":"请确认左前部安全，然后慢慢倒车。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Depois de virar o volante para a direita, verifique se a parte dianteira esquerda não irá tocar em nada ao redor e continue dando marcha à ré até colocar o veículo dentro da vaga."},
+    {"label":"Dica do instrutor","text":"Preste atenção não apenas à parte traseira direita, mas também à parte dianteira esquerda, que se desloca para fora quando o volante é girado."},
+    {"label":"Ponto do exame","text":"É importante estacionar dentro da vaga verificando a segurança à frente, atrás e dos dois lados do veículo."},
+    {"label":"Erro comum","text":"Prestar atenção somente à parte traseira direita e esquecer de verificar a segurança da parte dianteira esquerda."},
+    {"label":"Ponto para lembrar","text":"Ao dar marcha à ré, observe o movimento tanto da parte traseira quanto da dianteira do veículo."},
+    {"label":"Frase útil na instrução","text":"Verifique se a parte dianteira esquerda está livre e dê marcha à ré lentamente."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Setelah memutar setir ke kanan, pastikan bagian depan kiri tidak menyentuh benda di sekitarnya, lalu mundur hingga kendaraan masuk ke area parkir."},
+    {"label":"Poin instruktur","text":"Perhatikan bukan hanya bagian belakang kanan, tetapi juga bagian depan kiri yang bergerak ke arah luar saat setir diputar."},
+    {"label":"Poin ujian","text":"Penting untuk memarkir kendaraan di dalam area parkir sambil memastikan keamanan bagian depan, belakang, kiri, dan kanan kendaraan."},
+    {"label":"Kesalahan umum","text":"Terlalu memperhatikan bagian belakang kanan sehingga lupa memeriksa keamanan bagian depan kiri."},
+    {"label":"Hal yang perlu diingat","text":"Saat mundur, periksa pergerakan bagian belakang dan bagian depan kendaraan."},
+    {"label":"Ungkapan saat pelajaran","text":"Pastikan bagian depan kiri aman, lalu mundurlah perlahan."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"स्टेयरिङ दायाँ घुमाएपछि गाडीको बायाँ अगाडिको भाग वरपरका वस्तुमा ठोक्किँदैन भन्ने जाँच गर्नुहोस् र गाडी पार्किङ क्षेत्रमा पर्ने गरी पछाडि जानुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"दायाँ पछाडिको भाग मात्र होइन, स्टेयरिङ घुमाउँदा बाहिरतिर सर्ने बायाँ अगाडिको भागमा पनि ध्यान दिनुहोस्।"},
+    {"label":"परीक्षण बुँदा","text":"गाडीको अगाडि, पछाडि, दायाँ र बायाँको सुरक्षा जाँच्दै पार्किङ क्षेत्रमा राख्न सक्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्तीहरू","text":"दायाँ पछाडिको भागमा मात्र ध्यान दिएर बायाँ अगाडिको भागको सुरक्षा जाँच गर्न बिर्सनु।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"पछाडि जाँदा गाडीको पछाडिको भाग र अगाडिको भाग दुवैको चाल जाँच्नुहोस्।"},
+    {"label":"प्रशिक्षणमा प्रयोग हुने वाक्य","text":"बायाँ अगाडिको भाग सुरक्षित छ कि छैन जाँचेर बिस्तारै पछाडि जानुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"စတီယာရင်ကို ညာဘက်သို့ လှည့်ပြီးနောက် ဘယ်ဘက်ရှေ့ပိုင်းသည် ပတ်ဝန်းကျင်ရှိ အရာများနှင့် မတိုက်မိကြောင်း စစ်ဆေးရင်း ကားရပ်ရန်နေရာအတွင်း ဝင်အောင် နောက်သို့ဆုတ်ပါ။"},
+    {"label":"နည်းပြအကြံပြုချက်","text":"ညာဘက်နောက်ပိုင်းကိုသာမက စတီယာရင်လှည့်သောအခါ အပြင်ဘက်သို့ ရွေ့သွားသည့် ဘယ်ဘက်ရှေ့ပိုင်းကိုလည်း သတိပြုပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ကား၏ ရှေ့၊ နောက်၊ ဘယ်နှင့်ညာ ဘေးကင်းမှုကို စစ်ဆေးရင်း ကားရပ်ရန်နေရာအတွင်း ဝင်အောင် ရပ်နိုင်ရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှားများ","text":"ညာဘက်နောက်ပိုင်းကိုသာ အာရုံစိုက်ပြီး ဘယ်ဘက်ရှေ့ပိုင်း၏ ဘေးကင်းမှုကို စစ်ဆေးရန် မေ့သွားခြင်း။"},
+    {"label":"မှတ်သားရန်","text":"နောက်သို့ဆုတ်နေစဉ် ကား၏ နောက်ပိုင်းနှင့် ရှေ့ပိုင်း နှစ်ခုစလုံး၏ ရွေ့လျားမှုကို စစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင်သုံးသောစကား","text":"ဘယ်ဘက်ရှေ့ပိုင်း ဘေးကင်းကြောင်း စစ်ဆေးပြီး ဖြည်းဖြည်းချင်း နောက်သို့ဆုတ်ပါ။"}
+  ]
+},
       {
         "title": "縦列駐車の修正",
         "ja": [
