@@ -50439,6 +50439,74 @@ const MOBILE_ITEMS = [
           }
         ]
       },
+      
+{
+  "title": "縦列駐車の周囲の安全確認",
+  "ja": [
+    {"label":"説明","text":"縦列駐車を始める前に、車の後方・左右・前方の安全を確認します。駐車車両や周囲の障害物だけでなく、歩行者や自転車が近づいていないかも確認しましょう。"},
+    {"label":"教官ワンポイント","text":"ミラーだけでなく、目視でも周囲を確認しましょう。特に車の後方や左右の死角に注意してください。"},
+    {"label":"検定ポイント","text":"後退を始める前に、後方や側方の安全を確実に確認することが大切です。"},
+    {"label":"よくある失敗","text":"後方だけを確認して、車の前方や左右の安全確認が不十分になることがあります。"},
+    {"label":"覚えておきたいこと","text":"車を動かす前だけでなく、後退中も周囲の状況は変化します。必要に応じて停止し、安全を確認しましょう。"},
+    {"label":"教習で使う一言","text":"後ろだけでなく、左右と前方の安全も確認してから後退しましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Trước khi đỗ xe song song, hãy kiểm tra an toàn phía sau, hai bên và phía trước xe. Không chỉ chú ý đến xe đang đỗ và chướng ngại vật mà còn phải kiểm tra người đi bộ và xe đạp có đang đến gần hay không."},
+    {"label":"Mẹo của giáo viên","text":"Hãy kiểm tra xung quanh không chỉ bằng gương mà còn bằng cách quan sát trực tiếp. Đặc biệt chú ý các điểm mù phía sau và hai bên xe."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là phải kiểm tra kỹ an toàn phía sau và hai bên trước khi bắt đầu lùi xe."},
+    {"label":"Lỗi thường gặp","text":"Có trường hợp chỉ kiểm tra phía sau mà chưa kiểm tra đầy đủ an toàn phía trước và hai bên xe."},
+    {"label":"Điều cần ghi nhớ","text":"Không chỉ trước khi xe di chuyển mà cả trong khi lùi, tình hình xung quanh cũng có thể thay đổi. Khi cần, hãy dừng xe và kiểm tra an toàn."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy kiểm tra an toàn phía sau, hai bên và phía trước trước khi lùi xe."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"Before parallel parking, check the safety of the area behind, beside, and in front of the vehicle. Check not only parked vehicles and obstacles but also approaching pedestrians and bicycles."},
+    {"label":"Instructor's tip","text":"Check your surroundings using both mirrors and direct visual checks. Pay particular attention to blind spots behind and beside the vehicle."},
+    {"label":"Test point","text":"It is important to carefully check behind and beside the vehicle before starting to reverse."},
+    {"label":"Common mistake","text":"A common mistake is checking only behind the vehicle and failing to check the front and sides sufficiently."},
+    {"label":"Remember","text":"The surroundings can change not only before moving but also while reversing. Stop and check again whenever necessary."},
+    {"label":"Useful phrase in a lesson","text":"Check behind, beside, and in front of the vehicle before reversing."}
+  ],
+  "zh": [
+    {"label":"说明","text":"开始侧方停车前，要确认车辆后方、左右两侧和前方的安全。不仅要注意停放的车辆和障碍物，还要确认是否有行人或自行车接近。"},
+    {"label":"教练提示","text":"不要只通过后视镜确认，还要直接转头观察周围。特别注意车辆后方和左右两侧的盲区。"},
+    {"label":"考试要点","text":"开始倒车前，必须仔细确认车辆后方和侧面的安全。"},
+    {"label":"常见错误","text":"有时只确认后方，却没有充分确认车辆前方和左右两侧的安全。"},
+    {"label":"需要记住的事项","text":"不仅在车辆移动前，倒车过程中周围情况也可能发生变化。必要时停车，再次确认安全。"},
+    {"label":"教习时使用的一句话","text":"倒车前，请确认车辆后方、左右两侧和前方的安全。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Antes de estacionar em paralelo, verifique a segurança atrás, dos lados e à frente do veículo. Observe não apenas os veículos estacionados e os obstáculos, mas também se há pedestres ou bicicletas se aproximando."},
+    {"label":"Dica do instrutor","text":"Verifique ao redor usando os espelhos e também olhando diretamente. Preste atenção especial aos pontos cegos atrás e nas laterais do veículo."},
+    {"label":"Ponto importante do exame","text":"É importante verificar cuidadosamente a segurança atrás e ao lado do veículo antes de começar a dar marcha à ré."},
+    {"label":"Erro comum","text":"Um erro comum é verificar apenas atrás do veículo e não observar suficientemente a frente e as laterais."},
+    {"label":"O que lembrar","text":"A situação ao redor pode mudar não apenas antes de movimentar o veículo, mas também durante a marcha à ré. Se necessário, pare e verifique novamente."},
+    {"label":"Frase usada na aula","text":"Antes de dar marcha à ré, verifique a segurança atrás, dos lados e à frente do veículo."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Sebelum parkir paralel, periksa keamanan di belakang, kedua sisi, dan depan kendaraan. Perhatikan bukan hanya kendaraan yang parkir dan penghalang, tetapi juga pejalan kaki dan sepeda yang mendekat."},
+    {"label":"Tips instruktur","text":"Periksa keadaan sekitar menggunakan kaca spion dan juga dengan melihat langsung. Berikan perhatian khusus pada titik buta di belakang dan kedua sisi kendaraan."},
+    {"label":"Poin ujian","text":"Penting untuk memastikan keamanan di belakang dan samping kendaraan sebelum mulai mundur."},
+    {"label":"Kesalahan umum","text":"Kesalahan yang sering terjadi adalah hanya memeriksa bagian belakang dan kurang memastikan keamanan bagian depan serta kedua sisi kendaraan."},
+    {"label":"Hal yang perlu diingat","text":"Keadaan sekitar dapat berubah bukan hanya sebelum kendaraan bergerak, tetapi juga saat mundur. Jika perlu, hentikan kendaraan dan periksa kembali keamanannya."},
+    {"label":"Kalimat untuk pelajaran","text":"Sebelum mundur, periksa keamanan di belakang, kedua sisi, dan depan kendaraan."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"समानान्तर पार्किङ सुरु गर्नुअघि गाडीको पछाडि, दुवै छेउ र अगाडिको सुरक्षा जाँच गर्नुहोस्। पार्किङ गरिएका गाडी र अवरोध मात्र होइन, पैदलयात्री वा साइकल नजिक आइरहेका छन् कि छैनन् भन्ने पनि हेर्नुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"ऐना हेरेर मात्र होइन, टाउको घुमाएर प्रत्यक्ष रूपमा पनि वरिपरि जाँच गर्नुहोस्। विशेष गरी गाडीको पछाडि र दुवै छेउका नदेखिने भागमा ध्यान दिनुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"गाडी पछाडि सार्नुअघि पछाडि र छेउको सुरक्षा राम्रोसँग जाँच गर्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"पछाडि मात्र हेरेर गाडीको अगाडि र दुवै छेउको सुरक्षा पर्याप्त रूपमा जाँच नगर्नु सामान्य गल्ती हो।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"गाडी चलाउनुअघि मात्र होइन, पछाडि सार्ने क्रममा पनि वरिपरिको अवस्था परिवर्तन हुन सक्छ। आवश्यक परे गाडी रोकेर फेरि सुरक्षा जाँच गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"पछाडि सार्नुअघि गाडीको पछाडि, दुवै छेउ र अगाडिको सुरक्षा जाँच गर्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ဘေးတိုက်ပါကင်ထိုးခြင်း မစတင်မီ ကားနောက်ဘက်၊ ဘေးနှစ်ဖက်နှင့် ရှေ့ဘက်တို့၏ ဘေးကင်းမှုကို စစ်ဆေးပါ။ ရပ်ထားသောကားများနှင့် အတားအဆီးများသာမက လမ်းလျှောက်သူများနှင့် စက်ဘီးများ ချဉ်းကပ်လာခြင်းရှိမရှိကိုလည်း စစ်ဆေးပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"နောက်ကြည့်မှန်များဖြင့်သာ မစစ်ဆေးဘဲ ကိုယ်တိုင်လှည့်ကြည့်ပြီး ပတ်ဝန်းကျင်ကို စစ်ဆေးပါ။ အထူးသဖြင့် ကားနောက်ဘက်နှင့် ဘေးနှစ်ဖက်ရှိ မမြင်ရသောနေရာများကို သတိထားပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ကားကို နောက်ဆုတ်မောင်းနှင်မစတင်မီ နောက်ဘက်နှင့် ဘေးဘက်တို့၏ ဘေးကင်းမှုကို သေချာစစ်ဆေးရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"နောက်ဘက်ကိုသာ စစ်ဆေးပြီး ကားရှေ့ဘက်နှင့် ဘေးနှစ်ဖက်၏ ဘေးကင်းမှုကို လုံလောက်စွာ မစစ်ဆေးခြင်းသည် အဖြစ်များသောအမှားဖြစ်သည်။"},
+    {"label":"မှတ်သားရန်","text":"ကားမရွေ့မီသာမက နောက်ဆုတ်နေစဉ်တွင်လည်း ပတ်ဝန်းကျင်အခြေအနေ ပြောင်းလဲနိုင်သည်။ လိုအပ်ပါက ကားကိုရပ်ပြီး ဘေးကင်းမှုကို ထပ်မံစစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"နောက်ဆုတ်မောင်းနှင်မီ ကားနောက်ဘက်၊ ဘေးနှစ်ဖက်နှင့် ရှေ့ဘက်တို့၏ ဘေးကင်းမှုကို စစ်ဆေးပါ။"}
+  ]
+},
       {
         "title": "縦列駐車の開始位置",
         "ja": [
@@ -50651,7 +50719,74 @@ const MOBILE_ITEMS = [
         ]
       },
       {
-        "title": "縦列駐車の後退と切り返し",
+  "title": "後退開始時の操作",
+  "ja": [
+    {"label":"説明","text":"後退を始める前に、後方と周囲の安全を確認します。ブレーキを確実に操作し、後退ギアに入れたことを確認してから、クリープ現象を利用してゆっくり後退を始めます。"},
+    {"label":"教官ワンポイント","text":"最初からアクセルを強く踏まず、ブレーキで速度を調整しながらゆっくり動かしましょう。"},
+    {"label":"検定ポイント","text":"後退を始める前の安全確認と、低速で安定した操作が大切です。"},
+    {"label":"よくある失敗","text":"後退ギアに入れたことだけに気を取られ、周囲の安全確認が不十分になることがあります。"},
+    {"label":"覚えておきたいこと","text":"後退中は速度を抑え、少しでも危険を感じたらすぐに停止して安全を確認しましょう。"},
+    {"label":"教習で使う一言","text":"後退する前に安全を確認し、ブレーキで速度を調整しながらゆっくり下がりましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Trước khi bắt đầu lùi xe, hãy kiểm tra an toàn phía sau và xung quanh. Điều khiển phanh chắc chắn, xác nhận đã vào số lùi rồi bắt đầu lùi chậm bằng cách tận dụng hiện tượng xe tự bò."},
+    {"label":"Mẹo của giáo viên","text":"Đừng nhấn ga mạnh ngay từ đầu. Hãy di chuyển chậm và điều chỉnh tốc độ bằng phanh."},
+    {"label":"Điểm cần chú ý khi thi","text":"Việc kiểm tra an toàn trước khi lùi và thao tác ổn định ở tốc độ thấp rất quan trọng."},
+    {"label":"Lỗi thường gặp","text":"Người lái đôi khi chỉ chú ý đến việc vào số lùi mà kiểm tra an toàn xung quanh chưa đầy đủ."},
+    {"label":"Điều cần ghi nhớ","text":"Khi lùi xe, hãy giữ tốc độ thấp. Nếu cảm thấy có nguy hiểm dù chỉ một chút, hãy dừng xe ngay và kiểm tra an toàn."},
+    {"label":"Câu nói dùng trong giờ học","text":"Trước khi lùi, hãy kiểm tra an toàn và lùi chậm, điều chỉnh tốc độ bằng phanh."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"Before reversing, check the safety behind and around the vehicle. Operate the brake carefully, confirm that reverse gear is engaged, and begin reversing slowly using the vehicle's creep movement."},
+    {"label":"Instructor's tip","text":"Do not press the accelerator hard at the beginning. Move slowly and control the speed with the brake."},
+    {"label":"Test point","text":"Checking safety before reversing and maintaining steady control at low speed are important."},
+    {"label":"Common mistake","text":"A common mistake is focusing only on selecting reverse gear and not checking the surroundings sufficiently."},
+    {"label":"Remember","text":"Keep your speed low while reversing. If you sense any danger, stop immediately and check that it is safe."},
+    {"label":"Useful phrase in a lesson","text":"Check your surroundings before reversing, and move slowly while controlling the speed with the brake."}
+  ],
+  "zh": [
+    {"label":"说明","text":"开始倒车前，要确认后方及周围的安全。正确操作制动踏板，确认挂入倒挡后，利用车辆的蠕动现象缓慢开始倒车。"},
+    {"label":"教练提示","text":"不要一开始就用力踩油门。应缓慢移动，并通过制动踏板控制车速。"},
+    {"label":"考试要点","text":"倒车前的安全确认，以及低速、平稳的操作非常重要。"},
+    {"label":"常见错误","text":"有时只顾着挂入倒挡，却没有充分确认周围的安全。"},
+    {"label":"需要记住的事项","text":"倒车时要保持低速。如果感觉到任何危险，应立即停车并重新确认安全。"},
+    {"label":"教习时使用的一句话","text":"倒车前先确认安全，并通过制动踏板控制速度，慢慢倒车。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Antes de começar a dar marcha à ré, verifique a segurança atrás e ao redor do veículo. Acione o freio corretamente, confirme que a marcha à ré está engatada e comece a recuar lentamente, aproveitando o movimento natural do veículo em baixa velocidade."},
+    {"label":"Dica do instrutor","text":"Não pressione o acelerador com força logo no início. Movimente-se devagar e controle a velocidade com o freio."},
+    {"label":"Ponto importante do exame","text":"É importante verificar a segurança antes de dar marcha à ré e manter o controle do veículo em baixa velocidade."},
+    {"label":"Erro comum","text":"Um erro comum é concentrar-se apenas em engatar a marcha à ré e não verificar suficientemente a segurança ao redor."},
+    {"label":"O que lembrar","text":"Mantenha a velocidade baixa durante a marcha à ré. Se perceber qualquer perigo, pare imediatamente e verifique a segurança."},
+    {"label":"Frase usada na aula","text":"Antes de dar marcha à ré, verifique a segurança e recue devagar, controlando a velocidade com o freio."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Sebelum mulai mundur, periksa keamanan di belakang dan sekitar kendaraan. Operasikan rem dengan benar, pastikan gigi mundur sudah masuk, lalu mulai mundur perlahan dengan memanfaatkan gerakan merayap kendaraan."},
+    {"label":"Tips instruktur","text":"Jangan langsung menekan pedal gas dengan kuat. Bergeraklah perlahan dan atur kecepatan menggunakan rem."},
+    {"label":"Poin ujian","text":"Pemeriksaan keamanan sebelum mundur dan pengendalian kendaraan yang stabil pada kecepatan rendah sangat penting."},
+    {"label":"Kesalahan umum","text":"Kesalahan yang sering terjadi adalah terlalu fokus memasukkan gigi mundur sehingga pemeriksaan keamanan sekitar tidak dilakukan dengan cukup baik."},
+    {"label":"Hal yang perlu diingat","text":"Pertahankan kecepatan rendah saat mundur. Jika merasakan bahaya sekecil apa pun, segera berhenti dan periksa kembali keamanan."},
+    {"label":"Kalimat untuk pelajaran","text":"Sebelum mundur, periksa keamanan dan bergeraklah perlahan sambil mengatur kecepatan dengan rem."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"पछाडि सार्न सुरु गर्नुअघि पछाडि र वरिपरिको सुरक्षा जाँच गर्नुहोस्। ब्रेक सही तरिकाले चलाउनुहोस्, रिभर्स गियर लागेको पुष्टि गर्नुहोस् र गाडीको क्रिप चाल प्रयोग गरेर बिस्तारै पछाडि सार्न सुरु गर्नुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"सुरुमै एक्सेलेरेटर धेरै नथिच्नुहोस्। बिस्तारै चलाउनुहोस् र ब्रेक प्रयोग गरेर गति नियन्त्रण गर्नुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"पछाडि सार्नुअघि सुरक्षा जाँच गर्नु र कम गतिमा स्थिर रूपमा गाडी नियन्त्रण गर्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"रिभर्स गियर लगाउनमा मात्र ध्यान दिँदा वरिपरिको सुरक्षा पर्याप्त रूपमा जाँच नगर्नु सामान्य गल्ती हो।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"पछाडि सार्दा गति कम राख्नुहोस्। कुनै खतरा महसुस भएमा तुरुन्त गाडी रोकेर सुरक्षा जाँच गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"पछाडि सार्नुअघि सुरक्षा जाँच गर्नुहोस् र ब्रेकले गति नियन्त्रण गर्दै बिस्तारै पछाडि जानुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"နောက်ဆုတ်မောင်းနှင်မှု မစတင်မီ ကားနောက်ဘက်နှင့် ပတ်ဝန်းကျင်၏ ဘေးကင်းမှုကို စစ်ဆေးပါ။ ဘရိတ်ကို မှန်ကန်စွာအသုံးပြုပြီး နောက်ဆုတ်ဂီယာ ထည့်ထားကြောင်း အတည်ပြုပြီးမှ ကား၏ ဖြည်းဖြည်းရွေ့လျားမှုကို အသုံးပြုကာ နောက်ဆုတ်ပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"အစကတည်းက အရှိန်မြှင့်စက်ကို ပြင်းပြင်းမနင်းပါနှင့်။ ဖြည်းဖြည်းရွေ့လျားပြီး ဘရိတ်ဖြင့် အမြန်နှုန်းကို ထိန်းချုပ်ပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"နောက်ဆုတ်မောင်းနှင်မီ ဘေးကင်းမှုကို စစ်ဆေးခြင်းနှင့် အရှိန်နည်းနည်းဖြင့် တည်ငြိမ်စွာ မောင်းနှင်ခြင်းသည် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"နောက်ဆုတ်ဂီယာ ထည့်ရန်ကိုသာ အာရုံစိုက်ပြီး ပတ်ဝန်းကျင်၏ ဘေးကင်းမှုကို လုံလောက်စွာ မစစ်ဆေးခြင်းသည် အဖြစ်များသောအမှားဖြစ်သည်။"},
+    {"label":"မှတ်သားရန်","text":"နောက်ဆုတ်နေစဉ် အမြန်နှုန်းကို နိမ့်နိမ့်ထားပါ။ အန္တရာယ်တစ်စုံတစ်ရာ ခံစားရပါက ချက်ချင်းရပ်ပြီး ဘေးကင်းမှုကို ထပ်မံစစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"နောက်ဆုတ်မောင်းနှင်မီ ဘေးကင်းမှုကို စစ်ဆေးပြီး ဘရိတ်ဖြင့် အမြန်နှုန်းကို ထိန်းချုပ်ကာ ဖြည်းဖြည်းနောက်ဆုတ်ပါ။"}
+  ]
+},
+      {
+        "title": "縦列駐車の後退",
         "ja": [
           {
             "label": "説明",
@@ -50862,6 +50997,141 @@ const MOBILE_ITEMS = [
         ]
       },
       {
+  "title": "ハンドルを左に切るタイミング",
+  "ja": [
+    {"label":"説明","text":"縦列駐車では、後退しながら車体後部を駐車スペースに入れていきます。ハンドルを左に切るタイミングは、周囲の安全と車体の位置関係を確認しながら判断します。"},
+    {"label":"教官ワンポイント","text":"ハンドルを切る前に、駐車車両との間隔と車体後部の位置を確認しましょう。"},
+    {"label":"検定ポイント","text":"車体の動きをよく見ながら、周囲との間隔を保って適切にハンドル操作を行うことが大切です。"},
+    {"label":"よくある失敗","text":"目印だけに頼ってハンドルを切り、車体後部が駐車車両に近づきすぎることがあります。"},
+    {"label":"覚えておきたいこと","text":"ハンドルを切る位置やタイミングは車両や駐車スペースによって異なります。教官の説明する目安を確認し、車体の動きを見ながら操作しましょう。"},
+    {"label":"教習で使う一言","text":"車体後部と駐車車両との間隔を確認してから、ハンドルを左に切りましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Khi đỗ xe song song, vừa lùi vừa đưa phần đuôi xe vào chỗ đỗ. Hãy quyết định thời điểm đánh lái sang trái bằng cách kiểm tra an toàn xung quanh và vị trí của xe."},
+    {"label":"Mẹo của giáo viên","text":"Trước khi đánh lái, hãy kiểm tra khoảng cách với xe đang đỗ và vị trí phần đuôi xe."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là quan sát chuyển động của xe và đánh lái phù hợp trong khi giữ khoảng cách an toàn với xung quanh."},
+    {"label":"Lỗi thường gặp","text":"Chỉ dựa vào dấu mốc để đánh lái, khiến phần đuôi xe tiến quá gần xe đang đỗ."},
+    {"label":"Điều cần ghi nhớ","text":"Vị trí và thời điểm đánh lái khác nhau tùy theo loại xe và chỗ đỗ. Hãy xác nhận mốc tham khảo do giáo viên hướng dẫn và quan sát chuyển động của xe khi thao tác."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy kiểm tra khoảng cách giữa đuôi xe và xe đang đỗ rồi mới đánh lái sang trái."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"When parallel parking, reverse while guiding the rear of the vehicle into the parking space. Decide when to turn the steering wheel left by checking the surroundings and the vehicle's position."},
+    {"label":"Instructor's tip","text":"Before turning the steering wheel, check the distance from the parked vehicle and the position of your vehicle's rear."},
+    {"label":"Test point","text":"It is important to watch how the vehicle moves and steer appropriately while maintaining a safe distance from surrounding objects."},
+    {"label":"Common mistake","text":"Relying only on a reference point when steering can cause the rear of the vehicle to get too close to the parked vehicle."},
+    {"label":"Remember","text":"The steering position and timing vary depending on the vehicle and parking space. Confirm the reference points explained by your instructor and watch the vehicle's movement as you steer."},
+    {"label":"Useful phrase in a lesson","text":"Check the distance between the rear of your vehicle and the parked vehicle before turning the steering wheel left."}
+  ],
+  "zh": [
+    {"label":"说明","text":"侧方停车时，要一边倒车，一边将车尾驶入停车空间。应根据周围的安全情况和车辆的位置，判断向左打方向盘的时机。"},
+    {"label":"教练提示","text":"打方向盘前，先确认与旁边停放车辆的距离，以及自己车辆后部的位置。"},
+    {"label":"考试要点","text":"要仔细观察车辆的移动，在保持与周围物体安全距离的同时适当地操作方向盘。"},
+    {"label":"常见错误","text":"只依靠某个参照点来打方向盘，可能导致车尾过于接近旁边停放的车辆。"},
+    {"label":"需要记住的事项","text":"打方向盘的位置和时机因车辆和停车空间而异。请确认教练说明的参考位置，并观察车辆的移动情况进行操作。"},
+    {"label":"教习时使用的一句话","text":"先确认车尾与旁边停放车辆之间的距离，再向左打方向盘。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Ao estacionar em paralelo, recue conduzindo a parte traseira do veículo para dentro da vaga. Decida o momento de virar o volante para a esquerda observando a segurança ao redor e a posição do veículo."},
+    {"label":"Dica do instrutor","text":"Antes de virar o volante, verifique a distância em relação ao veículo estacionado e a posição da parte traseira do seu veículo."},
+    {"label":"Ponto importante do exame","text":"É importante observar o movimento do veículo e virar o volante adequadamente, mantendo uma distância segura dos objetos ao redor."},
+    {"label":"Erro comum","text":"Confiar apenas em um ponto de referência para virar o volante pode fazer com que a traseira do veículo se aproxime demais do veículo estacionado."},
+    {"label":"O que lembrar","text":"A posição e o momento de virar o volante variam conforme o veículo e a vaga. Confirme os pontos de referência indicados pelo instrutor e observe o movimento do veículo durante a manobra."},
+    {"label":"Frase usada na aula","text":"Verifique a distância entre a traseira do seu veículo e o veículo estacionado antes de virar o volante para a esquerda."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Saat parkir paralel, mundurkan kendaraan sambil mengarahkan bagian belakang masuk ke ruang parkir. Tentukan waktu memutar setir ke kiri dengan memperhatikan keamanan sekitar dan posisi kendaraan."},
+    {"label":"Tips instruktur","text":"Sebelum memutar setir, periksa jarak dengan kendaraan yang parkir dan posisi bagian belakang kendaraan Anda."},
+    {"label":"Poin ujian","text":"Penting untuk memperhatikan gerakan kendaraan dan memutar setir dengan tepat sambil menjaga jarak aman dari benda di sekitarnya."},
+    {"label":"Kesalahan umum","text":"Hanya mengandalkan titik patokan saat memutar setir dapat menyebabkan bagian belakang kendaraan terlalu dekat dengan kendaraan yang parkir."},
+    {"label":"Hal yang perlu diingat","text":"Posisi dan waktu memutar setir berbeda tergantung kendaraan dan ruang parkir. Pastikan titik patokan yang dijelaskan instruktur dan perhatikan gerakan kendaraan saat melakukan manuver."},
+    {"label":"Kalimat untuk pelajaran","text":"Periksa jarak antara bagian belakang kendaraan Anda dan kendaraan yang parkir sebelum memutar setir ke kiri."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"समानान्तर पार्किङ गर्दा पछाडि सार्दै गाडीको पछाडिको भाग पार्किङ स्थानभित्र लैजानुहोस्। वरिपरिको सुरक्षा र गाडीको अवस्थालाई हेरेर स्टेयरिङ बायाँ घुमाउने समय निर्णय गर्नुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"स्टेयरिङ घुमाउनुअघि पार्किङ गरिएको गाडीसँगको दूरी र आफ्नो गाडीको पछाडिको स्थान जाँच गर्नुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"गाडीको चाल ध्यानपूर्वक हेर्दै वरिपरिका वस्तुसँग सुरक्षित दूरी कायम गरेर उपयुक्त रूपमा स्टेयरिङ चलाउनु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"एउटा संकेतमा मात्र भर परेर स्टेयरिङ घुमाउँदा गाडीको पछाडिको भाग पार्किङ गरिएको गाडीको धेरै नजिक पुग्न सक्छ।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"स्टेयरिङ घुमाउने स्थान र समय गाडी तथा पार्किङ स्थानअनुसार फरक हुन्छ। प्रशिक्षकले बताएको संकेत पुष्टि गर्नुहोस् र गाडीको चाल हेर्दै चलाउनुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"स्टेयरिङ बायाँ घुमाउनुअघि आफ्नो गाडीको पछाडिको भाग र पार्किङ गरिएको गाडीबीचको दूरी जाँच गर्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ဘေးတိုက်ပါကင်ထိုးရာတွင် နောက်ဆုတ်ရင်း ကားနောက်ပိုင်းကို ပါကင်နေရာအတွင်းသို့ ထည့်သွင်းပါ။ ပတ်ဝန်းကျင်၏ ဘေးကင်းမှုနှင့် ကား၏တည်နေရာကို စစ်ဆေးပြီး စတီယာရင်ကို ဘယ်ဘက်သို့ လှည့်မည့်အချိန်ကို ဆုံးဖြတ်ပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"စတီယာရင်မလှည့်မီ ရပ်ထားသောကားနှင့် အကွာအဝေး၊ မိမိကား၏ နောက်ပိုင်းတည်နေရာကို စစ်ဆေးပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ကား၏ရွေ့လျားမှုကို သေချာကြည့်ပြီး ပတ်ဝန်းကျင်ရှိ အရာများနှင့် ဘေးကင်းသောအကွာအဝေးကို ထိန်းထားကာ စတီယာရင်ကို သင့်တော်စွာ လှည့်ရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"အမှတ်အသားတစ်ခုတည်းကိုသာ အားကိုးပြီး စတီယာရင်လှည့်ပါက ကားနောက်ပိုင်းသည် ရပ်ထားသောကားနှင့် အလွန်နီးကပ်သွားနိုင်သည်။"},
+    {"label":"မှတ်သားရန်","text":"စတီယာရင်လှည့်ရမည့်နေရာနှင့် အချိန်သည် ကားအမျိုးအစားနှင့် ပါကင်နေရာပေါ်မူတည်၍ ကွဲပြားနိုင်သည်။ ဆရာရှင်းပြထားသော အမှတ်အသားကို အတည်ပြုပြီး ကား၏ရွေ့လျားမှုကို ကြည့်ကာ မောင်းနှင်ပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"စတီယာရင်ကို ဘယ်ဘက်သို့ မလှည့်မီ မိမိကားနောက်ပိုင်းနှင့် ရပ်ထားသောကားကြားရှိ အကွာအဝေးကို စစ်ဆေးပါ။"}
+  ]
+},
+{
+  "title": "車体の角度の確認",
+  "ja": [
+    {"label":"説明","text":"後退しながら、車体が駐車スペースに入る角度になっているかを確認します。車体後部の入り方と、駐車車両との間隔を見ながら、無理のない角度で進めましょう。"},
+    {"label":"教官ワンポイント","text":"車体の角度だけでなく、左右の間隔や前方の位置も合わせて確認しましょう。"},
+    {"label":"検定ポイント","text":"車体の向きと周囲との間隔を確認しながら、安全に後退することが大切です。"},
+    {"label":"よくある失敗","text":"駐車スペースに入ることだけに集中し、車体の角度や反対側の間隔を確認し忘れることがあります。"},
+    {"label":"覚えておきたいこと","text":"車体の角度が適切でないと、その後の操作が難しくなります。焦らず、必要に応じて停止して位置関係を確認しましょう。"},
+    {"label":"教習で使う一言","text":"車体の角度と左右の間隔を確認しながら、ゆっくり後退しましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Trong khi lùi, hãy kiểm tra xem xe đã ở góc phù hợp để đi vào chỗ đỗ hay chưa. Quan sát cách phần đuôi xe đi vào và khoảng cách với xe đang đỗ để tiếp tục với góc độ phù hợp."},
+    {"label":"Mẹo của giáo viên","text":"Không chỉ kiểm tra góc của xe mà còn phải kiểm tra khoảng cách hai bên và vị trí phía trước."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là vừa kiểm tra hướng của xe và khoảng cách với xung quanh, vừa lùi xe an toàn."},
+    {"label":"Lỗi thường gặp","text":"Chỉ tập trung đưa xe vào chỗ đỗ mà quên kiểm tra góc của xe và khoảng cách ở phía đối diện."},
+    {"label":"Điều cần ghi nhớ","text":"Nếu góc của xe không phù hợp, các thao tác tiếp theo sẽ khó khăn hơn. Đừng vội vàng; khi cần hãy dừng xe và kiểm tra lại vị trí."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy lùi chậm và kiểm tra góc của xe cùng khoảng cách ở hai bên."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"While reversing, check whether the vehicle is at a suitable angle to enter the parking space. Watch how the rear enters and the distance from the parked vehicle, and proceed at a manageable angle."},
+    {"label":"Instructor's tip","text":"Check not only the vehicle's angle but also the spacing on both sides and the position at the front."},
+    {"label":"Test point","text":"It is important to reverse safely while checking the vehicle's direction and its distance from surrounding objects."},
+    {"label":"Common mistake","text":"Focusing only on entering the parking space can cause you to forget to check the vehicle's angle and the clearance on the opposite side."},
+    {"label":"Remember","text":"If the vehicle's angle is unsuitable, the next steps become more difficult. Do not rush; stop and check the position when necessary."},
+    {"label":"Useful phrase in a lesson","text":"Reverse slowly while checking the vehicle's angle and the clearance on both sides."}
+  ],
+  "zh": [
+    {"label":"说明","text":"倒车过程中，要确认车身是否处于适合进入停车空间的角度。观察车尾进入的情况以及与旁边停放车辆的距离，以合适的角度继续倒车。"},
+    {"label":"教练提示","text":"不仅要确认车身角度，还要同时确认左右两侧的间隔和前方的位置。"},
+    {"label":"考试要点","text":"一边确认车身方向和与周围物体的距离，一边安全地倒车非常重要。"},
+    {"label":"常见错误","text":"只顾着把车倒进停车空间，而忘记确认车身角度和另一侧的间隔。"},
+    {"label":"需要记住的事项","text":"如果车身角度不合适，后续操作会变得困难。不要着急，必要时停车确认车辆的位置关系。"},
+    {"label":"教习时使用的一句话","text":"请一边确认车身角度和左右两侧的间隔，一边缓慢倒车。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Durante a marcha à ré, verifique se o veículo está no ângulo adequado para entrar na vaga. Observe como a traseira entra e a distância em relação ao veículo estacionado, avançando com um ângulo adequado."},
+    {"label":"Dica do instrutor","text":"Verifique não apenas o ângulo do veículo, mas também os espaços dos dois lados e a posição dianteira."},
+    {"label":"Ponto importante do exame","text":"É importante dar marcha à ré com segurança, observando a direção do veículo e a distância em relação ao que está ao redor."},
+    {"label":"Erro comum","text":"Concentrar-se apenas em entrar na vaga pode fazer com que você esqueça de verificar o ângulo do veículo e o espaço do lado oposto."},
+    {"label":"O que lembrar","text":"Se o ângulo do veículo não for adequado, as próximas manobras ficarão mais difíceis. Não tenha pressa; pare e verifique a posição quando necessário."},
+    {"label":"Frase usada na aula","text":"Recue devagar, verificando o ângulo do veículo e a distância dos dois lados."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Saat mundur, periksa apakah posisi kendaraan sudah memiliki sudut yang sesuai untuk masuk ke ruang parkir. Perhatikan bagaimana bagian belakang masuk dan jarak dengan kendaraan yang parkir, lalu lanjutkan dengan sudut yang tepat."},
+    {"label":"Tips instruktur","text":"Periksa bukan hanya sudut kendaraan, tetapi juga jarak di kedua sisi dan posisi bagian depan."},
+    {"label":"Poin ujian","text":"Penting untuk mundur dengan aman sambil memperhatikan arah kendaraan dan jaraknya dari benda di sekitar."},
+    {"label":"Kesalahan umum","text":"Terlalu fokus memasukkan kendaraan ke ruang parkir dapat membuat pengemudi lupa memeriksa sudut kendaraan dan jarak di sisi seberangnya."},
+    {"label":"Hal yang perlu diingat","text":"Jika sudut kendaraan tidak tepat, langkah berikutnya akan menjadi lebih sulit. Jangan terburu-buru; jika perlu, berhenti dan periksa kembali posisi kendaraan."},
+    {"label":"Kalimat untuk pelajaran","text":"Mundurlah perlahan sambil memeriksa sudut kendaraan dan jarak di kedua sisi."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"पछाडि सार्दा गाडी पार्किङ स्थानभित्र पस्न उपयुक्त कोणमा छ कि छैन जाँच गर्नुहोस्। गाडीको पछाडिको भाग कसरी भित्र पसिरहेको छ र पार्किङ गरिएको गाडीसँगको दूरी हेर्दै उपयुक्त कोणमा अगाडि बढ्नुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडीको कोण मात्र होइन, दुवै छेउको दूरी र अगाडिको स्थान पनि जाँच गर्नुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"गाडीको दिशा र वरिपरिका वस्तुसँगको दूरी जाँच गर्दै सुरक्षित रूपमा पछाडि सार्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"पार्किङ स्थानभित्र पस्नमा मात्र ध्यान दिँदा गाडीको कोण र विपरीत छेउको दूरी जाँच गर्न बिर्सन सकिन्छ।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"गाडीको कोण उपयुक्त नभएमा त्यसपछिका操作हरू कठिन हुन्छन्। हतार नगर्नुहोस्; आवश्यक परे गाडी रोकेर स्थान जाँच गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"गाडीको कोण र दुवै छेउको दूरी जाँच गर्दै बिस्तारै पछाडि सार्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"နောက်ဆုတ်နေစဉ် ကားသည် ပါကင်နေရာအတွင်း ဝင်ရန် သင့်တော်သော ထောင့်အနေအထားရှိမရှိ စစ်ဆေးပါ။ ကားနောက်ပိုင်း ဝင်ရောက်ပုံနှင့် ရပ်ထားသောကားနှင့် အကွာအဝေးကို ကြည့်ပြီး သင့်တော်သော ထောင့်ဖြင့် ဆက်လက်ရွေ့ပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"ကား၏ထောင့်အနေအထားသာမက ဘေးနှစ်ဖက်ရှိ အကွာအဝေးနှင့် ရှေ့ပိုင်းတည်နေရာကိုလည်း စစ်ဆေးပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ကား၏ဦးတည်ရာနှင့် ပတ်ဝန်းကျင်ရှိ အရာများနှင့် အကွာအဝေးကို စစ်ဆေးရင်း ဘေးကင်းစွာ နောက်ဆုတ်မောင်းနှင်ရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"ပါကင်နေရာအတွင်း ဝင်ရန်ကိုသာ အာရုံစိုက်ပြီး ကား၏ထောင့်အနေအထားနှင့် တစ်ဖက်ခြမ်းရှိ အကွာအဝေးကို စစ်ဆေးရန် မေ့သွားနိုင်သည်။"},
+    {"label":"မှတ်သားရန်","text":"ကား၏ထောင့်အနေအထား မသင့်တော်ပါက နောက်ဆက်တွဲလုပ်ဆောင်မှုများ ပိုမိုခက်ခဲလာနိုင်သည်။ အလျင်မလိုဘဲ လိုအပ်ပါက ကားကိုရပ်ပြီး တည်နေရာကို စစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"ကား၏ထောင့်အနေအထားနှင့် ဘေးနှစ်ဖက်ရှိ အကွာအဝေးကို စစ်ဆေးရင်း ဖြည်းဖြည်းနောက်ဆုတ်ပါ။"}
+  ]
+},
+
+      {
   "title": "縦列駐車の車体をまっすぐにする",
   "ja": [
     {"label":"説明","text":"入りやすい角度になったら、ハンドルを戻して車体をまっすぐに近づけながら後退します。"},
@@ -51062,6 +51332,75 @@ const MOBILE_ITEMS = [
     {"label":"သင်ခန်းစာတွင်သုံးသောစကား","text":"ဘယ်ဘက်ရှေ့ပိုင်း ဘေးကင်းကြောင်း စစ်ဆေးပြီး ဖြည်းဖြည်းချင်း နောက်သို့ဆုတ်ပါ။"}
   ]
 },
+
+{
+  "title": "駐車完了前の位置調整",
+  "ja": [
+    {"label":"説明","text":"駐車スペースに入ったら、車体がまっすぐになっているか、左右の間隔が適切か、前後の位置に余裕があるかを確認します。必要に応じて少しずつ位置を調整しましょう。"},
+    {"label":"教官ワンポイント","text":"車体の向きだけでなく、左右の車との間隔や前後の余裕も確認しましょう。"},
+    {"label":"検定ポイント","text":"駐車位置と車体の向きを確認し、周囲の車両や障害物に接触しないように調整することが大切です。"},
+    {"label":"よくある失敗","text":"駐車スペースに入ったことで安心し、左右の間隔や前後の位置を十分に確認しないことがあります。"},
+    {"label":"覚えておきたいこと","text":"位置を調整するときも、周囲の安全を確認しながら低速で操作します。無理に一度で合わせようとせず、必要なら切り返しましょう。"},
+    {"label":"教習で使う一言","text":"車体の向きと左右・前後の間隔を確認して、必要な分だけ調整しましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Sau khi xe đã vào chỗ đỗ, hãy kiểm tra xem xe đã thẳng chưa, khoảng cách hai bên có phù hợp không và phía trước, phía sau có đủ khoảng trống không. Nếu cần, hãy điều chỉnh vị trí từng chút một."},
+    {"label":"Mẹo của giáo viên","text":"Hãy kiểm tra không chỉ hướng của xe mà còn cả khoảng cách với xe hai bên và khoảng trống phía trước, phía sau."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là kiểm tra vị trí đỗ và hướng xe, sau đó điều chỉnh để không va chạm với xe hoặc chướng ngại vật xung quanh."},
+    {"label":"Lỗi thường gặp","text":"Sau khi xe đã vào chỗ đỗ, người lái có thể yên tâm quá sớm và không kiểm tra kỹ khoảng cách hai bên cũng như vị trí trước, sau."},
+    {"label":"Điều cần ghi nhớ","text":"Khi điều chỉnh vị trí, vẫn phải kiểm tra an toàn xung quanh và thao tác ở tốc độ thấp. Không cần cố gắng chỉnh một lần là xong; nếu cần, hãy tiến lên hoặc lùi lại để điều chỉnh."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy kiểm tra hướng xe và khoảng cách hai bên, phía trước, phía sau rồi điều chỉnh khi cần."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"Once the vehicle is in the parking space, check whether it is straight, whether the side clearances are suitable, and whether there is enough room in front and behind. Adjust the position gradually if necessary."},
+    {"label":"Instructor's tip","text":"Check not only the direction of the vehicle but also the distance from vehicles on both sides and the available space in front and behind."},
+    {"label":"Test point","text":"It is important to check the parking position and the vehicle's direction, and adjust them to avoid contact with nearby vehicles or obstacles."},
+    {"label":"Common mistake","text":"After entering the parking space, drivers may feel relieved and fail to check the side clearances and front and rear positions carefully."},
+    {"label":"Remember","text":"Even when adjusting the position, check the surroundings and move at low speed. Do not try to get it perfect in one movement; make a correction by moving forward or backward if needed."},
+    {"label":"Useful phrase in a lesson","text":"Check the vehicle's direction and the clearances on both sides, front, and rear, then adjust if necessary."}
+  ],
+  "zh": [
+    {"label":"说明","text":"车辆进入停车空间后，要确认车身是否摆正、左右两侧的间隔是否合适，以及前后是否留有足够空间。必要时一点一点地调整位置。"},
+    {"label":"教练提示","text":"不仅要确认车身方向，还要确认与左右两侧车辆的距离，以及前后剩余的空间。"},
+    {"label":"考试要点","text":"确认停车位置和车身方向，并进行调整，避免与周围车辆或障碍物发生接触，这一点非常重要。"},
+    {"label":"常见错误","text":"车辆进入停车空间后就放松下来，没有充分确认左右间隔以及前后位置。"},
+    {"label":"需要记住的事项","text":"调整位置时也要确认周围安全，并以低速操作。不要勉强一次调整到位，必要时可以前进或后退重新调整。"},
+    {"label":"教习时使用的一句话","text":"确认车身方向以及左右、前后的间隔后，再进行必要的调整。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Depois que o veículo entrar na vaga, verifique se está reto, se as distâncias dos dois lados são adequadas e se há espaço suficiente à frente e atrás. Se necessário, ajuste a posição aos poucos."},
+    {"label":"Dica do instrutor","text":"Verifique não apenas a direção do veículo, mas também a distância dos veículos dos dois lados e o espaço disponível à frente e atrás."},
+    {"label":"Ponto importante do exame","text":"É importante verificar a posição de estacionamento e a direção do veículo, ajustando-as para evitar contato com outros veículos ou obstáculos ao redor."},
+    {"label":"Erro comum","text":"Depois de entrar na vaga, o motorista pode relaxar e deixar de verificar cuidadosamente as distâncias laterais e as posições dianteira e traseira."},
+    {"label":"O que lembrar","text":"Mesmo ao ajustar a posição, verifique a segurança ao redor e faça os movimentos em baixa velocidade. Não tente acertar tudo de uma só vez; se necessário, avance ou recue para corrigir."},
+    {"label":"Frase usada na aula","text":"Verifique a direção do veículo e as distâncias dos dois lados, à frente e atrás; depois ajuste se necessário."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Setelah kendaraan masuk ke ruang parkir, periksa apakah posisi kendaraan sudah lurus, jarak di kedua sisi sudah sesuai, dan ruang di depan serta belakang cukup. Jika perlu, sesuaikan posisi sedikit demi sedikit."},
+    {"label":"Tips instruktur","text":"Periksa bukan hanya arah kendaraan, tetapi juga jarak dengan kendaraan di kedua sisi serta ruang yang tersedia di depan dan belakang."},
+    {"label":"Poin ujian","text":"Penting untuk memeriksa posisi parkir dan arah kendaraan, lalu menyesuaikannya agar tidak menyentuh kendaraan atau penghalang di sekitarnya."},
+    {"label":"Kesalahan umum","text":"Setelah kendaraan masuk ke ruang parkir, pengemudi merasa lega dan tidak memeriksa dengan teliti jarak di kedua sisi serta posisi depan dan belakang."},
+    {"label":"Hal yang perlu diingat","text":"Saat menyesuaikan posisi, tetap periksa keamanan sekitar dan lakukan gerakan dengan kecepatan rendah. Jangan memaksakan agar langsung tepat dalam satu gerakan; jika perlu, maju atau mundur untuk memperbaikinya."},
+    {"label":"Kalimat untuk pelajaran","text":"Periksa arah kendaraan dan jarak di kedua sisi, depan, serta belakang, lalu sesuaikan jika diperlukan."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"गाडी पार्किङ स्थानभित्र पुगेपछि गाडी सीधा छ कि छैन, दुवै छेउको दूरी ठीक छ कि छैन र अगाडि तथा पछाडि पर्याप्त ठाउँ छ कि छैन जाँच गर्नुहोस्। आवश्यक भएमा बिस्तारै स्थान मिलाउनुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडीको दिशा मात्र होइन, दुवै छेउका गाडीसँगको दूरी र अगाडि तथा पछाडिको खाली ठाउँ पनि जाँच गर्नुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"पार्किङ स्थान र गाडीको दिशा जाँच गरी वरिपरिका गाडी वा अवरोधमा नछुने गरी मिलाउनु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"गाडी पार्किङ स्थानभित्र पुगेपछि ढुक्क भएर दुवै छेउको दूरी र अगाडि-पछाडिको स्थान राम्ररी जाँच नगर्नु सामान्य गल्ती हो।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"स्थान मिलाउँदा पनि वरिपरिको सुरक्षा जाँच गर्दै कम गतिमा चलाउनुहोस्। एकै पटकमा मिलाउन जबरजस्ती नगर्नुहोस्; आवश्यक परे अगाडि वा पछाडि सारेर फेरि मिलाउनुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"गाडीको दिशा र दुवै छेउ, अगाडि तथा पछाडिको दूरी जाँच गरेर आवश्यक भएमा मिलाउनुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ကားသည် ပါကင်နေရာအတွင်း ဝင်ပြီးပါက ကားကိုယ်ထည် တည့်မတ်နေသလား၊ ဘေးနှစ်ဖက်ရှိ အကွာအဝေး သင့်တော်သလား၊ ရှေ့နှင့်နောက်တွင် နေရာလွတ် လုံလောက်သလား စစ်ဆေးပါ။ လိုအပ်ပါက နည်းနည်းချင်း နေရာညှိပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"ကား၏ဦးတည်ရာသာမက ဘေးနှစ်ဖက်ရှိကားများနှင့် အကွာအဝေး၊ ရှေ့နှင့်နောက်ရှိ နေရာလွတ်တို့ကိုလည်း စစ်ဆေးပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ပါကင်ထိုးထားသောနေရာနှင့် ကား၏ဦးတည်ရာကို စစ်ဆေးပြီး ပတ်ဝန်းကျင်ရှိကားများ သို့မဟုတ် အတားအဆီးများနှင့် မထိမိစေရန် ညှိနှိုင်းရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"ပါကင်နေရာအတွင်း ဝင်ပြီးသည်နှင့် စိတ်ချသွားကာ ဘေးနှစ်ဖက်ရှိ အကွာအဝေးနှင့် ရှေ့နောက်တည်နေရာကို သေချာမစစ်ဆေးခြင်း ဖြစ်တတ်သည်။"},
+    {"label":"မှတ်သားရန်","text":"နေရာညှိနေစဉ်တွင်လည်း ပတ်ဝန်းကျင်၏ ဘေးကင်းမှုကို စစ်ဆေးပြီး အရှိန်နိမ့်နိမ့်ဖြင့် မောင်းနှင်ပါ။ တစ်ကြိမ်တည်းဖြင့် အတိအကျညှိရန် မကြိုးစားပါနှင့်။ လိုအပ်ပါက ရှေ့သို့ သို့မဟုတ် နောက်သို့ ရွှေ့ပြီး ပြန်ညှိပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"ကား၏ဦးတည်ရာနှင့် ဘေးနှစ်ဖက်၊ ရှေ့နောက်ရှိ အကွာအဝေးကို စစ်ဆေးပြီး လိုအပ်ပါက နေရာညှိပါ။"}
+  ]
+},
+
       {
         "title": "縦列駐車の修正",
         "ja": [
@@ -51273,6 +51612,74 @@ const MOBILE_ITEMS = [
           }
         ]
       },
+
+{
+  "title": "方向変換前の安全確認",
+  "ja": [
+    {"label":"説明","text":"方向変換を始める前に、入口や周囲の状況を確認します。前方・左右・後方に歩行者や障害物がないか、後退する方向に十分な安全が確保されているかを確認しましょう。"},
+    {"label":"教官ワンポイント","text":"車を動かす前だけでなく、切り返しや後退を始める前にも、その都度周囲を確認しましょう。"},
+    {"label":"検定ポイント","text":"進行方向と後退方向の安全確認を確実に行い、安全な速度で操作することが大切です。"},
+    {"label":"よくある失敗","text":"前方の入口ばかりに気を取られ、後退する方向や車両の周囲の確認が不十分になることがあります。"},
+    {"label":"覚えておきたいこと","text":"方向変換では前進と後退を繰り返すため、車の動きが変わるたびに安全確認が必要です。"},
+    {"label":"教習で使う一言","text":"前進する方向と後退する方向の安全を確認してから操作しましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Trước khi bắt đầu đổi hướng, hãy kiểm tra lối vào và tình hình xung quanh. Xác nhận không có người đi bộ hoặc chướng ngại vật phía trước, hai bên và phía sau, đồng thời bảo đảm an toàn theo hướng sẽ lùi."},
+    {"label":"Mẹo của giáo viên","text":"Không chỉ kiểm tra trước khi xe di chuyển, mà mỗi lần chuẩn bị chuyển hướng hoặc lùi xe cũng cần kiểm tra xung quanh."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là phải kiểm tra an toàn theo cả hướng tiến và hướng lùi, đồng thời thao tác ở tốc độ an toàn."},
+    {"label":"Lỗi thường gặp","text":"Chỉ chú ý đến lối vào phía trước mà không kiểm tra đầy đủ hướng lùi và khu vực xung quanh xe."},
+    {"label":"Điều cần ghi nhớ","text":"Khi đổi hướng, xe sẽ tiến và lùi nhiều lần, vì vậy cần kiểm tra an toàn mỗi khi hướng di chuyển thay đổi."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy kiểm tra an toàn theo hướng tiến và hướng lùi trước khi thao tác."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"Before starting a direction-change maneuver, check the entrance and the surrounding area. Make sure there are no pedestrians or obstacles in front, beside, or behind the vehicle, and that the reversing direction is clear and safe."},
+    {"label":"Instructor's tip","text":"Check your surroundings not only before moving, but also each time before changing direction or starting to reverse."},
+    {"label":"Test point","text":"It is important to check safety in both the forward and reversing directions and operate the vehicle at a safe speed."},
+    {"label":"Common mistake","text":"Focusing only on the entrance ahead and failing to check the reversing direction and the area around the vehicle sufficiently."},
+    {"label":"Remember","text":"A direction-change maneuver involves moving forward and backward, so check safety every time the vehicle's direction of movement changes."},
+    {"label":"Useful phrase in a lesson","text":"Check that it is safe in both the forward and reversing directions before moving."}
+  ],
+  "zh": [
+    {"label":"说明","text":"开始方向变换前，要确认入口和周围的情况。检查前方、左右两侧及后方是否有行人或障碍物，并确认倒车方向有足够的安全空间。"},
+    {"label":"教练提示","text":"不仅在车辆开始移动前要确认安全，每次准备改变行驶方向或开始倒车前也要再次确认周围情况。"},
+    {"label":"考试要点","text":"必须确认前进方向和倒车方向的安全，并以安全速度进行操作。"},
+    {"label":"常见错误","text":"只注意前方入口，却没有充分确认倒车方向和车辆周围的情况。"},
+    {"label":"需要记住的事项","text":"方向变换需要反复前进和倒车，因此每次车辆移动方向改变时都要确认安全。"},
+    {"label":"教习时使用的一句话","text":"操作前，请确认前进方向和倒车方向的安全。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Antes de iniciar a mudança de direção, verifique a entrada e a situação ao redor. Certifique-se de que não há pedestres ou obstáculos à frente, nas laterais ou atrás do veículo e de que o caminho para dar marcha à ré está seguro."},
+    {"label":"Dica do instrutor","text":"Verifique ao redor não apenas antes de movimentar o veículo, mas também sempre que for mudar de direção ou começar a dar marcha à ré."},
+    {"label":"Ponto importante do exame","text":"É importante verificar a segurança tanto no sentido de avanço quanto no sentido de marcha à ré e realizar a manobra em velocidade segura."},
+    {"label":"Erro comum","text":"Concentrar-se apenas na entrada à frente e não verificar suficientemente o caminho para dar marcha à ré e a área ao redor do veículo."},
+    {"label":"O que lembrar","text":"Na mudança de direção, o veículo avança e recua várias vezes. Por isso, verifique a segurança sempre que o sentido do movimento mudar."},
+    {"label":"Frase usada na aula","text":"Verifique a segurança tanto no sentido de avanço quanto no sentido de marcha à ré antes de manobrar."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Sebelum memulai perubahan arah, periksa pintu masuk dan keadaan sekitar. Pastikan tidak ada pejalan kaki atau penghalang di depan, kedua sisi, maupun belakang kendaraan, serta pastikan arah mundur aman."},
+    {"label":"Tips instruktur","text":"Periksa keadaan sekitar bukan hanya sebelum kendaraan bergerak, tetapi juga setiap kali sebelum mengubah arah atau mulai mundur."},
+    {"label":"Poin ujian","text":"Penting untuk memastikan keamanan pada arah maju maupun arah mundur dan melakukan manuver dengan kecepatan yang aman."},
+    {"label":"Kesalahan umum","text":"Terlalu fokus pada pintu masuk di depan sehingga kurang memeriksa arah mundur dan keadaan di sekitar kendaraan."},
+    {"label":"Hal yang perlu diingat","text":"Dalam perubahan arah, kendaraan bergerak maju dan mundur beberapa kali. Karena itu, periksa keamanan setiap kali arah gerak kendaraan berubah."},
+    {"label":"Kalimat untuk pelajaran","text":"Periksa keamanan arah maju dan arah mundur sebelum melakukan manuver."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"दिशा परिवर्तन सुरु गर्नुअघि प्रवेशद्वार र वरिपरिको अवस्था जाँच गर्नुहोस्। अगाडि, दुवै छेउ र पछाडि पैदलयात्री वा अवरोध छैनन् भन्ने सुनिश्चित गर्नुहोस् र पछाडि जाने दिशामा पर्याप्त सुरक्षा छ कि छैन जाँच गर्नुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडी चलाउनुअघि मात्र होइन, दिशा परिवर्तन गर्दा वा पछाडि सार्नुअघि पनि प्रत्येक पटक वरिपरि जाँच गर्नुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"अगाडि जाने दिशा र पछाडि जाने दिशाको सुरक्षा जाँच गरी सुरक्षित गतिमा सञ्चालन गर्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"अगाडिको प्रवेशद्वारमा मात्र ध्यान दिँदा पछाडि जाने दिशा र गाडी वरिपरिको अवस्था पर्याप्त रूपमा जाँच नगर्नु।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"दिशा परिवर्तन गर्दा गाडी अगाडि र पछाडि धेरै पटक चलाउनुपर्छ। त्यसैले गाडीको चल्ने दिशा परिवर्तन हुँदा प्रत्येक पटक सुरक्षा जाँच गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"गाडी चलाउनुअघि अगाडि र पछाडि जाने दुवै दिशाको सुरक्षा जाँच गर्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ဦးတည်ရာပြောင်းလဲခြင်း မစတင်မီ ဝင်ပေါက်နှင့် ပတ်ဝန်းကျင်အခြေအနေကို စစ်ဆေးပါ။ ရှေ့၊ ဘေးနှစ်ဖက်နှင့် နောက်ဘက်တွင် လမ်းလျှောက်သူ သို့မဟုတ် အတားအဆီးမရှိကြောင်းနှင့် နောက်ဆုတ်မည့်ဘက်တွင် ဘေးကင်းလုံခြုံမှု လုံလောက်ကြောင်း စစ်ဆေးပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"ကားမရွေ့မီသာမက ဦးတည်ရာပြောင်းလဲမည့်အချိန် သို့မဟုတ် နောက်ဆုတ်မည့်အချိန်တိုင်း ပတ်ဝန်းကျင်ကို ထပ်မံစစ်ဆေးပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ရှေ့သို့သွားမည့်လမ်းကြောင်းနှင့် နောက်ဆုတ်မည့်လမ်းကြောင်း နှစ်ခုစလုံး၏ ဘေးကင်းမှုကို စစ်ဆေးပြီး ဘေးကင်းသောအမြန်နှုန်းဖြင့် မောင်းနှင်ရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"ရှေ့ဘက်ဝင်ပေါက်ကိုသာ အာရုံစိုက်ပြီး နောက်ဆုတ်မည့်လမ်းကြောင်းနှင့် ကားပတ်ဝန်းကျင်ကို လုံလောက်စွာ မစစ်ဆေးခြင်း ဖြစ်တတ်သည်။"},
+    {"label":"မှတ်သားရန်","text":"ဦးတည်ရာပြောင်းလဲရာတွင် ကားကို ရှေ့သို့နှင့် နောက်သို့ အကြိမ်ကြိမ် ရွှေ့ရသည်။ ထို့ကြောင့် ကားရွေ့လျားမည့်ဦးတည်ရာ ပြောင်းလဲတိုင်း ဘေးကင်းမှုကို စစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"ကားမောင်းနှင်ခြင်းမပြုမီ ရှေ့သို့သွားမည့်ဘက်နှင့် နောက်ဆုတ်မည့်ဘက် နှစ်ခုစလုံး၏ ဘေးကင်းမှုကို စစ်ဆေးပါ။"}
+  ]
+},
       {
         "title": "方向変換の開始位置",
         "ja": [
@@ -51484,6 +51891,73 @@ const MOBILE_ITEMS = [
           }
         ]
       },
+{
+  "title": "後退方向の選び方",
+  "ja": [
+    {"label":"説明","text":"方向変換では、右バックまたは左バックのどちらで後退するかを確認します。進入する方向や車両の位置、周囲の状況に合わせて、無理のない後退方向を選びましょう。"},
+    {"label":"教官ワンポイント","text":"右バックと左バックでは、見え方や確認する範囲が異なります。それぞれの死角を意識して確認しましょう。"},
+    {"label":"検定ポイント","text":"後退する方向を正しく判断し、その方向の安全を十分に確認してから操作することが大切です。"},
+    {"label":"よくある失敗","text":"後退する方向を決めた後、反対側や車両前方の安全確認を忘れてしまうことがあります。"},
+    {"label":"覚えておきたいこと","text":"右バックでも左バックでも、ミラーと目視を使って周囲を確認します。後退中も状況に応じて停止し、安全を確認しましょう。"},
+    {"label":"教習で使う一言","text":"後退する方向を決めて、その方向と車両の周囲の安全を確認しましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Khi đổi hướng, hãy xác định sẽ lùi về bên phải hay bên trái. Chọn hướng lùi phù hợp dựa trên hướng đi vào, vị trí xe và tình hình xung quanh."},
+    {"label":"Mẹo của giáo viên","text":"Lùi bên phải và lùi bên trái có tầm nhìn và phạm vi cần kiểm tra khác nhau. Hãy chú ý đến điểm mù của từng bên."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là xác định đúng hướng lùi và kiểm tra kỹ an toàn theo hướng đó trước khi thao tác."},
+    {"label":"Lỗi thường gặp","text":"Sau khi quyết định hướng lùi, người lái có thể quên kiểm tra an toàn ở phía đối diện hoặc phía trước xe."},
+    {"label":"Điều cần ghi nhớ","text":"Dù lùi bên phải hay bên trái, hãy sử dụng gương và quan sát trực tiếp để kiểm tra xung quanh. Trong khi lùi, hãy dừng lại và kiểm tra an toàn khi cần."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy quyết định hướng lùi rồi kiểm tra an toàn theo hướng đó và xung quanh xe."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"For a direction-change maneuver, determine whether you will reverse to the right or to the left. Choose a suitable reversing direction based on the approach, the vehicle's position, and the surrounding conditions."},
+    {"label":"Instructor's tip","text":"Reversing to the right and reversing to the left provide different views and require checking different areas. Be aware of the blind spots on each side."},
+    {"label":"Test point","text":"It is important to choose the correct reversing direction and carefully check that direction is safe before moving."},
+    {"label":"Common mistake","text":"After choosing a reversing direction, drivers may forget to check the safety of the opposite side or the front of the vehicle."},
+    {"label":"Remember","text":"Whether reversing to the right or left, use both mirrors and direct visual checks. Stop and check again during the maneuver whenever necessary."},
+    {"label":"Useful phrase in a lesson","text":"Choose the reversing direction, then check that direction and the area around the vehicle are safe."}
+  ],
+  "zh": [
+    {"label":"说明","text":"进行方向变换时，要确认是向右倒车还是向左倒车。根据进入方向、车辆位置和周围情况，选择合适的倒车方向。"},
+    {"label":"教练提示","text":"向右倒车和向左倒车时，视野和需要确认的范围有所不同。要注意各自的盲区。"},
+    {"label":"考试要点","text":"正确判断倒车方向，并在操作前充分确认该方向的安全非常重要。"},
+    {"label":"常见错误","text":"决定倒车方向后，可能会忘记确认另一侧或车辆前方的安全。"},
+    {"label":"需要记住的事项","text":"无论向右还是向左倒车，都要结合后视镜和直接观察来确认周围情况。倒车过程中也要根据情况停车，再次确认安全。"},
+    {"label":"教习时使用的一句话","text":"先决定倒车方向，再确认该方向及车辆周围的安全。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Na manobra de mudança de direção, determine se vai dar marcha à ré para a direita ou para a esquerda. Escolha o sentido adequado considerando a direção de entrada, a posição do veículo e as condições ao redor."},
+    {"label":"Dica do instrutor","text":"Dar marcha à ré para a direita e para a esquerda oferece campos de visão diferentes e exige verificar áreas diferentes. Fique atento aos pontos cegos de cada lado."},
+    {"label":"Ponto importante do exame","text":"É importante identificar corretamente o sentido da marcha à ré e verificar cuidadosamente se ele está seguro antes de movimentar o veículo."},
+    {"label":"Erro comum","text":"Depois de escolher o sentido da marcha à ré, o motorista pode esquecer de verificar a segurança do lado oposto ou da parte dianteira do veículo."},
+    {"label":"O que lembrar","text":"Tanto ao dar marcha à ré para a direita quanto para a esquerda, use os espelhos e olhe diretamente ao redor. Durante a manobra, pare e verifique novamente quando necessário."},
+    {"label":"Frase usada na aula","text":"Escolha o sentido da marcha à ré e verifique a segurança desse sentido e de toda a área ao redor do veículo."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Dalam perubahan arah, tentukan apakah kendaraan akan mundur ke kanan atau ke kiri. Pilih arah mundur yang sesuai dengan arah masuk, posisi kendaraan, dan keadaan sekitar."},
+    {"label":"Tips instruktur","text":"Mundur ke kanan dan ke kiri memberikan pandangan serta area pemeriksaan yang berbeda. Perhatikan titik buta di masing-masing sisi."},
+    {"label":"Poin ujian","text":"Penting untuk menentukan arah mundur dengan benar dan memastikan keamanan arah tersebut sebelum kendaraan bergerak."},
+    {"label":"Kesalahan umum","text":"Setelah menentukan arah mundur, pengemudi terkadang lupa memeriksa keamanan sisi seberang atau bagian depan kendaraan."},
+    {"label":"Hal yang perlu diingat","text":"Baik mundur ke kanan maupun ke kiri, gunakan kaca spion dan pemeriksaan langsung untuk melihat keadaan sekitar. Saat mundur, berhentilah dan periksa kembali keamanan jika diperlukan."},
+    {"label":"Kalimat untuk pelajaran","text":"Tentukan arah mundur, lalu periksa keamanan arah tersebut dan seluruh area di sekitar kendaraan."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"दिशा परिवर्तन गर्दा दायाँतर्फ वा बायाँतर्फ कुन दिशामा पछाडि जाने हो भनेर निश्चित गर्नुहोस्। प्रवेश गर्ने दिशा, गाडीको स्थान र वरिपरिको अवस्थाअनुसार उपयुक्त दिशा छान्नुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"दायाँ र बायाँ पछाडि सार्दा देखिने क्षेत्र र जाँच गर्नुपर्ने भाग फरक हुन्छन्। दुवै दिशाका नदेखिने भागमा ध्यान दिनुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"पछाडि जाने दिशा सही रूपमा निर्णय गरी गाडी चलाउनुअघि त्यस दिशाको सुरक्षा राम्रोसँग जाँच गर्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"पछाडि जाने दिशा तय गरेपछि विपरीत छेउ वा गाडीको अगाडिको सुरक्षा जाँच गर्न बिर्सन सकिन्छ।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"दायाँ वा बायाँ जुन दिशामा पछाडि गए पनि ऐना र प्रत्यक्ष अवलोकन प्रयोग गरेर वरिपरि जाँच गर्नुहोस्। आवश्यक परे पछाडि सार्ने क्रममा गाडी रोकेर फेरि सुरक्षा जाँच गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"पछाडि जाने दिशा तय गरेर त्यस दिशा र गाडी वरिपरिको सुरक्षा जाँच गर्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ဦးတည်ရာပြောင်းလဲရာတွင် ညာဘက်သို့ နောက်ဆုတ်မည်လား၊ ဘယ်ဘက်သို့ နောက်ဆုတ်မည်လား ဆုံးဖြတ်ပါ။ ဝင်လာသည့်ဦးတည်ရာ၊ ကား၏တည်နေရာနှင့် ပတ်ဝန်းကျင်အခြေအနေတို့အပေါ် မူတည်၍ သင့်တော်သော နောက်ဆုတ်မည့်ဘက်ကို ရွေးချယ်ပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"ညာဘက်သို့ နောက်ဆုတ်ခြင်းနှင့် ဘယ်ဘက်သို့ နောက်ဆုတ်ခြင်းတို့တွင် မြင်နိုင်သည့်အကွာအဝေးနှင့် စစ်ဆေးရမည့်နေရာများ ကွဲပြားသည်။ တစ်ဖက်စီ၏ မမြင်ရသောနေရာများကို သတိထားပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"နောက်ဆုတ်မည့်ဦးတည်ရာကို မှန်ကန်စွာ ဆုံးဖြတ်ပြီး မောင်းနှင်မီ ထိုဘက်၏ ဘေးကင်းမှုကို သေချာစစ်ဆေးရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"နောက်ဆုတ်မည့်ဘက်ကို ဆုံးဖြတ်ပြီးနောက် ဆန့်ကျင်ဘက်ခြမ်း သို့မဟုတ် ကားရှေ့ဘက်၏ ဘေးကင်းမှုကို စစ်ဆေးရန် မေ့သွားနိုင်သည်။"},
+    {"label":"မှတ်သားရန်","text":"ညာဘက်သို့ဖြစ်စေ ဘယ်ဘက်သို့ဖြစ်စေ နောက်ဆုတ်ရာတွင် နောက်ကြည့်မှန်များနှင့် ကိုယ်တိုင်လှည့်ကြည့်ခြင်းကို အသုံးပြု၍ ပတ်ဝန်းကျင်ကို စစ်ဆေးပါ။ လိုအပ်ပါက နောက်ဆုတ်နေစဉ် ကားကိုရပ်ပြီး ဘေးကင်းမှုကို ထပ်မံစစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"နောက်ဆုတ်မည့်ဘက်ကို ဆုံးဖြတ်ပြီး ထိုဘက်နှင့် ကားပတ်ဝန်းကျင်၏ ဘေးကင်းမှုကို စစ်ဆေးပါ။"}
+  ]
+},
       {
         "title": "右バックでの方向変換",
         "ja": [
@@ -51695,7 +52169,7 @@ const MOBILE_ITEMS = [
           }
         ]
       },
-      {
+            {
         "title": "左バックでの方向変換",
         "ja": [
           {
@@ -51906,6 +52380,210 @@ const MOBILE_ITEMS = [
           }
         ]
       },
+{
+  "title": "後輪と角の位置関係",
+  "ja": [
+    {"label":"説明","text":"方向変換で後退するときは、後輪と曲がり角やコースの端との位置関係に注意します。後輪が角に近づきすぎないよう、ミラーや目視で位置を確認しながらゆっくり後退しましょう。"},
+    {"label":"教官ワンポイント","text":"車体後部だけでなく、後輪がどの位置を通るかを意識して確認しましょう。"},
+    {"label":"検定ポイント","text":"後輪と角との間隔を確認し、接触や脱輪を防ぐことが大切です。"},
+    {"label":"よくある失敗","text":"車体の後端だけを見てしまい、後輪が角に近づいていることに気づかない場合があります。"},
+    {"label":"覚えておきたいこと","text":"車体後部の動きと後輪の通る位置は同じではありません。ミラーと目視を使い、必要に応じて停止して確認しましょう。"},
+    {"label":"教習で使う一言","text":"後輪が角に近づきすぎないよう、位置を確認しながらゆっくり後退しましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Khi lùi trong bài đổi hướng, hãy chú ý vị trí giữa bánh sau và góc cua hoặc mép đường của sa hình. Lùi chậm, dùng gương và quan sát trực tiếp để kiểm tra vị trí, tránh để bánh sau tiến quá gần góc."},
+    {"label":"Mẹo của giáo viên","text":"Không chỉ chú ý phần đuôi xe mà còn phải quan sát đường đi của bánh sau."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là kiểm tra khoảng cách giữa bánh sau và góc để tránh va chạm hoặc bánh xe vượt ra ngoài phạm vi đường."},
+    {"label":"Lỗi thường gặp","text":"Chỉ nhìn phần cuối thân xe nên không nhận ra bánh sau đang tiến quá gần góc."},
+    {"label":"Điều cần ghi nhớ","text":"Chuyển động của phần đuôi xe và vị trí bánh sau đi qua không giống nhau. Hãy dùng gương và quan sát trực tiếp, dừng lại kiểm tra khi cần."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy lùi chậm và kiểm tra vị trí để bánh sau không tiến quá gần góc."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"When reversing during a direction-change maneuver, pay attention to the position of the rear wheel in relation to the corner or edge of the course. Reverse slowly while checking its position with mirrors and direct visual checks so the wheel does not get too close to the corner."},
+    {"label":"Instructor's tip","text":"Pay attention not only to the rear of the vehicle but also to the path taken by the rear wheel."},
+    {"label":"Test point","text":"It is important to check the clearance between the rear wheel and the corner to prevent contact or the wheel leaving the course."},
+    {"label":"Common mistake","text":"Looking only at the rear end of the vehicle and failing to notice that the rear wheel is getting too close to the corner."},
+    {"label":"Remember","text":"The movement of the rear body and the path of the rear wheel are not the same. Use mirrors and direct visual checks, and stop to check whenever necessary."},
+    {"label":"Useful phrase in a lesson","text":"Reverse slowly while checking the position so the rear wheel does not get too close to the corner."}
+  ],
+  "zh": [
+    {"label":"说明","text":"方向变换倒车时，要注意后轮与转角或场地边缘之间的位置关系。通过后视镜和直接观察确认位置，缓慢倒车，避免后轮过于接近转角。"},
+    {"label":"教练提示","text":"不仅要注意车尾的位置，还要留意后轮经过的路线。"},
+    {"label":"考试要点","text":"确认后轮与转角之间的距离，防止发生接触或车轮驶出场地，这一点非常重要。"},
+    {"label":"常见错误","text":"只观察车尾，没注意到后轮正在逐渐接近转角。"},
+    {"label":"需要记住的事项","text":"车尾的移动方式与后轮经过的位置并不相同。请结合后视镜和直接观察，必要时停车确认。"},
+    {"label":"教习时使用的一句话","text":"缓慢倒车，并确认后轮不会过于接近转角。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Ao dar marcha à ré durante a mudança de direção, preste atenção à posição da roda traseira em relação à esquina ou à borda do percurso. Recue lentamente, verificando a posição com os espelhos e olhando diretamente, para que a roda não fique muito próxima da esquina."},
+    {"label":"Dica do instrutor","text":"Observe não apenas a parte traseira do veículo, mas também o trajeto que a roda traseira percorre."},
+    {"label":"Ponto importante do exame","text":"É importante verificar a distância entre a roda traseira e a esquina para evitar contato ou que a roda saia dos limites do percurso."},
+    {"label":"Erro comum","text":"Olhar apenas para a extremidade traseira do veículo e não perceber que a roda traseira está se aproximando demais da esquina."},
+    {"label":"O que lembrar","text":"O movimento da parte traseira da carroceria e o trajeto da roda traseira não são iguais. Use os espelhos e a observação direta, parando para verificar quando necessário."},
+    {"label":"Frase usada na aula","text":"Recue devagar e verifique a posição para que a roda traseira não fique muito próxima da esquina."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Saat mundur dalam manuver perubahan arah, perhatikan posisi roda belakang terhadap sudut atau tepi lintasan. Mundurlah perlahan sambil memeriksa posisinya melalui kaca spion dan pengamatan langsung agar roda tidak terlalu dekat dengan sudut."},
+    {"label":"Tips instruktur","text":"Perhatikan bukan hanya bagian belakang kendaraan, tetapi juga jalur yang dilalui roda belakang."},
+    {"label":"Poin ujian","text":"Penting untuk memeriksa jarak antara roda belakang dan sudut agar tidak terjadi benturan atau roda keluar dari batas lintasan."},
+    {"label":"Kesalahan umum","text":"Hanya melihat ujung belakang kendaraan sehingga tidak menyadari bahwa roda belakang sudah terlalu dekat dengan sudut."},
+    {"label":"Hal yang perlu diingat","text":"Gerakan bagian belakang bodi dan jalur yang dilalui roda belakang tidak sama. Gunakan kaca spion dan pengamatan langsung, lalu berhenti untuk memeriksa jika diperlukan."},
+    {"label":"Kalimat untuk pelajaran","text":"Mundurlah perlahan sambil memeriksa posisi agar roda belakang tidak terlalu dekat dengan sudut."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"दिशा परिवर्तन गर्दा पछाडि सार्ने क्रममा पछाडिको पाङ्ग्रा र मोड वा अभ्यास क्षेत्रको किनाराबीचको स्थानमा ध्यान दिनुहोस्। ऐना र प्रत्यक्ष अवलोकन प्रयोग गरेर पाङ्ग्राको स्थान जाँच गर्दै बिस्तारै पछाडि सार्नुहोस्, ताकि पाङ्ग्रा कुनाको धेरै नजिक नपुगोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडीको पछाडिको भाग मात्र होइन, पछाडिको पाङ्ग्रा कुन बाटो भएर जान्छ भन्ने कुरामा पनि ध्यान दिनुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"पछाडिको पाङ्ग्रा र कुनाबीचको दूरी जाँच गरी ठोक्किन वा पाङ्ग्रा अभ्यास क्षेत्रबाहिर जान नदिनु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"गाडीको पछिल्लो भाग मात्र हेर्दा पछाडिको पाङ्ग्रा कुनाको धेरै नजिक पुगेको कुरा थाहा नहुन सक्छ।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"गाडीको पछाडिको भागको चाल र पछाडिको पाङ्ग्रा जाने बाटो एउटै हुँदैन। ऐना र प्रत्यक्ष अवलोकन प्रयोग गर्नुहोस् र आवश्यक परे गाडी रोकेर जाँच गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"पछाडिको पाङ्ग्रा कुनाको धेरै नजिक नपुग्ने गरी स्थान जाँच गर्दै बिस्तारै पछाडि सार्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ဦးတည်ရာပြောင်းလဲရာတွင် နောက်ဆုတ်မောင်းနှင်သည့်အခါ နောက်ဘီးနှင့် ကွေ့ထောင့် သို့မဟုတ် လမ်းကြောင်းအစွန်းတို့၏ တည်နေရာဆက်စပ်မှုကို သတိထားပါ။ နောက်ဘီးသည် ထောင့်နှင့် အလွန်နီးကပ်မသွားစေရန် နောက်ကြည့်မှန်နှင့် ကိုယ်တိုင်ကြည့်ရှုခြင်းတို့ဖြင့် နေရာကို စစ်ဆေးရင်း ဖြည်းဖြည်းနောက်ဆုတ်ပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"ကားနောက်ပိုင်းကိုသာမက နောက်ဘီးဖြတ်သန်းသွားမည့် လမ်းကြောင်းကိုလည်း သတိထားကြည့်ပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ထိခိုက်မှု သို့မဟုတ် ဘီးလမ်းကြောင်းအပြင်သို့ ကျော်ထွက်ခြင်းကို ကာကွယ်ရန် နောက်ဘီးနှင့် ထောင့်ကြားရှိ အကွာအဝေးကို စစ်ဆေးရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"ကားနောက်ဆုံးပိုင်းကိုသာ ကြည့်နေသောကြောင့် နောက်ဘီးသည် ထောင့်နှင့် အလွန်နီးကပ်လာသည်ကို သတိမပြုမိခြင်း ဖြစ်တတ်သည်။"},
+    {"label":"မှတ်သားရန်","text":"ကားနောက်ပိုင်း၏ ရွေ့လျားပုံနှင့် နောက်ဘီးဖြတ်သန်းသည့် လမ်းကြောင်းသည် မတူညီပါ။ နောက်ကြည့်မှန်နှင့် ကိုယ်တိုင်ကြည့်ရှုခြင်းကို အသုံးပြုပြီး လိုအပ်ပါက ကားကိုရပ်ကာ စစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"နောက်ဘီးသည် ထောင့်နှင့် အလွန်နီးကပ်မသွားစေရန် နေရာကို စစ်ဆေးရင်း ဖြည်းဖြည်းနောက်ဆုတ်ပါ။"}
+  ]
+},
+
+{
+  "title": "ハンドルを戻すタイミング",
+  "ja": [
+    {"label":"説明","text":"後退しながら車体の向きを確認し、進行方向に対して車体が平行に近づいてきたら、ハンドルを戻し始めます。車体の向きや周囲の状況に合わせて操作しましょう。"},
+    {"label":"教官ワンポイント","text":"ハンドルを戻すタイミングは、車体の向きと後輪の位置を確認しながら判断しましょう。"},
+    {"label":"検定ポイント","text":"車体の向きを確認し、ハンドルを適切に操作して安全に方向を変えることが大切です。"},
+    {"label":"よくある失敗","text":"ハンドルを戻すのが早すぎたり遅すぎたりして、車体が斜めのままになってしまうことがあります。"},
+    {"label":"覚えておきたいこと","text":"ハンドルを戻す目安は、車体の大きさやコースの状況によって異なります。指導員の説明する目安を確認しましょう。"},
+    {"label":"教習で使う一言","text":"車体の向きを確認しながら、まっすぐになるようにハンドルを戻しましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Trong khi lùi, hãy kiểm tra hướng của xe. Khi thân xe dần gần song song với hướng di chuyển, bắt đầu trả vô lăng. Điều chỉnh thao tác phù hợp với hướng xe và tình hình xung quanh."},
+    {"label":"Mẹo của giáo viên","text":"Hãy xác định thời điểm trả vô lăng bằng cách kiểm tra hướng thân xe và vị trí bánh sau."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là kiểm tra hướng của xe và điều khiển vô lăng phù hợp để đổi hướng an toàn."},
+    {"label":"Lỗi thường gặp","text":"Trả vô lăng quá sớm hoặc quá muộn khiến thân xe vẫn bị nghiêng."},
+    {"label":"Điều cần ghi nhớ","text":"Thời điểm trả vô lăng phụ thuộc vào kích thước xe và tình trạng của sa hình. Hãy xác nhận mốc hướng dẫn của giáo viên."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy kiểm tra hướng xe và trả vô lăng để xe dần đi thẳng."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"While reversing, check the direction of the vehicle. When the vehicle begins to become nearly parallel to the intended direction of travel, start straightening the steering wheel. Adjust your operation according to the vehicle's direction and the surrounding conditions."},
+    {"label":"Instructor's tip","text":"Judge when to straighten the steering wheel by checking the vehicle's direction and the position of the rear wheels."},
+    {"label":"Test point","text":"It is important to check the vehicle's direction and operate the steering wheel appropriately to change direction safely."},
+    {"label":"Common mistake","text":"Straightening the steering wheel too early or too late can leave the vehicle at an angle."},
+    {"label":"Remember","text":"The timing for straightening the steering wheel depends on the vehicle and course conditions. Follow the reference point explained by your instructor."},
+    {"label":"Useful phrase in a lesson","text":"Check the vehicle's direction and straighten the steering wheel so the vehicle becomes aligned."}
+  ],
+  "zh": [
+    {"label":"说明","text":"倒车时要确认车身的方向。当车身逐渐接近与行驶方向平行时，开始回正方向盘。根据车身方向和周围情况进行操作。"},
+    {"label":"教练提示","text":"通过确认车身方向和后轮位置，判断回正方向盘的时机。"},
+    {"label":"考试要点","text":"确认车身方向，并适当操作方向盘，安全地完成方向变换，这一点非常重要。"},
+    {"label":"常见错误","text":"方向盘回正过早或过晚，导致车身仍然处于倾斜状态。"},
+    {"label":"需要记住的事项","text":"回正方向盘的时机因车辆大小和场地情况而异。请确认教练说明的参考时机。"},
+    {"label":"教习时使用的一句话","text":"确认车身方向，逐渐回正方向盘，使车身保持平直。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Enquanto dá marcha à ré, verifique a direção do veículo. Quando a carroceria estiver se aproximando de uma posição paralela à direção de deslocamento, comece a endireitar o volante. Ajuste a operação conforme a direção do veículo e as condições ao redor."},
+    {"label":"Dica do instrutor","text":"Determine o momento de endireitar o volante verificando a direção do veículo e a posição das rodas traseiras."},
+    {"label":"Ponto importante do exame","text":"É importante verificar a direção do veículo e operar o volante adequadamente para mudar de direção com segurança."},
+    {"label":"Erro comum","text":"Endireitar o volante cedo ou tarde demais pode deixar o veículo inclinado."},
+    {"label":"O que lembrar","text":"O momento de endireitar o volante depende do tamanho do veículo e das condições do percurso. Siga a referência explicada pelo instrutor."},
+    {"label":"Frase usada na aula","text":"Verifique a direção do veículo e endireite o volante para deixá-lo alinhado."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Saat mundur, periksa arah kendaraan. Ketika bodi kendaraan mulai hampir sejajar dengan arah perjalanan, mulailah mengembalikan setir ke posisi lurus. Sesuaikan pengoperasian dengan arah kendaraan dan kondisi sekitar."},
+    {"label":"Tips instruktur","text":"Tentukan waktu mengembalikan setir dengan memeriksa arah kendaraan dan posisi roda belakang."},
+    {"label":"Poin ujian","text":"Penting untuk memeriksa arah kendaraan dan mengoperasikan setir dengan tepat agar perubahan arah dilakukan dengan aman."},
+    {"label":"Kesalahan umum","text":"Mengembalikan setir terlalu cepat atau terlalu lambat sehingga kendaraan masih berada dalam posisi miring."},
+    {"label":"Hal yang perlu diingat","text":"Waktu mengembalikan setir bergantung pada ukuran kendaraan dan kondisi lintasan. Ikuti patokan yang dijelaskan oleh instruktur."},
+    {"label":"Kalimat untuk pelajaran","text":"Periksa arah kendaraan dan kembalikan setir agar kendaraan menjadi lurus."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"पछाडि सार्दा गाडीको दिशा जाँच गर्नुहोस्। गाडीको शरीर जाने दिशासँग लगभग समानान्तर हुन थालेपछि स्टेयरिङ सिधा पार्न सुरु गर्नुहोस्। गाडीको दिशा र वरपरको अवस्थाअनुसार सञ्चालन गर्नुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडीको दिशा र पछाडिका पाङ्ग्राको स्थान जाँच गरेर स्टेयरिङ सिधा पार्ने समय निर्धारण गर्नुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"दिशा सुरक्षित रूपमा परिवर्तन गर्न गाडीको दिशा जाँच गरी स्टेयरिङ उचित रूपमा चलाउनु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"स्टेयरिङ धेरै चाँडो वा ढिलो सिधा पार्दा गाडी अझै तेर्सो अवस्थामा रहन सक्छ।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"स्टेयरिङ सिधा पार्ने समय गाडीको आकार र अभ्यास क्षेत्रको अवस्थाअनुसार फरक हुन्छ। प्रशिक्षकले बताउनुभएको मापदण्ड पालना गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"गाडीको दिशा जाँच गर्दै स्टेयरिङ सिधा पारेर गाडीलाई सीधा बनाउनुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"နောက်ဆုတ်မောင်းနှင်နေစဉ် ကား၏ဦးတည်ရာကို စစ်ဆေးပါ။ ကားကိုယ်ထည်သည် သွားမည့်ဦးတည်ရာနှင့် အပြိုင်နီးပါး ဖြစ်လာသောအခါ စတီယာရင်ကို ပြန်တည့်စတင်ပါ။ ကား၏ဦးတည်ရာနှင့် ပတ်ဝန်းကျင်အခြေအနေအလိုက် လုပ်ဆောင်ပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"ကား၏ဦးတည်ရာနှင့် နောက်ဘီးများ၏ တည်နေရာကို စစ်ဆေးပြီး စတီယာရင်ပြန်တည့်မည့်အချိန်ကို ဆုံးဖြတ်ပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ဦးတည်ရာကို ဘေးကင်းစွာ ပြောင်းလဲနိုင်ရန် ကား၏ဦးတည်ရာကို စစ်ဆေးပြီး စတီယာရင်ကို သင့်လျော်စွာ အသုံးပြုရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"စတီယာရင်ကို စောလွန်းစွာ သို့မဟုတ် နောက်ကျလွန်းစွာ ပြန်တည့်သဖြင့် ကားကိုယ်ထည်သည် စောင်းနေဆဲ ဖြစ်သွားနိုင်သည်။"},
+    {"label":"မှတ်သားရန်","text":"စတီယာရင်ပြန်တည့်မည့်အချိန်သည် ကားအရွယ်အစားနှင့် လမ်းကြောင်းအခြေအနေအလိုက် ကွဲပြားပါသည်။ ဆရာရှင်းပြထားသော အညွှန်းကို လိုက်နာပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"ကား၏ဦးတည်ရာကို စစ်ဆေးပြီး ကားတည့်မတ်လာစေရန် စတီယာရင်ကို ပြန်တည့်ပါ။"}
+  ]
+},
+
+{
+  "title": "方向変換後の発進",
+  "ja": [
+    {"label":"説明","text":"方向変換が終わったら、発進する前に前方と左右の安全を確認します。車体の向きや周囲の状況を確かめ、進行方向に危険がないことを確認してから発進しましょう。"},
+    {"label":"教官ワンポイント","text":"車体が進行方向を向いていても、発進前の安全確認を省略しないようにしましょう。"},
+    {"label":"検定ポイント","text":"発進前に前方・左右の安全を確認し、安全な状態で発進することが大切です。"},
+    {"label":"よくある失敗","text":"方向変換が終わったことに安心して、発進前の左右や前方の確認が不十分になることがあります。"},
+    {"label":"覚えておきたいこと","text":"方向変換の操作が終わっても、運転は続いています。周囲の安全を確認してから次の動作に移りましょう。"},
+    {"label":"教習で使う一言","text":"発進する前に前方と左右を確認し、安全を確かめてから進みましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Sau khi hoàn thành bài đổi hướng, hãy kiểm tra an toàn phía trước và hai bên trước khi khởi hành. Xác nhận hướng xe và tình hình xung quanh, chỉ khởi hành khi chắc chắn hướng đi an toàn."},
+    {"label":"Mẹo của giáo viên","text":"Ngay cả khi xe đã hướng về phía định đi, cũng không được bỏ qua việc kiểm tra an toàn trước khi khởi hành."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là kiểm tra an toàn phía trước và hai bên trước khi khởi hành."},
+    {"label":"Lỗi thường gặp","text":"Sau khi hoàn thành bài đổi hướng, người lái cảm thấy yên tâm và kiểm tra phía trước hoặc hai bên chưa đầy đủ."},
+    {"label":"Điều cần ghi nhớ","text":"Ngay cả khi thao tác đổi hướng đã hoàn thành, việc lái xe vẫn tiếp tục. Hãy kiểm tra an toàn xung quanh trước khi thực hiện thao tác tiếp theo."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy kiểm tra phía trước và hai bên trước khi khởi hành, rồi chỉ đi khi đã xác nhận an toàn."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"After completing the direction-change maneuver, check the front and both sides for safety before moving off. Confirm the vehicle's direction and the surrounding conditions, and start only when the intended path is safe."},
+    {"label":"Instructor's tip","text":"Even when the vehicle is facing the intended direction, do not skip the safety checks before moving off."},
+    {"label":"Test point","text":"It is important to check the front and both sides for safety before moving off."},
+    {"label":"Common mistake","text":"After completing the maneuver, the driver feels relieved and does not check the front or sides carefully enough before moving off."},
+    {"label":"Remember","text":"Completing the direction-change maneuver does not mean the driving is over. Check the surroundings before moving on to the next action."},
+    {"label":"Useful phrase in a lesson","text":"Check the front and both sides before moving off, and proceed only after confirming it is safe."}
+  ],
+  "zh": [
+    {"label":"说明","text":"完成方向变换后，起步前要确认前方和左右两侧的安全。确认车身方向及周围情况，确保行驶方向没有危险后再起步。"},
+    {"label":"教练提示","text":"即使车身已经朝向行驶方向，也不要省略起步前的安全确认。"},
+    {"label":"考试要点","text":"起步前确认前方和左右两侧的安全非常重要。"},
+    {"label":"常见错误","text":"完成方向变换后感到放心，导致起步前对前方或左右两侧的确认不充分。"},
+    {"label":"需要记住的事项","text":"方向变换操作结束后，驾驶仍在继续。进行下一步操作前，请先确认周围安全。"},
+    {"label":"教习时使用的一句话","text":"起步前确认前方和左右两侧，确认安全后再行驶。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Depois de concluir a manobra de mudança de direção, verifique a segurança à frente e dos dois lados antes de iniciar a marcha. Confirme a direção do veículo e as condições ao redor, e só avance quando o caminho estiver seguro."},
+    {"label":"Dica do instrutor","text":"Mesmo que o veículo já esteja apontado na direção desejada, não deixe de fazer as verificações de segurança antes de sair."},
+    {"label":"Ponto importante do exame","text":"É importante verificar a segurança à frente e dos dois lados antes de iniciar a marcha."},
+    {"label":"Erro comum","text":"Depois de concluir a manobra, o motorista fica aliviado e não verifica suficientemente a frente ou os lados antes de sair."},
+    {"label":"O que lembrar","text":"Mesmo depois de terminar a manobra de mudança de direção, a condução continua. Verifique a segurança ao redor antes de passar para a próxima ação."},
+    {"label":"Frase usada na aula","text":"Verifique a frente e os dois lados antes de sair e avance somente depois de confirmar que é seguro."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Setelah manuver perubahan arah selesai, periksa keamanan bagian depan dan kedua sisi sebelum mulai berjalan. Pastikan arah kendaraan dan kondisi sekitar, lalu mulai berjalan hanya setelah memastikan jalur aman."},
+    {"label":"Tips instruktur","text":"Meskipun kendaraan sudah menghadap ke arah yang dituju, jangan melewatkan pemeriksaan keselamatan sebelum mulai berjalan."},
+    {"label":"Poin ujian","text":"Penting untuk memeriksa keamanan bagian depan dan kedua sisi sebelum mulai berjalan."},
+    {"label":"Kesalahan umum","text":"Setelah manuver selesai, pengemudi merasa lega sehingga pemeriksaan bagian depan atau kedua sisi sebelum berjalan menjadi kurang teliti."},
+    {"label":"Hal yang perlu diingat","text":"Meskipun manuver perubahan arah sudah selesai, kegiatan mengemudi masih berlanjut. Periksa keamanan sekitar sebelum melakukan tindakan berikutnya."},
+    {"label":"Kalimat untuk pelajaran","text":"Periksa bagian depan dan kedua sisi sebelum mulai berjalan, lalu lanjutkan hanya setelah memastikan aman."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"दिशा परिवर्तन पूरा भएपछि गाडी चलाउन सुरु गर्नुअघि अगाडि र दुवै छेउको सुरक्षा जाँच गर्नुहोस्। गाडीको दिशा र वरपरको अवस्था पुष्टि गरी जाने बाटो सुरक्षित भएपछि मात्र अगाडि बढ्नुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडी जाने दिशातर्फ फर्किएको भए पनि सुरु गर्नुअघि सुरक्षा जाँच गर्न नबिर्सनुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"गाडी चलाउनुअघि अगाडि र दुवै छेउको सुरक्षा जाँच गर्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"दिशा परिवर्तन पूरा भएपछि ढुक्क भएर अगाडि वा दुवै छेउको पर्याप्त जाँच नगर्नु।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"दिशा परिवर्तनको काम पूरा भए पनि सवारी चलाउने प्रक्रिया जारी रहन्छ। अर्को काम सुरु गर्नुअघि वरपरको सुरक्षा जाँच गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"गाडी चलाउनुअघि अगाडि र दुवै छेउ जाँच गर्नुहोस् र सुरक्षित भएको पुष्टि भएपछि मात्र अगाडि बढ्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ဦးတည်ရာပြောင်းလဲခြင်း ပြီးဆုံးပြီးနောက် စတင်မောင်းနှင်မီ ရှေ့ဘက်နှင့် ဘယ်ညာနှစ်ဖက်လုံး၏ ဘေးကင်းမှုကို စစ်ဆေးပါ။ ကား၏ဦးတည်ရာနှင့် ပတ်ဝန်းကျင်အခြေအနေကို အတည်ပြုပြီး သွားမည့်လမ်းကြောင်း ဘေးကင်းမှသာ စတင်မောင်းနှင်ပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"ကားသည် သွားမည့်ဦးတည်ရာဘက်သို့ လှည့်ထားပြီးဖြစ်သော်လည်း စတင်မောင်းနှင်မီ ဘေးကင်းရေးစစ်ဆေးမှုကို မကျော်ပါနှင့်။"},
+    {"label":"စာမေးပွဲအချက်","text":"စတင်မောင်းနှင်မီ ရှေ့ဘက်နှင့် ဘယ်ညာနှစ်ဖက်လုံး၏ ဘေးကင်းမှုကို စစ်ဆေးရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"ဦးတည်ရာပြောင်းလဲမှု ပြီးဆုံးသွားသဖြင့် စိတ်အေးသွားပြီး စတင်မောင်းနှင်မီ ရှေ့ဘက် သို့မဟုတ် ဘေးနှစ်ဖက်ကို လုံလောက်စွာ မစစ်ဆေးခြင်း ဖြစ်တတ်သည်။"},
+    {"label":"မှတ်သားရန်","text":"ဦးတည်ရာပြောင်းလဲမှု လုပ်ဆောင်ချက်ပြီးဆုံးသော်လည်း မောင်းနှင်မှုသည် ဆက်လက်ရှိနေပါသည်။ နောက်တစ်ဆင့်သို့ မသွားမီ ပတ်ဝန်းကျင်၏ ဘေးကင်းမှုကို စစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"စတင်မောင်းနှင်မီ ရှေ့ဘက်နှင့် ဘယ်ညာနှစ်ဖက်ကို စစ်ဆေးပြီး ဘေးကင်းကြောင်း အတည်ပြုပြီးမှ ရှေ့ဆက်ပါ။"}
+  ]
+},
+
       {
         "title": "幅寄せ",
         "ja": [
@@ -52116,7 +52794,143 @@ const MOBILE_ITEMS = [
             "text": "ဖြည်းဖြည်းချင်းမောင်းနှင်နေစဉ် စတီယာရင်ဘီးကို ကျယ်ကျယ်ပြန့်ပြန့်လှည့်ပါ။"
           }
         ]
-      }
+      },
+      {
+  "title": "幅寄せの基本操作",
+  "ja": [
+    {"label":"説明","text":"幅寄せは、車体を目標の位置に近づける操作です。前進や後退を組み合わせ、車体の向きと移動する方向を確認しながら、少しずつ位置を調整します。"},
+    {"label":"教官ワンポイント","text":"一度に大きく動かそうとせず、少し動かして停止し、車体の位置を確認しながら調整しましょう。"},
+    {"label":"検定ポイント","text":"周囲の安全を確認しながら、車体を目標の位置へ適切に移動させることが大切です。"},
+    {"label":"よくある失敗","text":"車体の移動量を確認せずに操作を続け、目標の位置を通り過ぎてしまうことがあります。"},
+    {"label":"覚えておきたいこと","text":"前進と後退では車体の動き方が異なります。車体の向きや前後の振れを確認しながら、ゆっくり調整しましょう。"},
+    {"label":"教習で使う一言","text":"少しずつ動かして、車体の位置を確認しながら幅寄せしましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Điều chỉnh xe sát vào vị trí mong muốn là thao tác đưa xe đến gần vị trí mục tiêu. Kết hợp tiến và lùi, đồng thời kiểm tra hướng xe và hướng di chuyển để điều chỉnh từng chút một."},
+    {"label":"Mẹo của giáo viên","text":"Đừng cố di chuyển một khoảng lớn cùng lúc. Hãy di chuyển một chút, dừng lại và kiểm tra vị trí xe trước khi điều chỉnh tiếp."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là đưa xe đến vị trí mục tiêu phù hợp trong khi vẫn kiểm tra an toàn xung quanh."},
+    {"label":"Lỗi thường gặp","text":"Tiếp tục thao tác mà không kiểm tra mức độ di chuyển của xe, khiến xe vượt quá vị trí mục tiêu."},
+    {"label":"Điều cần ghi nhớ","text":"Chuyển động của xe khi tiến và khi lùi khác nhau. Hãy điều chỉnh chậm rãi, đồng thời kiểm tra hướng xe và sự dịch chuyển của phần đầu và đuôi xe."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy di chuyển từng chút một và kiểm tra vị trí xe trong khi điều chỉnh."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"Lateral positioning is the operation of moving the vehicle closer to a target position. Combine forward and reverse movements, checking the vehicle's direction and path as you make small adjustments."},
+    {"label":"Instructor's tip","text":"Do not try to move a large distance at once. Move a little, stop, and check the vehicle's position before making another adjustment."},
+    {"label":"Test point","text":"It is important to move the vehicle to the intended position while checking the safety of the surrounding area."},
+    {"label":"Common mistake","text":"Continuing to maneuver without checking how far the vehicle has moved, causing it to pass the target position."},
+    {"label":"Remember","text":"The vehicle moves differently when going forward and backward. Adjust slowly while checking its direction and the movement of both ends of the vehicle."},
+    {"label":"Useful phrase in a lesson","text":"Move a little at a time and check the vehicle's position as you adjust."}
+  ],
+  "zh": [
+    {"label":"说明","text":"靠边调整是将车辆移动到目标位置附近的操作。结合前进和倒车，一边确认车身方向和移动方向，一边一点一点地调整位置。"},
+    {"label":"教练提示","text":"不要一次移动太多。先稍微移动，然后停车确认车身位置，再进行下一次调整。"},
+    {"label":"考试要点","text":"在确认周围安全的同时，将车辆适当地移动到目标位置非常重要。"},
+    {"label":"常见错误","text":"没有确认车辆移动了多少就继续操作，结果超过了目标位置。"},
+    {"label":"需要记住的事项","text":"前进和倒车时车身的移动方式不同。请确认车身方向以及车头和车尾的摆动，缓慢调整。"},
+    {"label":"教习时使用的一句话","text":"一点一点地移动，并在调整时确认车身的位置。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"O alinhamento lateral consiste em aproximar o veículo da posição desejada. Combine movimentos para a frente e para trás, verificando a direção do veículo e o sentido do movimento enquanto ajusta a posição aos poucos."},
+    {"label":"Dica do instrutor","text":"Não tente deslocar o veículo uma grande distância de uma só vez. Mova um pouco, pare e verifique a posição antes de fazer outro ajuste."},
+    {"label":"Ponto importante do exame","text":"É importante posicionar o veículo adequadamente no local desejado, verificando a segurança ao redor."},
+    {"label":"Erro comum","text":"Continuar manobrando sem verificar quanto o veículo se deslocou, fazendo com que ultrapasse a posição desejada."},
+    {"label":"O que lembrar","text":"O movimento do veículo é diferente ao avançar e ao recuar. Ajuste lentamente, verificando a direção e o movimento das partes dianteira e traseira."},
+    {"label":"Frase usada na aula","text":"Mova o veículo aos poucos e verifique sua posição durante o ajuste."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Penyesuaian posisi ke samping adalah gerakan untuk mendekatkan kendaraan ke posisi yang dituju. Gabungkan gerakan maju dan mundur sambil memeriksa arah kendaraan dan arah pergerakannya, lalu sesuaikan posisi sedikit demi sedikit."},
+    {"label":"Tips instruktur","text":"Jangan mencoba menggeser kendaraan terlalu jauh sekaligus. Bergeraklah sedikit, berhenti, lalu periksa posisi kendaraan sebelum melakukan penyesuaian berikutnya."},
+    {"label":"Poin ujian","text":"Penting untuk memindahkan kendaraan ke posisi yang dituju dengan tepat sambil memeriksa keamanan sekitar."},
+    {"label":"Kesalahan umum","text":"Terus melakukan manuver tanpa memeriksa seberapa jauh kendaraan telah bergerak sehingga melewati posisi yang dituju."},
+    {"label":"Hal yang perlu diingat","text":"Gerakan kendaraan saat maju dan mundur berbeda. Lakukan penyesuaian perlahan sambil memeriksa arah kendaraan serta pergerakan bagian depan dan belakang."},
+    {"label":"Kalimat untuk pelajaran","text":"Gerakkan kendaraan sedikit demi sedikit dan periksa posisinya saat melakukan penyesuaian."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"साइडमा मिलाउनु भनेको गाडीलाई लक्ष्य स्थानको नजिक सार्ने प्रक्रिया हो। अगाडि र पछाडि दुवै चलाएर, गाडीको दिशा र सर्ने दिशालाई जाँच गर्दै अलि-अलि गरेर स्थान मिलाउनुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"एकैपटक धेरै सार्ने प्रयास नगर्नुहोस्। अलिकति सार्नुहोस्, रोक्नुहोस् र अर्को समायोजन गर्नुअघि गाडीको स्थान जाँच गर्नुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"वरपरको सुरक्षा जाँच गर्दै गाडीलाई लक्ष्य स्थानमा उचित रूपमा सार्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"गाडी कति सरेको छ भन्ने जाँच नगरी चलाइरहँदा लक्ष्य स्थान पार हुनु।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"अगाडि र पछाडि चलाउँदा गाडीको चाल फरक हुन्छ। गाडीको दिशा र अगाडि तथा पछाडिको भागको चाल जाँच गर्दै बिस्तारै मिलाउनुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"अलि-अलि गरेर सार्नुहोस् र स्थान मिलाउँदा गाडीको स्थिति जाँच गर्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ဘေးတိုက်နေရာညှိခြင်းဆိုသည်မှာ ကားကို ရည်မှန်းထားသောနေရာသို့ နီးကပ်အောင် ရွှေ့ခြင်းဖြစ်သည်။ ရှေ့သို့နှင့် နောက်သို့ ရွေ့လျားမှုကို ပေါင်းစပ်ပြီး ကား၏ဦးတည်ရာနှင့် ရွေ့လျားမည့်ဘက်ကို စစ်ဆေးရင်း တဖြည်းဖြည်း နေရာညှိပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"တစ်ကြိမ်တည်း အများကြီးရွှေ့ရန် မကြိုးစားပါနှင့်။ အနည်းငယ်ရွှေ့ပြီး ရပ်ကာ ကား၏တည်နေရာကို စစ်ဆေးပြီးမှ ထပ်မံညှိပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"ပတ်ဝန်းကျင်၏ ဘေးကင်းမှုကို စစ်ဆေးရင်း ကားကို ရည်မှန်းထားသောနေရာသို့ သင့်လျော်စွာ ရွှေ့ရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"ကားမည်မျှရွေ့သွားသည်ကို မစစ်ဆေးဘဲ ဆက်လက်မောင်းနှင်သဖြင့် ရည်မှန်းထားသောနေရာကို ကျော်လွန်သွားခြင်း ဖြစ်တတ်သည်။"},
+    {"label":"မှတ်သားရန်","text":"ရှေ့သို့မောင်းခြင်းနှင့် နောက်သို့မောင်းခြင်းတွင် ကား၏ရွေ့လျားပုံ မတူညီပါ။ ကား၏ဦးတည်ရာနှင့် ရှေ့နောက်ပိုင်း ရွေ့လျားမှုကို စစ်ဆေးရင်း ဖြည်းဖြည်းချင်း ညှိပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"အနည်းငယ်စီ ရွှေ့ပြီး နေရာညှိနေစဉ် ကား၏တည်နေရာကို စစ်ဆေးပါ။"}
+  ]
+},
+
+{
+  "title": "幅寄せ時の安全確認",
+  "ja": [
+    {"label":"説明","text":"幅寄せをするときは、車体の前後だけでなく左右の安全も確認します。前進や後退で車体の向きが変わるため、周囲の障害物や壁、他の車との間隔に注意しましょう。"},
+    {"label":"教官ワンポイント","text":"車体の一部だけを見ず、前後左右を広く確認しながら操作しましょう。"},
+    {"label":"検定ポイント","text":"車体の前後左右の間隔を確認し、接触やコースからの逸脱を防ぐことが大切です。"},
+    {"label":"よくある失敗","text":"近づけたい側だけに注意が向き、反対側や車体の前後が障害物に近づいていることに気づかない場合があります。"},
+    {"label":"覚えておきたいこと","text":"ハンドル操作によって車体の前部や後部が外側に振れることがあります。ミラーと目視を使い、必要に応じて停止して確認しましょう。"},
+    {"label":"教習で使う一言","text":"前後左右の間隔を確認し、車体が周囲に接触しないように幅寄せしましょう。"}
+  ],
+  "vi": [
+    {"label":"Giải thích","text":"Khi điều chỉnh xe sát vào vị trí mong muốn, hãy kiểm tra an toàn không chỉ phía trước và phía sau mà cả hai bên. Vì hướng thân xe thay đổi khi tiến hoặc lùi, hãy chú ý khoảng cách với chướng ngại vật, tường và các xe khác."},
+    {"label":"Mẹo của giáo viên","text":"Đừng chỉ nhìn một phần của xe. Hãy quan sát rộng cả phía trước, phía sau và hai bên khi thao tác."},
+    {"label":"Điểm cần chú ý khi thi","text":"Điều quan trọng là kiểm tra khoảng cách ở phía trước, phía sau và hai bên xe để tránh va chạm hoặc đi ra ngoài phạm vi đường."},
+    {"label":"Lỗi thường gặp","text":"Chỉ chú ý bên cần đưa xe lại gần, không nhận ra phía đối diện hoặc đầu và đuôi xe đang tiến gần chướng ngại vật."},
+    {"label":"Điều cần ghi nhớ","text":"Khi đánh lái, phần đầu hoặc đuôi xe có thể văng ra phía ngoài. Hãy dùng gương và quan sát trực tiếp, dừng lại kiểm tra khi cần."},
+    {"label":"Câu nói dùng trong giờ học","text":"Hãy kiểm tra khoảng cách phía trước, phía sau và hai bên để xe không va chạm với những vật xung quanh."}
+  ],
+  "en": [
+    {"label":"Explanation","text":"When adjusting the vehicle sideways, check safety not only at the front and rear but also on both sides. The vehicle's direction changes when moving forward or backward, so pay attention to the clearance from obstacles, walls, and other vehicles."},
+    {"label":"Instructor's tip","text":"Do not focus on only one part of the vehicle. Check widely in front, behind, and on both sides while maneuvering."},
+    {"label":"Test point","text":"It is important to check the clearance around the front, rear, and both sides of the vehicle to prevent contact or leaving the course."},
+    {"label":"Common mistake","text":"Focusing only on the side you want to move closer to and failing to notice that the opposite side, front, or rear is getting close to an obstacle."},
+    {"label":"Remember","text":"When turning the steering wheel, the front or rear of the vehicle may swing outward. Use mirrors and direct visual checks, and stop to check whenever necessary."},
+    {"label":"Useful phrase in a lesson","text":"Check the clearance in front, behind, and on both sides so the vehicle does not touch anything around it."}
+  ],
+  "zh": [
+    {"label":"说明","text":"进行靠边调整时，不仅要确认车头和车尾的安全，也要确认左右两侧的安全。前进或倒车时车身方向会发生变化，因此要注意与障碍物、墙壁及其他车辆之间的距离。"},
+    {"label":"教练提示","text":"不要只观察车身的一部分，操作时要同时留意前方、后方和左右两侧。"},
+    {"label":"考试要点","text":"确认车头、车尾和左右两侧的间距，防止发生接触或驶出场地，这一点非常重要。"},
+    {"label":"常见错误","text":"只注意想要靠近的一侧，没有发现另一侧或车头、车尾正在接近障碍物。"},
+    {"label":"需要记住的事项","text":"转动方向盘时，车头或车尾可能向外侧摆动。请结合后视镜和直接观察，必要时停车确认。"},
+    {"label":"教习时使用的一句话","text":"确认前后左右的间距，靠边调整时不要让车身接触周围物体。"}
+  ],
+  "pt": [
+    {"label":"Explicação","text":"Ao ajustar o veículo lateralmente, verifique a segurança não apenas à frente e atrás, mas também dos dois lados. Como a direção do veículo muda ao avançar ou recuar, preste atenção à distância de obstáculos, paredes e outros veículos."},
+    {"label":"Dica do instrutor","text":"Não observe apenas uma parte do veículo. Verifique amplamente a frente, a traseira e os dois lados durante a manobra."},
+    {"label":"Ponto importante do exame","text":"É importante verificar as distâncias à frente, atrás e dos dois lados do veículo para evitar contato ou sair dos limites do percurso."},
+    {"label":"Erro comum","text":"Prestar atenção apenas ao lado que deseja aproximar e não perceber que o lado oposto, a frente ou a traseira estão se aproximando de um obstáculo."},
+    {"label":"O que lembrar","text":"Ao virar o volante, a parte dianteira ou traseira do veículo pode se projetar para fora. Use os espelhos e a observação direta, parando para verificar quando necessário."},
+    {"label":"Frase usada na aula","text":"Verifique as distâncias à frente, atrás e dos dois lados para evitar que o veículo encoste nos objetos ao redor."}
+  ],
+  "id": [
+    {"label":"Penjelasan","text":"Saat menyesuaikan posisi kendaraan ke samping, periksa keamanan bukan hanya bagian depan dan belakang, tetapi juga kedua sisi. Karena arah kendaraan berubah saat maju atau mundur, perhatikan jarak dengan rintangan, dinding, dan kendaraan lain."},
+    {"label":"Tips instruktur","text":"Jangan hanya melihat satu bagian kendaraan. Periksa area depan, belakang, dan kedua sisi secara menyeluruh saat bermanuver."},
+    {"label":"Poin ujian","text":"Penting untuk memeriksa jarak di bagian depan, belakang, dan kedua sisi kendaraan agar tidak terjadi benturan atau kendaraan keluar dari batas lintasan."},
+    {"label":"Kesalahan umum","text":"Hanya memperhatikan sisi yang ingin didekatkan sehingga tidak menyadari bahwa sisi sebaliknya atau bagian depan dan belakang kendaraan mendekati rintangan."},
+    {"label":"Hal yang perlu diingat","text":"Saat memutar setir, bagian depan atau belakang kendaraan dapat mengayun ke arah luar. Gunakan kaca spion dan pengamatan langsung, lalu berhenti untuk memeriksa jika diperlukan."},
+    {"label":"Kalimat untuk pelajaran","text":"Periksa jarak di depan, belakang, dan kedua sisi agar kendaraan tidak menyentuh benda di sekitarnya."}
+  ],
+  "ne": [
+    {"label":"व्याख्या","text":"गाडीलाई छेउमा मिलाउँदा अगाडि र पछाडि मात्र होइन, दुवै छेउको सुरक्षा पनि जाँच गर्नुहोस्। अगाडि वा पछाडि चलाउँदा गाडीको दिशा परिवर्तन हुने भएकाले अवरोध, भित्ता र अन्य गाडीसँगको दूरीमा ध्यान दिनुहोस्।"},
+    {"label":"प्रशिक्षकको सुझाव","text":"गाडीको एउटा भाग मात्र नहेर्नुहोस्। चलाउँदा अगाडि, पछाडि र दुवै छेउको अवस्था व्यापक रूपमा जाँच गर्नुहोस्।"},
+    {"label":"परीक्षाको मुख्य बुँदा","text":"ठोक्किन वा अभ्यास क्षेत्रबाहिर जान नदिन गाडीको अगाडि, पछाडि र दुवै छेउको दूरी जाँच गर्नु महत्त्वपूर्ण छ।"},
+    {"label":"सामान्य गल्ती","text":"गाडी नजिक लैजान चाहेको छेउमा मात्र ध्यान दिँदा अर्को छेउ वा अगाडि-पछाडिको भाग अवरोधको नजिक पुगेको कुरा थाहा नहुन सक्छ।"},
+    {"label":"याद राख्नुपर्ने कुरा","text":"स्टेयरिङ घुमाउँदा गाडीको अगाडिको वा पछाडिको भाग बाहिरतिर फैलिन सक्छ। ऐना र प्रत्यक्ष अवलोकन प्रयोग गर्नुहोस् र आवश्यक परे गाडी रोकेर जाँच गर्नुहोस्।"},
+    {"label":"अभ्यासमा प्रयोग हुने वाक्य","text":"गाडी वरपरका वस्तुमा नठोकियोस् भनेर अगाडि, पछाडि र दुवै छेउको दूरी जाँच गर्नुहोस्।"}
+  ],
+  "my": [
+    {"label":"ရှင်းလင်းချက်","text":"ဘေးတိုက်နေရာညှိရာတွင် ကားရှေ့နှင့် နောက်ဘက်သာမက ဘယ်ညာနှစ်ဖက်လုံး၏ ဘေးကင်းမှုကိုလည်း စစ်ဆေးပါ။ ရှေ့သို့ သို့မဟုတ် နောက်သို့ ရွေ့လျားသည့်အခါ ကား၏ဦးတည်ရာ ပြောင်းလဲနိုင်သောကြောင့် အတားအဆီးများ၊ နံရံများနှင့် အခြားကားများကြားရှိ အကွာအဝေးကို သတိထားပါ။"},
+    {"label":"ဆရာ၏အကြံပြုချက်","text":"ကား၏အစိတ်အပိုင်းတစ်ခုတည်းကိုသာ မကြည့်ပါနှင့်။ မောင်းနှင်ချိန်တွင် ရှေ့၊ နောက်၊ ဘယ်ညာနှစ်ဖက်လုံးကို ကျယ်ကျယ်ပြန့်ပြန့် စစ်ဆေးပါ။"},
+    {"label":"စာမေးပွဲအချက်","text":"တိုက်မိခြင်း သို့မဟုတ် လမ်းကြောင်းအပြင်သို့ ထွက်ခြင်းကို ကာကွယ်ရန် ကားရှေ့၊ နောက်နှင့် ဘယ်ညာနှစ်ဖက်လုံးရှိ အကွာအဝေးကို စစ်ဆေးရန် အရေးကြီးပါသည်။"},
+    {"label":"အဖြစ်များသောအမှား","text":"နီးကပ်စေလိုသောဘက်ကိုသာ အာရုံစိုက်သဖြင့် ဆန့်ကျင်ဘက် သို့မဟုတ် ကားရှေ့နောက်ပိုင်းသည် အတားအဆီးနှင့် နီးကပ်လာသည်ကို သတိမပြုမိခြင်း ဖြစ်တတ်သည်။"},
+    {"label":"မှတ်သားရန်","text":"စတီယာရင်ကို လှည့်သည့်အခါ ကားရှေ့ပိုင်း သို့မဟုတ် နောက်ပိုင်းသည် အပြင်ဘက်သို့ လွှဲထွက်နိုင်သည်။ နောက်ကြည့်မှန်နှင့် ကိုယ်တိုင်ကြည့်ရှုခြင်းကို အသုံးပြုပြီး လိုအပ်ပါက ကားကိုရပ်ကာ စစ်ဆေးပါ။"},
+    {"label":"သင်ခန်းစာတွင် အသုံးပြုသောစကား","text":"ကားသည် ပတ်ဝန်းကျင်ရှိ အရာဝတ္ထုများနှင့် မထိမိစေရန် ရှေ့၊ နောက်၊ ဘယ်ညာနှစ်ဖက်လုံးရှိ အကွာအဝေးကို စစ်ဆေးပါ။"}
+  ]
+},
+
     ]
   },
   {
