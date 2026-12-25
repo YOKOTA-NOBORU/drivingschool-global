@@ -256,10 +256,19 @@ exports.handler = async function (event) {
       };
     }
 
+ 
     const translatedTexts = {};
 
-    for (let i = 0; i < targetList.length; i++) {
-      const result = await translateForTarget(targetList[i]);
+    // 7言語を並列で翻訳する
+    const results = await Promise.all(
+      targetList.map(targetCode =>
+        translateForTarget(targetCode)
+      )
+    );
+
+    // 翻訳結果を確認する
+    for (let i = 0; i < results.length; i++) {
+      const result = results[i];
 
       if (!result.ok) {
         return {
@@ -267,6 +276,7 @@ exports.handler = async function (event) {
           headers: corsHeaders,
           body: JSON.stringify({
             error: result.error,
+            failed_language: targets[i],
             google_status: result.statusCode,
             usage
           })
@@ -280,6 +290,7 @@ exports.handler = async function (event) {
         translatedTexts[String(targetRaw).toLowerCase()] = result.text;
       }
     }
+
 
     console.log(
       logPrefix,
