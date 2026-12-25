@@ -632,11 +632,27 @@ const languageNames={
   cancelButton.className="personal-editor-cancel";
   cancelButton.textContent="キャンセル";
 
+  const resetButton=document.createElement("button");
+  resetButton.type="button";
+  resetButton.className="personal-editor-reset";
+  resetButton.textContent="この項目をデフォルトに戻す";
+  resetButton.disabled=!Object.prototype.hasOwnProperty.call(loadPersonalEdits(),item.key);
+
   function closeEditor(){
     overlay.remove();
   }
 
   cancelButton.onclick=closeEditor;
+  resetButton.onclick=()=>{
+    if(!window.confirm("この教習項目の個人編集をすべて削除して、デフォルトに戻しますか？ 個人メモは残ります。")) return;
+    const edits=loadPersonalEdits();
+    delete edits[item.key];
+    if(savePersonalEdits(edits)){
+      closeEditor();
+      render();
+      alert("この項目をデフォルトに戻しました。");
+    }
+  };
   overlay.onclick=event=>{
     if(event.target===overlay) closeEditor();
   };
@@ -746,7 +762,7 @@ const languageNames={
 };
   const actions=document.createElement("div");
   actions.className="personal-editor-actions";
-  actions.append(saveButton,cancelButton);
+  actions.append(saveButton,cancelButton,resetButton);
 
   panel.append(
     heading,
@@ -1129,6 +1145,7 @@ if ("serviceWorker" in navigator) {
 
     .personal-editor-actions{
       display:flex;
+      flex-wrap:wrap;
       gap:10px;
       margin-top:20px;
     }
@@ -1151,6 +1168,17 @@ if ("serviceWorker" in navigator) {
     .personal-editor-cancel{
       background:#e9eeeb;
       color:#333;
+    }
+
+    .personal-editor-reset{
+      flex:1 0 100% !important;
+      background:#fff4e5;
+      color:#854d0e;
+    }
+
+    .personal-editor-reset:disabled{
+      opacity:.5;
+      cursor:default;
     }
 
     .personal-edit-button{
