@@ -638,12 +638,14 @@ const languageNames={
   resetButton.textContent="この項目をデフォルトに戻す";
   resetButton.disabled=!Object.prototype.hasOwnProperty.call(loadPersonalEdits(),item.key);
 
+  let saving=false;
   function closeEditor(){
-    overlay.remove();
+    if(!saving) overlay.remove();
   }
 
   cancelButton.onclick=closeEditor;
   resetButton.onclick=()=>{
+    if(saving) return;
     if(!window.confirm("この教習項目の個人編集をすべて削除して、デフォルトに戻しますか？ 個人メモは残ります。")) return;
     const edits=loadPersonalEdits();
     delete edits[item.key];
@@ -657,109 +659,91 @@ const languageNames={
     if(event.target===overlay) closeEditor();
   };
 
-  saveButton.onclick=async()=>{
-  const block=blocks[Number(blockSelect.value)];
+  saveButton.onclick=()=>{
+  if(saving) return;
+  const blockIndex=Number(blockSelect.value);
+  const block=blocks[blockIndex];
   const category=categorySelect.value;
-
-  let index=(block.ja||[]).findIndex(
-    entry=>entry && entry.label===category
-  );
-
+  if(!block) return;
+  let index=(block.ja||[]).findIndex(entry=>entry && entry.label===category);
   if(index<0) index=categories.indexOf(category);
-
-  const textarea=fields.querySelector(
-    'textarea[data-lang="ja"]'
+  if(index<0) return;
+  const japaneseText=fields.querySelector('textarea[data-lang="ja"]')?.value||"";
+  const previous=block.ja?.[index];
+  const foreignCodes=Object.keys(LANGS);
+  const needsTranslation=Boolean(japaneseText.trim()) && (
+    previous?.text!==japaneseText || previous?.translationPending ||
+    foreignCodes.some(code=>!block[code]?.[index]?.text)
   );
-
-  const japaneseText=textarea?.value||"";
-  const translatedTexts={};
-
+  if(!Array.isArray(block.ja)) block.ja=[];
+  while(block.ja.length<=index) block.ja.push({label:categories[block.ja.length]||category,text:""});
+  block.ja[index]={...block.ja[index],label:category,text:japaneseText,translationPending:needsTranslation};
+  if(!japaneseText.trim()){
+    foreignCodes.forEach(code=>{
+      if(block[code]?.[index]) block[code][index]={...block[code][index],text:""};
+    });
+  }
+  const edits=loadPersonalEdits();
+  edits[item.key]={blocks};
+  if(!savePersonalEdits(edits)) return;
+  if(!needsTranslation){
+    closeEditor();
+    render();
+    alert("個人編集を保存しました。");
+    return;
+  }
+  saving=true;
   saveButton.disabled=true;
+  cancelButton.disabled=true;
+  resetButton.disabled=true;
   saveButton.textContent="翻訳中...";
-
-  try{
-    if(japaneseText.trim()){
+  return (async()=>{
+    let translated=false;
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),35000);
+    try{
       const deviceKey="drivingschool_translation_device_id";
       let deviceId=localStorage.getItem(deviceKey);
-
       if(!deviceId){
-        deviceId="dev_"+(
-          window.crypto&&window.crypto.randomUUID
-            ? window.crypto.randomUUID().replace(/-/g,"")
-            : Date.now().toString(36)+"_"+Math.random().toString(36).slice(2)
-        );
+        deviceId="dev_"+(window.crypto&&window.crypto.randomUUID
+          ? window.crypto.randomUUID().replace(/-/g,"")
+          : Date.now().toString(36)+"_"+Math.random().toString(36).slice(2));
         localStorage.setItem(deviceKey,deviceId);
       }
-
-      const response=await fetch(
-        "https://drivingschool-globaltalk.netlify.app/.netlify/functions/translate",
-        {
-          method:"POST",
-          headers:{
-            "Content-Type":"application/json"
-          },
-          body:JSON.stringify({
-            text:japaneseText,
-            target_langs:["vi","en","zh","pt","id","ne","my"],
-            source_lang:"JA",
-            device_id:deviceId
-          })
-        }
-      );
-
+      const response=await fetch("https://drivingschool-globaltalk.netlify.app/.netlify/functions/translate",{
+        method:"POST",headers:{"Content-Type":"application/json"},signal:controller.signal,
+        body:JSON.stringify({text:japaneseText,target_langs:foreignCodes,source_lang:"JA",device_id:deviceId})
+      });
       const data=await response.json();
-
-      if(!response.ok){
-        throw new Error(data.error||"翻訳に失敗しました");
+      if(!response.ok || !data.texts || foreignCodes.some(code=>typeof data.texts[code]!=="string" || !data.texts[code].trim())){
+        throw new Error("翻訳を取得できませんでした");
       }
-
-      if(!data.texts){
-        throw new Error("翻訳結果を取得できませんでした");
+      // Merge into the latest saved item so other changes remain intact.
+      const latest=loadPersonalEdits();
+      const savedBlock=latest[item.key]?.blocks?.[blockIndex];
+      const savedIndex=(savedBlock?.ja||[]).findIndex(entry=>entry?.label===category);
+      if(!savedBlock || savedIndex<0 || savedBlock.ja[savedIndex].text!==japaneseText || !savedBlock.ja[savedIndex].translationPending){
+        throw new Error("保存内容が変更されています");
       }
-
-      Object.assign(translatedTexts,data.texts);
-    }
-
-    allLanguageCodes.forEach(code=>{
-      if(!Array.isArray(block[code])){
-        block[code]=[];
-      }
-
-      while(block[code].length<=index){
-        block[code].push({
-          label:code==="ja"
-            ? categories[block[code].length]||category
-            : languageNames[code],
-          text:""
-        });
-      }
-
-      block[code][index]={
-        ...(block[code][index]||{}),
-        label:code==="ja"?category:languageNames[code],
-        text:code==="ja"
-          ? japaneseText
-          : translatedTexts[code]||""
-      };
-    });
-
-    const edits=loadPersonalEdits();
-    edits[item.key]={blocks};
-
-    if(savePersonalEdits(edits)){
+      foreignCodes.forEach(code=>{
+        if(!Array.isArray(savedBlock[code])) savedBlock[code]=[];
+        while(savedBlock[code].length<=savedIndex) savedBlock[code].push({label:languageNames[code],text:""});
+        savedBlock[code][savedIndex]={...savedBlock[code][savedIndex],label:languageNames[code],text:data.texts[code]};
+      });
+      savedBlock.ja[savedIndex].translationPending=false;
+      translated=savePersonalEdits(latest);
+    }catch(error){
+      console.warn("翻訳を完了できませんでした",error);
+    }finally{
+      clearTimeout(timeout);
+      saving=false;
       closeEditor();
       render();
-      alert("日本語と7言語の個人編集を保存しました。");
-    }else{
-      throw new Error("保存できませんでした");
+      alert(translated?"日本語と7言語の個人編集を保存しました。":
+        "日本語は保存しました。翻訳は未更新です。時間をおいて個人編集からもう一度「保存する」を押してください。");
     }
-
-  }catch(error){
-    alert("保存できませんでした。\n"+error.message);
-    saveButton.disabled=false;
-    saveButton.textContent="保存する";
-  }
-};
+  })();
+  };
   const actions=document.createElement("div");
   actions.className="personal-editor-actions";
   actions.append(saveButton,cancelButton,resetButton);
@@ -855,13 +839,14 @@ function renderList(){
     article.dataset.explanationIndex=String(index);
 
     const pairs=(block.ja||[])
-      .map((jp,i)=>({jp,tr:(block[lang]||[])[i]}))
+      .map((jp,i)=>({jp,tr:jp?.translationPending?null:(block[lang]||[])[i]}))
       .filter(({jp})=>jp && visibleKinds.has(jp.label))
       .map(({jp,tr})=>`
         <div class="translation-pair" data-kind="${jp.label}">
           <div class="jp-block">
             <div class="jp-label">${jp.label}</div>
             <p class="jp-text">${jp.text}</p>
+            ${jp.translationPending?'<p class="translation-pending">翻訳は未更新です。個人編集から再度保存すると翻訳を再試行します。</p>':""}
           </div>
           ${tr ? `
           <div class="foreign-block"
