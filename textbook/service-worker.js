@@ -1,4 +1,4 @@
-const CORE_CACHE = "textbook-core-v15-3lang-refresh";
+const CORE_CACHE = "textbook-core-v16-20261225";
 const PDF_CACHE = "textbook-pdf-files-v1";
 const PDFJS_CACHE = "textbook-pdfjs-runtime-v1";
 
@@ -10,8 +10,8 @@ const coreAssets = [
   "./app.js",
   "./pdf-viewer.js",
   "./data.js",
-  "./mobile-data.js",
-  "./mobile-data-3language-patch.js",
+  "./mobile-data.js?v=20261225a",
+  "./mobile-data-3language-patch.js?v=20260911a",
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png"
