@@ -1,11 +1,11 @@
-const CORE_CACHE = "textbook-core-v16-20261225";
+const CORE_CACHE = "textbook-core-v17-20261225";
 const PDF_CACHE = "textbook-pdf-files-v1";
 const PDFJS_CACHE = "textbook-pdfjs-runtime-v1";
 
 const coreAssets = [
   "./",
   "./index.html",
-  "./style.css",
+  "./style.css?v=20261225b",
   "./pdf-viewer.css",
   "./app.js",
   "./pdf-viewer.js",

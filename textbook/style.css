@@ -748,21 +748,3 @@ body {
     font-size: 19px;
   }
 }
-/* On narrow screens, keep navigation in the page so it cannot cover lessons. */
-@media (max-width: 560px) {
-  body {
-    display: flex;
-    flex-direction: column;
-    padding-bottom: calc(12px + env(safe-area-inset-bottom));
-  }
-
-  .floating-buttons {
-    position: static;
-    order: -1;
-    align-self: center;
-    width: min(100%, 760px);
-    flex-direction: row;
-    justify-content: flex-end;
-    padding: 8px 12px 0;
-  }
-}
