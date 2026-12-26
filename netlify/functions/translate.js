@@ -38,14 +38,16 @@ exports.handler = async function (event) {
     const isBatch = Array.isArray(targets) && targets.length > 0;
 
     console.log(
-      logPrefix,
-      "Request received",
-      JSON.stringify({
-        source_lang: sourceRaw,
-        target_lang: targetRaw,
-        text_length: text.length
-      })
-    );
+  logPrefix,
+  "Request received",
+  JSON.stringify({
+    source_lang: sourceRaw,
+    target_lang: targetRaw,
+    target_langs: Array.isArray(targets) ? targets : null,
+    is_batch: isBatch,
+    text_length: text.length
+  })
+);
 
     if (!text) {
       console.log(logPrefix, "No text supplied");
@@ -205,6 +207,15 @@ exports.handler = async function (event) {
             })
           });
         } catch (error) {
+          console.error(
+            logPrefix,
+            "Google request failed",
+            JSON.stringify({
+              target: targetCode,
+              message: error.message
+            })
+          );
+
           return {
             ok: false,
             statusCode: 502,
@@ -220,6 +231,21 @@ exports.handler = async function (event) {
           googleResponse.status !== 429 ||
           attempt === retryDelays.length - 1
         ) {
+          let googleErrorMessage = "";
+        try {
+         const errorData = JSON.parse(rawBody);
+          googleErrorMessage = errorData?.error?.message || "";
+            } catch {}
+
+          console.error(
+          logPrefix,
+          "Google translation failed",
+          JSON.stringify({
+            target: targetCode,
+            status: googleResponse.status,
+            message: googleErrorMessage
+            })
+          );
           return {
             ok: false,
             statusCode: googleResponse.status,
