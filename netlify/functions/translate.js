@@ -232,18 +232,19 @@ exports.handler = async function (event) {
           attempt === retryDelays.length - 1
         ) {
           let googleErrorMessage = "";
-        try {
-         const errorData = JSON.parse(rawBody);
-          googleErrorMessage = errorData?.error?.message || "";
-            } catch {}
+
+          try {
+            const errorData = JSON.parse(rawBody);
+            googleErrorMessage = errorData?.error?.message || "";
+          } catch {}
 
           console.error(
-          logPrefix,
-          "Google translation failed",
-          JSON.stringify({
-            target: targetCode,
-            status: googleResponse.status,
-            message: googleErrorMessage
+            logPrefix,
+            "Google translation failed",
+            JSON.stringify({
+              target: targetCode,
+              status: googleResponse.status,
+              message: googleErrorMessage
             })
           );
           return {
@@ -285,12 +286,18 @@ exports.handler = async function (event) {
  
     const translatedTexts = {};
 
-    // 7言語を並列で翻訳する
-    const results = await Promise.all(
-      targetList.map(targetCode =>
-        translateForTarget(targetCode)
-      )
-    );
+    // 7言語を順番に翻訳する
+    const results = [];
+
+    for (const targetCode of targetList) {
+      const result = await translateForTarget(targetCode);
+      results.push(result);
+
+      // 失敗した場合は、それ以上の翻訳を行わない
+      if (!result.ok) {
+        break;
+      }
+    }
 
     // 翻訳結果を確認する
     for (let i = 0; i < results.length; i++) {
