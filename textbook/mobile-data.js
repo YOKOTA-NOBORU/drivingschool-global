@@ -8,7 +8,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "乗り降りの前に車の周囲を確認し、ドアを少し開けて安全を確かめます。乗車後は座席、ミラー、シートベルトを調整し、ペダルやハンドルを無理なく操作できる姿勢を整えます。降車時も後方の安全を確認します。"
+            "text": "安全を意識した乗り降りや正しい運転姿勢がとれるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -24,7 +24,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "覚えておきたいこと",
-            "text": "毎回同じ順番で確認すると、ミスを防げます。"
+            "text": "乗り降りの前に車の周囲を確認し、ドアを少し開けて安全を確かめます。乗車後は座席、ミラー、シートベルトを調整し、ペダルやハンドルを無理なく操作できる姿勢を整えます。降車時も後方の安全を確認します。\n毎回同じ順番で確認すると、ミスを防げます。"
           },
           {
             "label": "教習で使う一言",
@@ -34,7 +34,7 @@ const MOBILE_ITEMS = [
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Trước khi lên hoặc xuống xe, hãy quan sát xung quanh và hé cửa để kiểm tra an toàn. Sau khi ngồi, điều chỉnh ghế, gương và cài dây an toàn để thao tác bàn đạp và vô lăng thoải mái. Khi xuống xe, hãy kiểm tra phía sau một lần nữa."
+            "text": "Điều này sẽ giúp bạn ra vào xe một cách an toàn và duy trì tư thế lái xe đúng."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -50,7 +50,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Điểm cần nhớ",
-            "text": "Việc kiểm tra theo cùng một thứ tự mỗi lần có thể giúp tránh sai sót."
+            "text": "Trước khi lên hoặc xuống xe, hãy kiểm tra xung quanh xe và mở nhẹ cửa để đảm bảo an toàn. Sau khi lái xe, hãy điều chỉnh ghế, gương, dây an toàn và điều chỉnh tư thế sao cho bạn có thể thoải mái vận hành bàn đạp và vô lăng. Đồng thời kiểm tra độ an toàn của phía sau khi xuống xe.\nKiểm tra chúng theo cùng một thứ tự mỗi lần sẽ ngăn ngừa sai sót."
           },
           {
             "label": "Câu nói dùng khi dạy lái",
@@ -60,7 +60,7 @@ const MOBILE_ITEMS = [
         "en": [
           {
             "label": "Explanation",
-            "text": "Before entering or leaving, check around the car and open the door slightly to confirm it is safe. Once seated, adjust the seat and mirrors and fasten the belt so you can reach the pedals and steering wheel comfortably. Check behind again before exiting."
+            "text": "This will help you get in and out of the vehicle with safety in mind and maintain the correct driving posture."
           },
           {
             "label": "Instructor tip",
@@ -76,7 +76,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Key point to remember",
-            "text": "Checking in the same order each time can prevent mistakes."
+            "text": "Before getting in or out of the car, check around the car and open the door slightly to make sure it's safe. After riding, adjust your seat, mirrors, and seat belt, and adjust your posture so that you can comfortably operate the pedals and steering wheel. Also check the safety of the rear when getting off the vehicle.\nChecking them in the same order each time will prevent mistakes."
           },
           {
             "label": "Useful instruction phrase",
@@ -86,7 +86,7 @@ const MOBILE_ITEMS = [
         "zh": [
           {
             "label": "说明",
-            "text": "上下车前先观察车辆周围，稍微打开车门确认安全。坐好后调整座椅和后视镜，系好安全带，确保能轻松操作踏板和方向盘。下车前再次确认后方安全。"
+            "text": "这将帮助您安全上下车并保持正确的驾驶姿势。"
           },
           {
             "label": "教练提示",
@@ -102,7 +102,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "需要记住的事",
-            "text": "每次都按相同的顺序检查可以避免出错。"
+            "text": "上下车前，检查车周围并稍微打开车门，确保安全。骑行结束后，调整座椅、后视镜、安全带，调整姿势，以便舒适地操作踏板和方向盘。下车时还要检查后方的安全。\n每次以相同的顺序检查它们可以防止错误。"
           },
           {
             "label": "教习中常用一句话",
@@ -112,7 +112,7 @@ const MOBILE_ITEMS = [
         "pt": [
           {
             "label": "Explicação",
-            "text": "Antes de entrar ou sair, observe os arredores e abra a porta só um pouco para confirmar a segurança. Ao sentar, ajuste o banco e os espelhos e coloque o cinto para alcançar os pedais e o volante sem esforço. Antes de sair, confira novamente a retaguarda."
+            "text": "Isso o ajudará a entrar e sair do veículo com a segurança em mente e a manter a postura correta ao dirigir."
           },
           {
             "label": "Dica do instrutor",
@@ -128,7 +128,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ponto para lembrar",
-            "text": "Verificar sempre na mesma ordem pode evitar erros."
+            "text": "Antes de entrar ou sair do carro, verifique ao redor do carro e abra ligeiramente a porta para ter certeza de que é seguro. Depois de pedalar, ajuste o assento, os espelhos e o cinto de segurança e ajuste sua postura para poder operar confortavelmente os pedais e o volante. Verifique também a segurança da traseira ao descer do veículo.\nVerificá-los sempre na mesma ordem evitará erros."
           },
           {
             "label": "Frase útil na instrução",
@@ -138,7 +138,7 @@ const MOBILE_ITEMS = [
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Sebelum naik atau turun, periksa sekeliling mobil dan buka pintu sedikit untuk memastikan aman. Setelah duduk, atur kursi dan kaca spion serta pasang sabuk agar pedal dan setir mudah dijangkau. Saat turun, periksa lagi bagian belakang."
+            "text": "Ini akan membantu Anda masuk dan keluar dari kendaraan dengan mempertimbangkan keselamatan dan menjaga postur mengemudi yang benar."
           },
           {
             "label": "Poin instruktur",
@@ -154,7 +154,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Hal yang perlu diingat",
-            "text": "Memeriksa dengan urutan yang sama setiap kali dapat mencegah kesalahan."
+            "text": "Sebelum masuk atau keluar mobil, periksa sekeliling mobil dan buka sedikit pintunya untuk memastikan aman. Setelah berkendara, sesuaikan tempat duduk, kaca spion, dan sabuk pengaman Anda, serta sesuaikan postur tubuh Anda agar Anda dapat mengoperasikan pedal dan roda kemudi dengan nyaman. Periksa juga keamanan bagian belakang saat turun dari kendaraan.\nMemeriksanya dalam urutan yang sama setiap kali akan mencegah kesalahan."
           },
           {
             "label": "Ungkapan saat pelajaran",
@@ -164,7 +164,7 @@ const MOBILE_ITEMS = [
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "चढ्न वा ओर्लनुअघि गाडी वरिपरि हेर्नुहोस् र ढोका अलिकति खोलेर सुरक्षित छ कि जाँच्नुहोस्। बसेपछि सिट र ऐना मिलाउनुहोस् र पेडल तथा स्टेरिङ सजिलै चलाउन सक्ने गरी बेल्ट बाँध्नुहोस्। ओर्लँदा पछाडि फेरि हेर्नुहोस्।"
+            "text": "यसले तपाईंलाई सुरक्षालाई ध्यानमा राखेर गाडी भित्र र बाहिर जान र सही ड्राइभिङ मुद्रा कायम राख्न मद्दत गर्नेछ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -180,7 +180,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "याद राख्नुपर्ने कुरा",
-            "text": "प्रत्येक पटक एउटै क्रममा जाँच गर्नाले गल्तीहरू हुनबाट जोगिन सकिन्छ।"
+            "text": "कार भित्र वा बाहिर निस्कनु अघि, कारको वरिपरि जाँच गर्नुहोस् र यो सुरक्षित छ भनेर निश्चित गर्न ढोका थोरै खोल्नुहोस्। सवारी गरेपछि, आफ्नो सिट, ऐना र सिट बेल्ट समायोजन गर्नुहोस्, र आफ्नो मुद्रा समायोजन गर्नुहोस् ताकि तपाईं आरामसँग पेडल र स्टेयरिङ ह्वील चलाउन सक्नुहुन्छ। गाडीबाट ओर्लँदा पछाडिको सुरक्षा पनि जाँच गर्नुहोस्।\nतिनीहरूलाई प्रत्येक पटक एउटै क्रममा जाँच गर्दा गल्तीहरू रोक्न सकिन्छ।"
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
@@ -190,7 +190,7 @@ const MOBILE_ITEMS = [
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ကားပေါ်မတက်မီ သို့မဟုတ် မဆင်းမီ ပတ်ဝန်းကျင်ကို ကြည့်ပြီး တံခါးကို အနည်းငယ်ဖွင့်၍ လုံခြုံမှုရှိမရှိ စစ်ဆေးပါ။ ထိုင်ပြီးနောက် ထိုင်ခုံနှင့် မှန်များကို ချိန်ကာ ခြေနင်းများနှင့် စတီယာရင်ကို လွယ်ကူစွာ သုံးနိုင်အောင် ခါးပတ်ပတ်ပါ။ ဆင်းချိန်တွင် နောက်ဘက်ကို ထပ်စစ်ပါ။"
+            "text": "၎င်းသည် သင့်အား ဘေးကင်းလုံခြုံစွာ မောင်းနှင်နိုင်စေရန်နှင့် မှန်ကန်သော မောင်းနှင်မှုပုံစံကို ထိန်းသိမ်းရန် ကူညီပေးပါမည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -206,7 +206,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "မှတ်သားရန်",
-            "text": "အကြိမ်တိုင်း အစီအစဉ်အတိုင်း စစ်ဆေးခြင်းဖြင့် အမှားများကို ကာကွယ်နိုင်ပါသည်။"
+            "text": "ကားအဝင် သို့မဟုတ် အပြင်မထွက်မီ၊ ဘေးကင်းကြောင်း သေချာစေရန် ကားပတ်ပတ်လည်ကို စစ်ဆေးပြီး တံခါးကို အနည်းငယ်ဖွင့်ပါ။ စီးနင်းပြီးနောက်၊ သင့်ထိုင်ခုံ၊ မှန်များနှင့် ထိုင်ခုံခါးပတ်တို့ကို ချိန်ညှိပြီး ခြေနင်းများနှင့် စတီယာရင်ဘီးများကို သက်တောင့်သက်သာ လည်ပတ်နိုင်စေရန် သင်၏ ကိုယ်ဟန်အနေအထားကို ချိန်ညှိပါ။ ကားပေါ်မှ ဆင်းသည့်အခါ အနောက်၏ လုံခြုံရေးကိုလည်း စစ်ဆေးပါ။\n၎င်းတို့ကို အကြိမ်တိုင်း တူညီသော အစီအစဥ်အတိုင်း စစ်ဆေးခြင်းသည် အမှားများကို တားဆီးနိုင်မည်ဖြစ်သည်။"
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
@@ -2336,7 +2336,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "ハンドル、アクセル、ブレーキなどの役割を理解し、座席から無理なく操作できるか確認します。各装置の位置や表示は車によって異なるため、発進前に指導員と確認し、周囲を見ながら落ち着いて操作します。"
+            "text": "運転装置の機能や自動車の走行の原理を理解するとともに、各装置の正しい取り扱いができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -2352,7 +2352,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "覚えておきたいこと",
-            "text": "毎回同じ順番で確認すると、ミスを防げます。"
+            "text": "ハンドル、アクセル、ブレーキなどの役割を理解し、座席から無理なく操作できるか確認します。各装置の位置や表示は車によって異なるため、発進前に指導員と確認し、周囲を見ながら落ち着いて操作します。"
           },
           {
             "label": "教習で使う一言",
@@ -2362,7 +2362,7 @@ const MOBILE_ITEMS = [
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Hiểu chức năng của vô lăng, ga và phanh, kiểm tra xem có thể thao tác thoải mái từ ghế lái không. Vị trí và ký hiệu khác nhau tùy xe, hãy cùng giáo viên kiểm tra trước khi chạy. Quan sát xung quanh và thao tác bình tĩnh."
+            "text": "Ngoài việc hiểu rõ chức năng của thiết bị lái xe và nguyên lý lái xe, học sinh sẽ có thể sử dụng đúng cách từng thiết bị."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -2378,7 +2378,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Điểm cần nhớ",
-            "text": "Việc kiểm tra theo cùng một thứ tự mỗi lần có thể giúp tránh sai sót."
+            "text": "Hiểu vai trò của vô lăng, chân ga, phanh, v.v. và đảm bảo bạn có thể vận hành chúng một cách thoải mái từ chỗ ngồi của mình. Vị trí và màn hình hiển thị của từng thiết bị khác nhau tùy thuộc vào xe, vì vậy hãy kiểm tra với người hướng dẫn trước khi bắt đầu và vận hành một cách bình tĩnh trong khi quan sát xung quanh."
           },
           {
             "label": "Câu nói dùng khi dạy lái",
@@ -2388,7 +2388,7 @@ const MOBILE_ITEMS = [
         "en": [
           {
             "label": "Explanation",
-            "text": "Learn what the steering wheel, accelerator and brakes do, and check that you can operate them comfortably from the seat. Controls vary by vehicle, so identify them with your instructor before moving. Operate calmly while watching the road."
+            "text": "In addition to understanding the functions of driving equipment and the principles of vehicle driving, students will be able to properly handle each equipment."
           },
           {
             "label": "Instructor tip",
@@ -2404,7 +2404,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Key point to remember",
-            "text": "Checking in the same order each time can prevent mistakes."
+            "text": "Understand the roles of the steering wheel, accelerator, brakes, etc., and make sure you can operate them comfortably from your seat. The location and display of each device differs depending on the car, so check with the instructor before starting, and operate calmly while looking around."
           },
           {
             "label": "Useful instruction phrase",
@@ -2414,7 +2414,7 @@ const MOBILE_ITEMS = [
         "zh": [
           {
             "label": "说明",
-            "text": "了解方向盘、油门和制动装置的作用，确认坐在驾驶座上能轻松操作。不同车辆的控制位置和标识可能不同，起步前与教练确认，操作时留意周围。"
+            "text": "除了了解驾驶设备的功能和车辆驾驶原理外，学生还将能够正确操作每种设备。"
           },
           {
             "label": "教练提示",
@@ -2430,7 +2430,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "需要记住的事",
-            "text": "每次都按相同的顺序检查可以避免出错。"
+            "text": "了解方向盘、油门、刹车等的作用，并确保您可以在座位上舒适地操作它们。根据车辆的不同，各设备的位置和显示也有所不同，因此请在开始前与教练确认，并在环顾四周的同时冷静地操作。"
           },
           {
             "label": "教习中常用一句话",
@@ -2440,7 +2440,7 @@ const MOBILE_ITEMS = [
         "pt": [
           {
             "label": "Explicação",
-            "text": "Entenda a função do volante, acelerador e freios e confira se consegue operá-los confortavelmente. Os controles variam conforme o veículo. Identifique-os com o instrutor antes de sair e opere com calma, observando o entorno."
+            "text": "Além de compreender as funções dos equipamentos de condução e os princípios da condução de veículos, os alunos serão capazes de manusear adequadamente cada equipamento."
           },
           {
             "label": "Dica do instrutor",
@@ -2456,7 +2456,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ponto para lembrar",
-            "text": "Verificar sempre na mesma ordem pode evitar erros."
+            "text": "Entenda as funções do volante, acelerador, freios, etc., e certifique-se de poder operá-los confortavelmente em seu assento. A localização e a exibição de cada dispositivo variam dependendo do carro, portanto, verifique com o instrutor antes de dar partida e opere com calma enquanto olha ao redor."
           },
           {
             "label": "Frase útil na instrução",
@@ -2466,7 +2466,7 @@ const MOBILE_ITEMS = [
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pahami fungsi setir, pedal gas, dan rem serta pastikan semuanya mudah dioperasikan dari kursi. Letak dan tanda berbeda menurut kendaraan. Kenali bersama instruktur sebelum berangkat dan operasikan dengan tenang sambil mengamati sekitar."
+            "text": "Selain memahami fungsi peralatan mengemudi dan prinsip-prinsip mengemudi kendaraan, siswa juga akan mampu menangani setiap peralatan dengan baik."
           },
           {
             "label": "Poin instruktur",
@@ -2482,7 +2482,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Hal yang perlu diingat",
-            "text": "Memeriksa dengan urutan yang sama setiap kali dapat mencegah kesalahan."
+            "text": "Pahami peran roda kemudi, akselerator, rem, dll., dan pastikan Anda dapat mengoperasikannya dengan nyaman dari tempat duduk Anda. Lokasi dan tampilan setiap perangkat berbeda-beda tergantung pada mobilnya, jadi tanyakan kepada instruktur sebelum memulai, dan operasikan dengan tenang sambil melihat sekeliling."
           },
           {
             "label": "Ungkapan saat pelajaran",
@@ -2492,7 +2492,7 @@ const MOBILE_ITEMS = [
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "स्टेरिङ, एक्सेलरेटर र ब्रेकको काम बुझेर सिटबाट सजिलै चलाउन सकिन्छ कि जाँच्नुहोस्। गाडीअनुसार नियन्त्रणको ठाउँ र चिन्ह फरक हुन्छन्। हिँड्नुअघि प्रशिक्षकसँग पहिचान गरी वरिपरि हेर्दै शान्त भएर चलाउनुहोस्।"
+            "text": "ड्राइभिङ उपकरणका कार्यहरू र सवारी साधन चलाउने सिद्धान्तहरू बुझ्नको अतिरिक्त, विद्यार्थीहरूले प्रत्येक उपकरणलाई राम्ररी ह्यान्डल गर्न सक्षम हुनेछन्।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -2508,7 +2508,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "याद राख्नुपर्ने कुरा",
-            "text": "प्रत्येक पटक एउटै क्रममा जाँच गर्नाले गल्तीहरू हुनबाट जोगिन सकिन्छ।"
+            "text": "स्टेयरिङ ह्वील, एक्सेलेटर, ब्रेक, इत्यादिको भूमिका बुझ्नुहोस् र आफ्नो सिटबाट आरामसँग चलाउन सक्नुहुन्छ भन्ने सुनिश्चित गर्नुहोस्। प्रत्येक उपकरणको स्थान र प्रदर्शन कारको आधारमा फरक हुन्छ, त्यसैले सुरु गर्नु अघि प्रशिक्षकसँग जाँच गर्नुहोस्, र वरपर हेर्दा शान्तपूर्वक सञ्चालन गर्नुहोस्।"
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
@@ -2518,7 +2518,7 @@ const MOBILE_ITEMS = [
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "စတီယာရင်၊ အရှိန်တင်စက်နှင့် ဘရိတ်တို့၏ လုပ်ဆောင်ချက်ကို သိပြီး ထိုင်ခုံမှ လွယ်ကူစွာ သုံးနိုင်ကြောင်း စစ်ပါ။ ကားအလိုက် နေရာနှင့် အမှတ်အသား ကွာနိုင်သဖြင့် မထွက်မီ သင်တန်းဆရာနှင့် စစ်ဆေးပါ။ ပတ်ဝန်းကျင်ကို ကြည့်၍ တည်ငြိမ်စွာ မောင်းပါ။"
+            "text": "ယာဉ်မောင်းကိရိယာများ၏ လုပ်ငန်းဆောင်တာများနှင့် ယာဉ်မောင်းနှင်ခြင်းဆိုင်ရာ သဘောတရားများကို နားလည်သည့်အပြင်၊ ကျောင်းသားများသည် စက်ကိရိယာတစ်ခုစီကို ကောင်းစွာကိုင်တွယ်နိုင်မည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -2534,7 +2534,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "မှတ်သားရန်",
-            "text": "အကြိမ်တိုင်း အစီအစဉ်အတိုင်း စစ်ဆေးခြင်းဖြင့် အမှားများကို ကာကွယ်နိုင်ပါသည်။"
+            "text": "စတီယာရင်ဘီး၊ အရှိန်မြှင့်စက်၊ ဘရိတ်စသည်တို့၏ အခန်းကဏ္ဍများကို နားလည်ပြီး သင့်ထိုင်ခုံမှ သက်တောင့်သက်သာ လည်ပတ်နိုင်စေရန် သေချာပါစေ။ စက်ပစ္စည်းတစ်ခုစီ၏တည်နေရာနှင့်ပြသမှုသည်ကားပေါ်တွင်မူတည်ပြီးကွဲပြားသည်၊ ထို့ကြောင့်မစတင်မီနည်းပြနှင့်စစ်ဆေးပါ၊ ပတ်ပတ်လည်ကိုကြည့်ရှုစဉ်တွင်တည်ငြိမ်စွာလုပ်ဆောင်ပါ။"
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
@@ -4664,7 +4664,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "発進前に座席、ミラー、シートベルトを整え、周囲の安全と進む方向を確認します。AT車ではブレーキを踏んで必要なレンジを選び、安全を確かめてからなめらかに動き出します。停止時は前方を見て早めに減速し、停止後も車が動かないよう保持します。"
+            "text": "正しい操作手順で発進と停止ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -4680,7 +4680,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "覚えておきたいこと",
-            "text": "毎回同じ順番で確認すると、ミスを防げます。"
+            "text": "発進前に座席、ミラー、シートベルトを整え、周囲の安全と進む方向を確認します。AT車ではブレーキを踏んで必要なレンジを選び、安全を確かめてからなめらかに動き出します。停止時は前方を見て早めに減速し、停止後も車が動かないよう保持します。"
           },
           {
             "label": "教習で使う一言",
@@ -4690,7 +4690,7 @@ const MOBILE_ITEMS = [
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Trước khi đi, chỉnh ghế và gương, cài dây, kiểm tra xung quanh và hướng đi. Với xe số tự động, giữ phanh khi chọn số rồi khởi hành êm khi an toàn. Giảm tốc sớm và giữ phanh sau khi dừng."
+            "text": "Cho phép bạn bắt đầu và ngừng sử dụng các quy trình vận hành chính xác."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -4706,7 +4706,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Điểm cần nhớ",
-            "text": "Việc kiểm tra theo cùng một thứ tự mỗi lần có thể giúp tránh sai sót."
+            "text": "Trước khi bắt đầu, hãy điều chỉnh ghế ngồi, gương và dây an toàn, đồng thời kiểm tra xung quanh để đảm bảo an toàn và hướng đi. Với xe AT, bạn đạp phanh, chọn quãng đường mong muốn, đảm bảo an toàn rồi bắt đầu di chuyển nhẹ nhàng. Khi dừng xe, hãy nhìn về phía trước, giảm tốc độ nhanh và giữ yên xe ngay cả khi đã dừng."
           },
           {
             "label": "Câu nói dùng khi dạy lái",
@@ -4716,7 +4716,7 @@ const MOBILE_ITEMS = [
         "en": [
           {
             "label": "Explanation",
-            "text": "Before moving, set the seat and mirrors, fasten your belt and check the surroundings and intended direction. In an automatic, hold the brake while selecting the range, then move off smoothly when safe. Slow early for a stop and keep the vehicle held afterward."
+            "text": "Enables you to start and stop using the correct operating procedures."
           },
           {
             "label": "Instructor tip",
@@ -4732,7 +4732,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Key point to remember",
-            "text": "Checking in the same order each time can prevent mistakes."
+            "text": "Before starting, adjust your seat, mirrors, and seat belt, and check your surroundings for safety and direction. With AT cars, you step on the brake, select the desired range, make sure it's safe, and then start moving smoothly. When stopping, look ahead, slow down quickly, and hold the vehicle still even after stopping."
           },
           {
             "label": "Useful instruction phrase",
@@ -4742,7 +4742,7 @@ const MOBILE_ITEMS = [
         "zh": [
           {
             "label": "说明",
-            "text": "起步前调整座椅和后视镜，系好安全带，确认周围和行驶方向。自动挡踩住制动选择挡位，安全后平稳起步。停车前及早减速，停稳后保持车辆不动。"
+            "text": "使您能够使用正确的操作程序来启动和停止。"
           },
           {
             "label": "教练提示",
@@ -4758,7 +4758,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "需要记住的事",
-            "text": "每次都按相同的顺序检查可以避免出错。"
+            "text": "开始之前，调整座椅、后视镜和安全带，并检查周围环境的安全性和方向。对于 AT 汽车，您踩下制动器，选择所需的范围，确保安全，然后开始平稳行驶。停车时，目视前方，迅速减速，停车后仍保持车辆静止。"
           },
           {
             "label": "教习中常用一句话",
@@ -4768,7 +4768,7 @@ const MOBILE_ITEMS = [
         "pt": [
           {
             "label": "Explicação",
-            "text": "Antes de sair, ajuste banco e espelhos, coloque o cinto e confira o entorno e a direção desejada. No automático, segure o freio ao selecionar a posição e saia suavemente quando for seguro. Reduza cedo e mantenha o carro parado após a parada."
+            "text": "Permite iniciar e parar de usar os procedimentos operacionais corretos."
           },
           {
             "label": "Dica do instrutor",
@@ -4784,7 +4784,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ponto para lembrar",
-            "text": "Verificar sempre na mesma ordem pode evitar erros."
+            "text": "Antes de começar, ajuste o assento, os espelhos e o cinto de segurança e verifique o ambiente ao seu redor quanto à segurança e direção. Com os carros AT, você pisa no freio, seleciona a faixa desejada, certifica-se de que é segura e então começa a se mover suavemente. Ao parar, olhe para frente, reduza a velocidade rapidamente e mantenha o veículo imóvel mesmo depois de parar."
           },
           {
             "label": "Frase útil na instrução",
@@ -4794,7 +4794,7 @@ const MOBILE_ITEMS = [
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Sebelum berangkat, atur kursi dan spion, pasang sabuk, lalu periksa sekitar dan arah tujuan. Pada mobil otomatis, tahan rem saat memilih posisi gigi dan mulai dengan halus bila aman. Perlambat lebih awal dan tahan rem setelah berhenti."
+            "text": "Memungkinkan Anda memulai dan berhenti menggunakan prosedur pengoperasian yang benar."
           },
           {
             "label": "Poin instruktur",
@@ -4810,7 +4810,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Hal yang perlu diingat",
-            "text": "Memeriksa dengan urutan yang sama setiap kali dapat mencegah kesalahan."
+            "text": "Sebelum memulai, sesuaikan tempat duduk, kaca spion, dan sabuk pengaman Anda, dan periksa lingkungan sekitar Anda untuk keselamatan dan arah. Dengan mobil AT, Anda menginjak rem, memilih jarak yang diinginkan, memastikan aman, lalu mulai bergerak dengan lancar. Saat berhenti, lihatlah ke depan, perlambat kecepatan dengan cepat, dan pertahankan posisi kendaraan bahkan setelah berhenti."
           },
           {
             "label": "Ungkapan saat pelajaran",
@@ -4820,7 +4820,7 @@ const MOBILE_ITEMS = [
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "हिँड्नुअघि सिट र ऐना मिलाउनुहोस्, बेल्ट बाँध्नुहोस् र वरिपरि तथा जाने दिशा जाँच्नुहोस्। अटोमेटिकमा ब्रेक थिचेर गियर छान्नुहोस् र सुरक्षित भएपछि सहज रूपमा चल्नुहोस्। रोक्न चाँडै गति घटाएर रोकिएपछि ब्रेक थिचिराख्नुहोस्।"
+            "text": "सही सञ्चालन प्रक्रियाहरू प्रयोग गर्न सुरु गर्न र रोक्न सक्षम बनाउँछ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -4836,7 +4836,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "याद राख्नुपर्ने कुरा",
-            "text": "प्रत्येक पटक एउटै क्रममा जाँच गर्नाले गल्तीहरू हुनबाट जोगिन सकिन्छ।"
+            "text": "सुरु गर्नु अघि, आफ्नो सिट, ऐना र सिट बेल्ट समायोजन गर्नुहोस्, र सुरक्षा र दिशाको लागि आफ्नो वरपरको अवस्था जाँच गर्नुहोस्। AT कारहरूसँग, तपाइँ ब्रेकमा पाइला राख्नुहुन्छ, इच्छित दायरा चयन गर्नुहोस्, सुनिश्चित गर्नुहोस् कि यो सुरक्षित छ, र त्यसपछि सहज रूपमा हिड्न सुरु गर्नुहोस्। रोकिँदा, अगाडि हेर्नुहोस्, छिटो ढिलो गर्नुहोस्, र गाडी रोकिएपछि पनि स्थिर राख्नुहोस्।"
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
@@ -4846,7 +4846,7 @@ const MOBILE_ITEMS = [
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "မထွက်မီ ထိုင်ခုံနှင့် မှန်များကို ချိန်၊ ခါးပတ်ပတ်ပြီး ပတ်ဝန်းကျင်နှင့် သွားမည့်ဘက်ကို စစ်ပါ။ အော်တိုကားတွင် ဘရိတ်နင်းထားလျက် ဂီယာရွေးပြီး လုံခြုံမှ ညင်သာစွာ ထွက်ပါ။ ရပ်ရန် စောစောနှေးကာ ရပ်ပြီးလျှင် ဘရိတ်နင်းထားပါ။"
+            "text": "မှန်ကန်သောလည်ပတ်မှုလုပ်ထုံးလုပ်နည်းများကို စတင်အသုံးပြုခြင်းအား ရပ်တန့်ရန် သင့်အား ခွင့်ပြုပေးသည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -4862,7 +4862,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "မှတ်သားရန်",
-            "text": "အကြိမ်တိုင်း အစီအစဉ်အတိုင်း စစ်ဆေးခြင်းဖြင့် အမှားများကို ကာကွယ်နိုင်ပါသည်။"
+            "text": "မစတင်မီ၊ သင့်ထိုင်ခုံ၊ မှန်များနှင့် ထိုင်ခုံခါးပတ်ကို ချိန်ညှိပြီး ဘေးကင်းစေရန်နှင့် သင့်ပတ်ဝန်းကျင်ကို လမ်းကြောင်းမှန်ပေါ်ရောက်အောင် စစ်ဆေးပါ။ AT ကားများဖြင့် သင်သည် ဘရိတ်ကို နင်းပြီး၊ လိုချင်သော အကွာအဝေးကို ရွေးပါ၊ ဘေးကင်းကြောင်း သေချာစေကာ ချောမွေ့စွာ စတင်ရွေ့လျားပါ။ ရပ်တန့်သည့်အခါ၊ ရှေ့ကိုကြည့်ပါ၊ အမြန်နှေးကွေးပြီး ရပ်တန့်သွားသည့်တိုင် ယာဉ်ကို ငြိမ်ငြိမ်ထားပါ။"
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
@@ -8469,11 +8469,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "速度の調節では、道路や交通の状況に合わせて加速、減速、一定速度の維持を行います。前方を早めに見て必要な速度を考え、アクセルとブレーキをなめらかに操作します。速度計も短く確認し、周囲への注意を続けます。"
+            "text": "速度の上げ下げや速度を保つことができるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "速度調節はアクセルとブレーキを急に使わないことが基本です。"
+            "text": "速度調節はアクセルとブレーキを急に使わないことが基本です。\n道路状況、カーブ、周囲の交通に合わせて速度を変えます。"
           },
           {
             "label": "検定ポイント",
@@ -8485,7 +8485,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "覚えておきたいこと",
-            "text": "道路状況、カーブ、周囲の交通に合わせて速度を変えます。"
+            "text": "速度の調節では、道路や交通の状況に合わせて加速、減速、一定速度の維持を行います。前方を早めに見て必要な速度を考え、アクセルとブレーキをなめらかに操作します。速度計も短く確認し、周囲への注意を続けます。"
           },
           {
             "label": "教習で使う一言",
@@ -8495,11 +8495,11 @@ const MOBILE_ITEMS = [
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Điều chỉnh tốc độ gồm tăng, giảm và giữ tốc độ phù hợp với đường và giao thông. Quan sát xa sớm, chọn tốc độ phù hợp và thao tác ga, phanh êm. Liếc nhanh đồng hồ tốc độ nhưng vẫn chú ý đường."
+            "text": "Cho phép bạn tăng tốc, giảm tốc độ và duy trì tốc độ."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Nguyên tắc cơ bản của việc kiểm soát tốc độ là tránh sử dụng chân ga và phanh đột ngột."
+            "text": "Nguyên tắc cơ bản khi điều chỉnh tốc độ là không tăng ga và phanh đột ngột.\nThay đổi tốc độ của bạn tùy theo điều kiện đường, khúc cua và giao thông xung quanh."
           },
           {
             "label": "Điểm kiểm tra",
@@ -8511,7 +8511,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Điểm cần nhớ",
-            "text": "Tốc độ thay đổi tùy thuộc vào điều kiện đường xá, khúc cua và mật độ giao thông xung quanh."
+            "text": "Điều chỉnh tốc độ bao gồm việc tăng tốc, giảm tốc và duy trì tốc độ không đổi tùy theo điều kiện đường xá và giao thông. Nhìn về phía trước và suy nghĩ về tốc độ cần thiết, sau đó nhấn ga và phanh thật nhẹ nhàng. Kiểm tra nhanh đồng hồ tốc độ của bạn và tiếp tục nhận thức được môi trường xung quanh bạn."
           },
           {
             "label": "Câu nói dùng khi dạy lái",
@@ -8521,11 +8521,11 @@ const MOBILE_ITEMS = [
         "en": [
           {
             "label": "Explanation",
-            "text": "Speed control means accelerating, slowing and maintaining speed to suit the road and traffic. Look ahead early, decide what speed is appropriate and operate the accelerator and brake smoothly. Glance briefly at the speedometer while continuing to watch the road."
+            "text": "Allows you to speed up, slow down, and maintain speed."
           },
           {
             "label": "Instructor tip",
-            "text": "The basic principle of speed control is to avoid sudden use of the accelerator and brakes."
+            "text": "The basic rule of speed adjustment is not to suddenly use the accelerator and brake.\nVary your speed according to road conditions, curves, and surrounding traffic."
           },
           {
             "label": "Test point",
@@ -8537,7 +8537,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Key point to remember",
-            "text": "The speed changes according to road conditions, curves, and surrounding traffic."
+            "text": "Speed ​​adjustment involves accelerating, decelerating, and maintaining a constant speed according to road and traffic conditions. Look ahead and think about the required speed, then operate the accelerator and brake smoothly. Check your speedometer briefly and continue to be aware of your surroundings."
           },
           {
             "label": "Useful instruction phrase",
@@ -8547,11 +8547,11 @@ const MOBILE_ITEMS = [
         "zh": [
           {
             "label": "说明",
-            "text": "速度调节包括根据道路和交通情况加速、减速及保持车速。及早观察前方，判断合适速度，平顺操作油门和制动。短暂查看速度表，同时持续注意道路。"
+            "text": "允许您加速、减速和保持速度。"
           },
           {
             "label": "教练提示",
-            "text": "速度控制的基本原则是避免突然使用油门和刹车。"
+            "text": "速度调整的基本规则是不要突然使用油门和刹车。\n根据路况、弯道和周围交通情况改变速度。"
           },
           {
             "label": "考试重点",
@@ -8563,7 +8563,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "需要记住的事",
-            "text": "车速会根据路况、弯道和周围交通情况而变化。"
+            "text": "速度调节包括根据道路和交通状况进行加速、减速和保持匀速。向前看并考虑所需的速度，然后平稳地操作油门和制动。简单检查一下车速表并继续注意周围的环境。"
           },
           {
             "label": "教习中常用一句话",
@@ -8573,11 +8573,11 @@ const MOBILE_ITEMS = [
         "pt": [
           {
             "label": "Explicação",
-            "text": "Regular a velocidade envolve acelerar, reduzir e manter o ritmo conforme a via e o trânsito. Observe à frente com antecedência, escolha uma velocidade adequada e opere acelerador e freio suavemente. Consulte rapidamente o velocímetro sem perder a atenção na via."
+            "text": "Permite acelerar, desacelerar e manter a velocidade."
           },
           {
             "label": "Dica do instrutor",
-            "text": "O princípio básico do controle de velocidade é evitar o uso repentino do acelerador e dos freios."
+            "text": "A regra básica do ajuste de velocidade é não usar repentinamente o acelerador e o freio.\nVarie sua velocidade de acordo com as condições da estrada, curvas e tráfego ao redor."
           },
           {
             "label": "Ponto do exame",
@@ -8589,7 +8589,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ponto para lembrar",
-            "text": "A velocidade varia de acordo com as condições da estrada, as curvas e o tráfego ao redor."
+            "text": "O ajuste de velocidade envolve acelerar, desacelerar e manter uma velocidade constante de acordo com as condições da estrada e do tráfego. Olhe para frente e pense na velocidade necessária, depois acione o acelerador e freie suavemente. Verifique o velocímetro brevemente e continue atento ao que está ao seu redor."
           },
           {
             "label": "Frase útil na instrução",
@@ -8599,11 +8599,11 @@ const MOBILE_ITEMS = [
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pengaturan kecepatan mencakup menambah, mengurangi, dan menjaga laju sesuai jalan dan lalu lintas. Lihat jauh ke depan, tentukan laju yang tepat, lalu gunakan gas dan rem dengan halus. Lirik speedometer sebentar sambil tetap memperhatikan jalan."
+            "text": "Memungkinkan Anda mempercepat, memperlambat, dan mempertahankan kecepatan."
           },
           {
             "label": "Poin instruktur",
-            "text": "Prinsip dasar pengendalian kecepatan adalah menghindari penggunaan pedal gas dan rem secara tiba-tiba."
+            "text": "Aturan dasar penyesuaian kecepatan adalah jangan menggunakan pedal gas dan rem secara tiba-tiba.\nVariasikan kecepatan Anda berdasarkan kondisi jalan, tikungan, dan lalu lintas di sekitarnya."
           },
           {
             "label": "Poin ujian",
@@ -8615,7 +8615,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Hal yang perlu diingat",
-            "text": "Kecepatan berubah sesuai dengan kondisi jalan, tikungan, dan lalu lintas di sekitarnya."
+            "text": "Penyesuaian kecepatan meliputi percepatan, perlambatan, dan pemeliharaan kecepatan konstan sesuai dengan kondisi jalan dan lalu lintas. Lihatlah ke depan dan pikirkan kecepatan yang dibutuhkan, lalu operasikan pedal gas dan rem dengan lancar. Periksa speedometer Anda sebentar dan terus waspada terhadap lingkungan sekitar Anda."
           },
           {
             "label": "Ungkapan saat pelajaran",
@@ -8625,11 +8625,11 @@ const MOBILE_ITEMS = [
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "गति मिलाउनु भनेको सडक र यातायातअनुसार गति बढाउनु, घटाउनु र कायम राख्नु हो। अगाडि चाँडै हेरेर उपयुक्त गति तय गर्नुहोस् र एक्सेलरेटर तथा ब्रेक सहज रूपमा चलाउनुहोस्। सडकमा ध्यान राख्दै मिटर छोटो समय हेर्नुहोस्।"
+            "text": "तपाईंलाई गति बढाउन, ढिलो गर्न, र गति कायम राख्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "गति नियन्त्रणको आधारभूत सिद्धान्त भनेको एक्सेलेटर र ब्रेकको अचानक प्रयोगबाट बच्नु हो।"
+            "text": "गति समायोजनको आधारभूत नियम अचानक एक्सेलेटर र ब्रेक प्रयोग गर्नु हुँदैन।\nसडक अवस्था, कर्भ र वरपरको ट्राफिक अनुसार आफ्नो गति बदल्नुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -8641,7 +8641,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "याद राख्नुपर्ने कुरा",
-            "text": "सडकको अवस्था, घुमाउरो र वरपरको ट्राफिक अनुसार गति परिवर्तन हुन्छ।"
+            "text": "गति समायोजनले सडक र ट्राफिक अवस्था अनुसार गति बढाउने, घटाउने र स्थिर गति कायम राख्ने समावेश गर्दछ। अगाडि हेर्नुहोस् र आवश्यक गतिको बारेमा सोच्नुहोस्, त्यसपछि एक्सेलेटर चलाउनुहोस् र सहज रूपमा ब्रेक गर्नुहोस्। आफ्नो स्पीडोमिटर छोटकरीमा जाँच गर्नुहोस् र आफ्नो वरपरको बारेमा सचेत रहनुहोस्।"
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
@@ -8651,11 +8651,11 @@ const MOBILE_ITEMS = [
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "အရှိန်ညှိခြင်းတွင် လမ်းနှင့် ယာဉ်အသွားအလာအလိုက် အရှိန်တင်ခြင်း၊ လျှော့ခြင်းနှင့် ထိန်းထားခြင်း ပါဝင်သည်။ ရှေ့ကိုစောစောကြည့်၍ သင့်တော်သောအရှိန်ကို ရွေးပြီး အရှိန်တင်ခြေနင်းနှင့် ဘရိတ်ကို ညင်သာစွာ သုံးပါ။ လမ်းကိုသတိထားလျက် အရှိန်မီတာကို ခဏကြည့်ပါ။"
+            "text": "အရှိန်မြှင့်ရန်၊ နှေးကွေးရန်နှင့် အရှိန်ကို ထိန်းသိမ်းရန် ခွင့်ပြုသည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "မြန်နှုန်းထိန်းချုပ်မှု၏ အခြေခံမူမှာ လီဗာနှင့် ဘရိတ်များကို ရုတ်တရက်အသုံးပြုခြင်းကို ရှောင်ကြဉ်ရန်ဖြစ်သည်။"
+            "text": "အရှိန်ထိန်းညှိခြင်း၏ အခြေခံစည်းမျဉ်းမှာ အရှိန်နှင့် ဘရိတ်ကို ရုတ်တရက်အသုံးမပြုရန်ဖြစ်သည်။\nလမ်းအခြေအနေ၊ လမ်းကွေ့များနှင့် ပတ်ဝန်းကျင်ယာဉ်ကြောအခြေအနေအရ သင့်အမြန်နှုန်းကို ပြောင်းလဲပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -8667,7 +8667,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "မှတ်သားရန်",
-            "text": "အမြန်နှုန်းသည် လမ်းအခြေအနေ၊ လမ်းကွေ့များနှင့် ပတ်ဝန်းကျင်ယာဉ်ကြောပိတ်ဆို့မှုပေါ် မူတည်၍ ပြောင်းလဲသည်။"
+            "text": "အမြန်နှုန်း ချိန်ညှိမှုတွင် လမ်းနှင့် ယာဉ်ကြောအခြေအနေအရ အရှိန်ထိန်းခြင်း၊ အရှိန်လျှော့ခြင်းနှင့် အဆက်မပြတ် အရှိန်ထိန်းခြင်းတို့ ပါဝင်သည်။ ရှေ့ကိုကြည့်ကာ လိုအပ်သောအမြန်နှုန်းကို စဉ်းစားပါ၊ ထို့နောက် အရှိန်နှင့် ဘရိတ်ကို ချောမွေ့စွာ လည်ပတ်ပါ။ သင့်အမြန်နှုန်းပြကိရိယာကို အတိုချုံးစစ်ဆေးပြီး သင့်ပတ်ဝန်းကျင်ကို ဆက်လက်သတိထားပါ။"
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
@@ -11430,11 +11430,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "直線やゆるいカーブでは、車線の中で安全な位置を保ち、道路の形に沿ってなめらかに進みます。前方を広く見て進路を早めに決め、歩行者、自転車、対向車との間隔に応じて位置と速度を調整します。"
+            "text": "直線やゆるいカーブにあわせた走行位置や進路がとれるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "車線の中央付近を意識し、進路を早めに確認しましょう。"
+            "text": "視点の配り方、視野のとりかたまた進路のとりかたと修正のしかたを身につけます。"
           },
           {
             "label": "検定ポイント",
@@ -11450,17 +11450,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "走行位置を確認して、まっすぐ進みましょう。"
+            "text": "直線やゆるいカーブでは、車線の中で安全な位置を保ち、道路の形に沿ってなめらかに進みます。前方を広く見て進路を早めに決め、歩行者、自転車、対向車との間隔に応じて位置と速度を調整します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Trên đường thẳng và cua nhẹ, giữ vị trí an toàn trong làn và đi êm theo hình đường. Quan sát rộng phía trước để chọn đường đi sớm. Điều chỉnh vị trí và tốc độ theo khoảng cách với người đi bộ, xe đạp và xe ngược chiều."
+            "text": "Điều này cho phép bạn tìm được vị trí và hướng lái phù hợp với những đường thẳng và những khúc cua nhẹ nhàng."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Hãy giữ xe ở giữa làn đường và kiểm tra đường đi sớm."
+            "text": "Bạn sẽ học cách thiết lập quan điểm của mình, cách thiết lập trường nhìn cũng như cách lập kế hoạch và điều chỉnh lộ trình của mình."
           },
           {
             "label": "Điểm kiểm tra",
@@ -11476,17 +11476,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Kiểm tra vị trí của bạn và tiếp tục đi thẳng."
+            "text": "Trên những đường thẳng và những khúc cua nhẹ nhàng, nó vẫn an toàn trong làn đường của mình và đi theo hình dáng của con đường một cách trơn tru. Xác định tuyến đường của bạn sớm bằng cách nhìn rộng về phía trước, đồng thời điều chỉnh vị trí và tốc độ tùy thuộc vào khoảng cách giữa bạn và người đi bộ, người đi xe đạp và các phương tiện đang chạy tới."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "On straight roads and gentle bends, keep a safe position within the lane and follow the road smoothly. Look broadly ahead to plan your path early. Adjust position and speed for clearance from pedestrians, cyclists and oncoming traffic."
+            "text": "This allows you to find a driving position and course that suit straight lines and gentle curves."
           },
           {
             "label": "Instructor tip",
-            "text": "Stay near the center of the lane and check your path early."
+            "text": "You will learn how to set your perspective, how to set your field of view, and how to plan and correct your course."
           },
           {
             "label": "Test point",
@@ -11502,17 +11502,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Check your position and proceed straight ahead."
+            "text": "In straight lines and gentle curves, it stays safely within its lane and smoothly follows the shape of the road. Determine your route early by looking widely ahead, and adjust your position and speed depending on the distance between you and pedestrians, cyclists, and oncoming vehicles."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "在直路和缓弯中，保持车道内安全位置，顺着道路平稳行驶。广泛观察前方，及早规划路线。根据与行人、自行车和对向车辆的间距调整位置和车速。"
+            "text": "这使您可以找到适合直线和平缓曲线的驾驶位置和路线。"
           },
           {
             "label": "教练提示",
-            "text": "尽量保持在车道中央附近，并提前观察好路线。"
+            "text": "您将学习如何设定您的视角，如何设定您的视野，以及如何计划和纠正您的路线。"
           },
           {
             "label": "考试重点",
@@ -11528,17 +11528,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "检查你的位置，然后径直向前走。"
+            "text": "在直线和平缓的曲线中，它可以安全地保持在车道内，并平稳地遵循道路的形状。通过广泛观察前方，尽早确定您的路线，并根据您与行人、骑自行车的人和迎面驶来的车辆之间的距离调整您的位置和速度。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Em retas e curvas suaves, mantenha uma posição segura na faixa e siga o traçado com suavidade. Observe amplamente à frente para planejar a trajetória cedo. Ajuste posição e velocidade conforme a distância de pedestres, ciclistas e veículos em sentido contrário."
+            "text": "Isto permite-lhe encontrar uma posição de condução e um percurso adequados a linhas retas e curvas suaves."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Mantenha-se próximo ao centro da faixa e verifique seu trajeto com antecedência."
+            "text": "Você aprenderá como definir sua perspectiva, como definir seu campo de visão e como planejar e corrigir seu curso."
           },
           {
             "label": "Ponto do exame",
@@ -11554,17 +11554,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Verifique sua posição e siga em frente."
+            "text": "Em linhas retas e curvas suaves, ele permanece seguro em sua faixa e segue suavemente o formato da estrada. Determine o seu percurso antecipadamente olhando para frente e ajuste a sua posição e velocidade dependendo da distância entre você e os pedestres, ciclistas e veículos que se aproximam."
           }
         ],
         "id": [
           {
             "label": "Deskripsi",
-            "text": "Di jalan lurus dan tikungan landai, jaga posisi aman dalam lajur dan ikuti bentuk jalan dengan halus. Lihat luas ke depan untuk merencanakan jalur lebih awal. Sesuaikan posisi dan laju dengan jarak dari pejalan kaki, pesepeda, dan kendaraan lawan arah."
+            "text": "Hal ini memungkinkan Anda menemukan posisi dan jalur mengemudi yang sesuai dengan garis lurus dan tikungan landai."
           },
           {
             "label": "Instruktur satu poin",
-            "text": "Tetaplah berada di dekat tengah jalur dan periksa jalur Anda sejak dini."
+            "text": "Anda akan belajar bagaimana mengatur perspektif Anda, bagaimana mengatur bidang pandang Anda, dan bagaimana merencanakan dan memperbaiki arah Anda."
           },
           {
             "label": "Poin tes",
@@ -11580,17 +11580,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Kata-kata yang digunakan dalam pelajaran",
-            "text": "Periksa posisi Anda dan lanjutkan lurus ke depan."
+            "text": "Pada jalur lurus dan tikungan landai, jalurnya tetap aman dan mengikuti bentuk jalan dengan mulus. Tentukan rute Anda lebih awal dengan melihat jauh ke depan, dan sesuaikan posisi dan kecepatan Anda tergantung pada jarak antara Anda dan pejalan kaki, pengendara sepeda, dan kendaraan yang melaju."
           }
         ],
         "ne": [
           {
             "label": "विवरण",
-            "text": "सिधा सडक र हल्का मोडमा लेनभित्र सुरक्षित स्थान राखेर सडकको आकारअनुसार सहज रूपमा चल्नुहोस्। अगाडि फराकिलो दृष्टिले हेरेर बाटो चाँडै तय गर्नुहोस्। पैदलयात्री, साइकल र विपरीत गाडीसँगको दूरीअनुसार स्थान र गति मिलाउनुहोस्।"
+            "text": "यसले तपाईंलाई ड्राइभिङ स्थिति र पाठ्यक्रम फेला पार्न अनुमति दिन्छ जुन सीधा रेखाहरू र कोमल कर्भहरू अनुरूप हुन्छ।"
           },
           {
             "label": "प्रशिक्षक एक बिन्दु",
-            "text": "लेनको केन्द्र नजिकै बस्नुहोस् र आफ्नो बाटो चाँडै जाँच गर्नुहोस्।"
+            "text": "तपाइँ तपाइँको परिप्रेक्ष्य कसरी सेट गर्ने, तपाइँको दृष्टिकोण को क्षेत्र कसरी सेट गर्ने, र तपाइँको पाठ्यक्रम कसरी योजना र सुधार गर्ने भनेर सिक्नुहुनेछ।"
           },
           {
             "label": "परीक्षण अंक",
@@ -11606,17 +11606,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "पाठहरूमा प्रयोग गरिएका शब्दहरू",
-            "text": "आफ्नो स्थिति जाँच गर्नुहोस् र सीधा अगाडि बढ्नुहोस्।"
+            "text": "सीधा रेखाहरू र कोमल कर्भहरूमा, यो आफ्नो लेन भित्र सुरक्षित रूपमा रहन्छ र सहज रूपमा सडकको आकार पछ्याउँछ। व्यापक रूपमा अगाडि हेरेर आफ्नो मार्ग चाँडै निर्धारण गर्नुहोस्, र तपाईं र पैदल यात्रीहरू, साइकल चालकहरू, र आउँदै गरेको सवारीहरू बीचको दूरीमा निर्भर गर्दै आफ्नो स्थिति र गति समायोजन गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ဖော်ပြချက်",
-            "text": "လမ်းဖြောင့်နှင့် ကွေ့ပျော့တွင် လမ်းကြောင်းအတွင်း လုံခြုံသောနေရာကို ထိန်း၍ လမ်းပုံစံအတိုင်း ညင်သာစွာမောင်းပါ။ ရှေ့ကို ကျယ်ကျယ်ကြည့်၍ လမ်းကြောင်းကို စောစောစီစဉ်ပါ။ လူ၊ စက်ဘီးနှင့် မျက်နှာချင်းဆိုင်ကားတို့၏ အကွာအဝေးအလိုက် နေရာနှင့် အရှိန်ညှိပါ။"
+            "text": "၎င်းသည် မျဉ်းဖြောင့်များနှင့် နူးညံ့သိမ်မွေ့သော အကွေ့အကောက်များနှင့် ကိုက်ညီသော မောင်းနှင်မှုအနေအထားနှင့် လမ်းကြောင်းကို ရှာဖွေနိုင်စေပါသည်။"
           },
           {
             "label": "နည်းပြဆရာက အချက်တစ်ချက်",
-            "text": "လမ်းကြောင်း၏အလယ်ဗဟိုအနီးတွင်နေပြီး သင့်လမ်းကြောင်းကို စောစောစီးစီးစစ်ဆေးပါ။"
+            "text": "သင့်အမြင်ကို သတ်မှတ်ပုံ၊ သင့်အမြင်နယ်ပယ်ကို သတ်မှတ်ပုံနှင့် သင့်သင်တန်းကို မည်ကဲ့သို့ စီစဉ်ပြီး ပြုပြင်ရမည်ကို သင် သင်ယူမည်ဖြစ်သည်။"
           },
           {
             "label": "စာမေးပွဲအမှတ်များ",
@@ -11632,7 +11632,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာများတွင်သုံးသောစကားလုံးများ",
-            "text": "သင့်အနေအထားကို စစ်ဆေးပြီး တည့်တည့်ဆက်သွားပါ။"
+            "text": "မျဉ်းဖြောင့်များနှင့် ညင်သာသော မျဉ်းကွေးများတွင် ၎င်းသည် ၎င်း၏လမ်းကြောအတွင်း လုံခြုံစွာရှိနေကာ လမ်း၏ပုံသဏ္ဍာန်အတိုင်း ချောမွေ့စွာလိုက်နေပါသည်။ ရှေ့ကို ကျယ်ကျယ်ပြန့်ပြန့်ကြည့်ခြင်းဖြင့် သင့်လမ်းကြောင်းကို စောစောစီးစီး ဆုံးဖြတ်ပြီး သင်နှင့် လမ်းသွားလမ်းလာများ၊ စက်ဘီးစီးသူများနှင့် လာမည့်ယာဉ်များကြားရှိ အကွာအဝေးပေါ်မူတည်၍ သင့်အနေအထားနှင့် အမြန်နှုန်းကို ချိန်ညှိပါ။"
           }
         ]
       },
@@ -12492,11 +12492,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "発進するときは、前方と後方の交通を見て、安全に流れへ入れる時機を選びます。周囲の確認と合図を行い、ブレーキを調整してなめらかに発進します。発進後は制限速度と前車との間隔を守りながら加速します。"
+            "text": "タイミングのよい発進と力強い加速ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "安全確認のあと、発進できる時機を逃さず、落ち着いて操作しましょう。"
+            "text": "安全確認のあと、発進できる時機を逃さず、落ち着いて操作しましょう。\n安全を確認したら、タイミングよく発進してください。"
           },
           {
             "label": "検定ポイント",
@@ -12512,17 +12512,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "安全を確認したら、タイミングよく発進してください。"
+            "text": "発進するときは、前方と後方の交通を見て、安全に流れへ入れる時機を選びます。周囲の確認と合図を行い、ブレーキを調整してなめらかに発進します。発進後は制限速度と前車との間隔を守りながら加速します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Khi khởi hành, quan sát giao thông trước và sau, chọn khoảng trống an toàn. Kiểm tra xung quanh, báo hiệu và nhả phanh có kiểm soát để đi êm. Sau đó tăng tốc trong giới hạn và giữ khoảng cách an toàn phía trước."
+            "text": "Điều này cho phép khởi động kịp thời và tăng tốc mạnh mẽ."
           },
           {
             "label": "教官ワンポイント",
-            "text": "Sau khi xác nhận an toàn, hãy tận dụng cơ hội để bắt đầu di chuyển và điều khiển xe một cách bình tĩnh."
+            "text": "Sau khi kiểm tra an toàn, đừng bỏ lỡ cơ hội cất cánh và vận hành một cách bình tĩnh.\nSau khi bạn đã xác nhận rằng nó an toàn, vui lòng cất cánh kịp thời."
           },
           {
             "label": "検定ポイント",
@@ -12538,17 +12538,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "Sau khi xác nhận an toàn, hãy bắt đầu di chuyển vào thời điểm thích hợp."
+            "text": "Khi bắt đầu, hãy quan sát tình hình giao thông phía trước và phía sau bạn và chọn thời điểm để hòa vào dòng xe một cách an toàn. Kiểm tra môi trường xung quanh, đưa ra tín hiệu, điều chỉnh phanh và khởi hành suôn sẻ. Sau khi xuất phát, hãy tăng tốc trong khi vẫn duy trì tốc độ giới hạn và khoảng cách với xe phía trước."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "To move off, observe traffic ahead and behind and choose a safe gap. Check around, signal and release the brake in a controlled way for a smooth start. Then accelerate within the speed limit while maintaining a safe gap ahead."
+            "text": "This enables timely starting and powerful acceleration."
           },
           {
             "label": "教官ワンポイント",
-            "text": "After confirming safety, take the opportunity to start moving and operate the vehicle calmly."
+            "text": "After checking the safety, do not miss the opportunity to take off and operate calmly.\nOnce you have confirmed that it is safe, please take off in a timely manner."
           },
           {
             "label": "検定ポイント",
@@ -12564,17 +12564,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "Once you've confirmed it's safe, start moving at the right time."
+            "text": "When starting, look at the traffic ahead and behind you and choose a time to safely move into the flow. Check your surroundings, give signals, adjust the brakes, and start smoothly. After starting, accelerate while maintaining the speed limit and the distance from the vehicle in front."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "起步时观察前后交通，选择安全空隙。检查周围、打转向灯并平稳松开制动起步。随后在限速内加速，同时与前车保持安全距离。"
+            "text": "这使得及时启动和强大的加速成为可能。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "确认安全后，抓住机会开始行驶，并冷静地操作车辆。"
+            "text": "检查安全后，不要错过起飞并冷静操作的机会。\n一旦确认安全，请及时起飞。"
           },
           {
             "label": "検定ポイント",
@@ -12590,17 +12590,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "确认安全后，选择合适的时机开始行动。"
+            "text": "出发时，请查看前方和后方的交通情况，然后选择安全进入车流的时间。检查周围环境，发出信号，调整刹车，然后顺利起步。启动后，在保持限制速度和与前车距离的情况下加速。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Para sair, observe o trânsito à frente e atrás e escolha uma abertura segura. Confira o entorno, sinalize e solte o freio de modo controlado para sair suavemente. Depois acelere dentro do limite, mantendo distância segura à frente."
+            "text": "Isso permite uma partida oportuna e uma aceleração poderosa."
           },
           {
             "label": "教官ワンポイント",
-            "text": "Após confirmar a segurança, aproveite a oportunidade para começar a se movimentar e conduzir o veículo com calma."
+            "text": "Após verificar a segurança, não perca a oportunidade de decolar e operar com tranquilidade.\nDepois de confirmar que é seguro, decole em tempo hábil."
           },
           {
             "label": "検定ポイント",
@@ -12616,17 +12616,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "Assim que você confirmar que é seguro, comece a se movimentar no momento certo."
+            "text": "Ao iniciar, observe o trânsito à frente e atrás de você e escolha um horário para entrar no fluxo com segurança. Verifique o que está ao seu redor, dê sinais, ajuste os freios e comece suavemente. Após a partida, acelere mantendo o limite de velocidade e a distância do veículo da frente."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Saat mulai berjalan, amati lalu lintas di depan dan belakang serta pilih celah aman. Periksa sekitar, beri sein, lalu lepas rem secara terkendali agar mobil bergerak halus. Setelah itu tambah laju dalam batas sambil menjaga jarak aman."
+            "text": "Hal ini memungkinkan start yang tepat waktu dan akselerasi yang bertenaga."
           },
           {
             "label": "Poin instruktur",
-            "text": "Setelah memastikan keamanan, manfaatkan kesempatan untuk mulai bergerak dan operasikan kendaraan dengan tenang."
+            "text": "Setelah memeriksa keamanannya, jangan lewatkan kesempatan untuk lepas landas dan beroperasi dengan tenang.\nSetelah Anda memastikan bahwa itu aman, harap berangkat tepat waktu."
           },
           {
             "label": "Poin ujian",
@@ -12642,17 +12642,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Setelah Anda memastikan keadaannya aman, mulailah bergerak pada waktu yang tepat."
+            "text": "Saat memulai, perhatikan lalu lintas di depan dan di belakang Anda dan pilih waktu untuk bergerak dengan aman mengikuti arus. Periksa sekeliling Anda, berikan sinyal, sesuaikan rem, dan mulailah dengan lancar. Setelah start, akselerasi dengan tetap menjaga batas kecepatan dan jarak dengan kendaraan di depan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "चल्न थाल्दा अगाडि र पछाडिको यातायात हेरेर सुरक्षित खाली ठाउँ छान्नुहोस्। वरिपरि जाँचेर संकेत दिनुहोस् र ब्रेक नियन्त्रण गरेर छोडी सहज रूपमा निस्कनुहोस्। त्यसपछि गति सीमाभित्र बढाउँदै अगाडिसँग सुरक्षित दूरी राख्नुहोस्।"
+            "text": "यसले समयमै सुरु हुने र शक्तिशाली प्रवेगलाई सक्षम बनाउँछ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "सुरक्षा पुष्टि गरेपछि, सवारी साधन चलाउन सुरु गर्ने र शान्तपूर्वक चलाउने अवसर लिनुहोस्।"
+            "text": "सुरक्षा जाँच गरिसकेपछि, शान्तपूर्वक उडान र सञ्चालन गर्ने मौका नभुल्नुहोस्।\nएकचोटि तपाईंले यो सुरक्षित छ भनेर पुष्टि गरिसकेपछि, कृपया समयमै बाहिर निकाल्नुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -12668,17 +12668,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "सुरक्षित छ भनी पुष्टि गरेपछि, सही समयमा सर्नु सुरु गर्नुहोस्।"
+            "text": "सुरु गर्दा, तपाईंको अगाडि र पछाडिको ट्राफिक हेर्नुहोस् र सुरक्षित रूपमा प्रवाहमा जानको लागि समय छान्नुहोस्। आफ्नो वरपरको अवस्था जाँच गर्नुहोस्, संकेतहरू दिनुहोस्, ब्रेकहरू समायोजन गर्नुहोस्, र सहज रूपमा सुरु गर्नुहोस्। स्टार्ट गरेपछि, गति सीमा र अगाडिको गाडीबाट दूरी कायम गर्दै गति बढाउनुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "စထွက်ချိန် ရှေ့နှင့်နောက် ယာဉ်အသွားအလာကိုကြည့်၍ လုံခြုံသောအချိန်နှင့် နေရာလွတ်ကို ရွေးပါ။ ပတ်ဝန်းကျင်စစ်၊ အချက်ပြပြီး ဘရိတ်ကို ထိန်း၍လွှတ်ကာ ညင်သာစွာထွက်ပါ။ ထို့နောက် သတ်မှတ်အရှိန်အတွင်း အရှိန်တင်ပြီး ရှေ့ကားနှင့် လုံခြုံသောအကွာအဝေးထားပါ။"
+            "text": "၎င်းသည် အချိန်နှင့်တပြေးညီ စတင်နိုင်ပြီး အားကောင်းသော အရှိန်ကို ရရှိစေပါသည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "ဘေးကင်းကြောင်း အတည်ပြုပြီးနောက်၊ အခွင့်အရေးကိုယူ၍ ရွေ့လျားပြီး ယာဉ်ကို တည်ငြိမ်စွာ မောင်းနှင်ပါ။"
+            "text": "ဘေးကင်းမှုကို စစ်ဆေးပြီးနောက်၊ အေးဆေးစွာ ထွက်ခွာပြီး လည်ပတ်ရန် အခွင့်အရေးကို လက်လွတ်မခံပါနှင့်။\nအန္တရာယ်ကင်းကြောင်း အတည်ပြုပြီးသည်နှင့် အချိန်မီ ထွက်ခွာပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -12694,7 +12694,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဘေးကင်းကြောင်း အတည်ပြုပြီးသည်နှင့် သင့်တော်သောအချိန်တွင် ပြောင်းရွှေ့ပါ။"
+            "text": "စတင်သည့်အခါ၊ သင့်ရှေ့နှင့်နောက်ဘက်အသွားအလာကိုကြည့်ရှုပြီး စီးဆင်းမှုထဲသို့ ဘေးကင်းစွာရွှေ့ရန် အချိန်ကိုရွေးချယ်ပါ။ သင့်ပတ်ဝန်းကျင်ကို စစ်ဆေးပါ၊ အချက်ပြမှုများ၊ ဘရိတ်ကို ချိန်ညှိကာ ချောမွေ့စွာ စတင်ပါ။ စတင်ပြီးနောက်၊အရှိန်ကန့်သတ်ချက်နှင့် ရှေ့ယာဉ်နှင့် အကွာအဝေးကို ထိန်းသိမ်းထားစဉ် အရှိန်မြှင့်ပါ။"
           }
         ]
       },
@@ -13976,11 +13976,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "停止線や前車などを目標に、必要な位置でなめらかに停止します。前方を早めに見て距離と速度を判断し、アクセルを戻して適切にブレーキをかけます。停止線がある場合は車体の先端が線を越えないようにします。"
+            "text": "予定した位置に車を停止させることができるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "停止目標を早めに見つけ、余裕を持って減速を始めましょう。"
+            "text": "停止目標を早めに見つけ、余裕を持って減速を始め、なめらかに止まりましょう。"
           },
           {
             "label": "検定ポイント",
@@ -13996,17 +13996,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "停止目標を見て、なめらかに止まりましょう。"
+            "text": "停止線や前車などを目標に、必要な位置でなめらかに停止します。前方を早めに見て距離と速度を判断し、アクセルを戻して適切にブレーキをかけます。停止線がある場合は車体の先端が線を越えないようにします。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Dừng êm đúng vị trí cần thiết, lấy vạch dừng hoặc xe trước làm mốc. Quan sát sớm, ước lượng khoảng cách và tốc độ, nhả ga rồi phanh phù hợp. Không để đầu xe vượt vạch dừng."
+            "text": "Cho phép bạn dừng xe tại một địa điểm theo kế hoạch."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Hãy xác định điểm dừng của bạn sớm và bắt đầu giảm tốc độ với đủ thời gian dự phòng."
+            "text": "Hãy sớm tìm mục tiêu dừng lại, bắt đầu giảm tốc sau một khoảng thời gian dài và dừng lại một cách suôn sẻ."
           },
           {
             "label": "Điểm kiểm tra",
@@ -14022,17 +14022,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy quan sát điểm dừng và dừng xe một cách nhẹ nhàng."
+            "text": "Nó sẽ dừng êm ái tại vị trí yêu cầu, nhắm vào vạch dừng hoặc xe phía trước. Hãy quan sát sớm về phía trước để phán đoán khoảng cách và tốc độ, sau đó giảm ga và phanh phù hợp. Nếu có vạch dừng, đảm bảo đầu xe không vượt qua vạch dừng."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Stop smoothly at the required position, using the stop line or vehicle ahead as a reference. Look ahead early, judge distance and speed, ease off the accelerator and brake appropriately. At a stop line, keep the front of the car behind it."
+            "text": "Enables you to stop the car at a planned location."
           },
           {
             "label": "Instructor tip",
-            "text": "Find your stopping point early and begin slowing down with plenty of time to spare."
+            "text": "Find your stopping target early, start decelerating with plenty of time, and come to a smooth stop."
           },
           {
             "label": "Test point",
@@ -14048,17 +14048,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Look at the stopping point and bring the vehicle to a smooth stop."
+            "text": "It will stop smoothly at the required position, aiming at the stop line or the vehicle in front. Look ahead early to judge distance and speed, then back off the gas and brake appropriately. If there is a stop line, make sure the tip of the vehicle does not cross the line."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "以停止线或前车为参照，在所需位置平稳停车。及早观察，判断距离和车速，松开油门并适当制动。有停止线时车头不可越线。"
+            "text": "使您能够将汽车停在计划的位置。"
           },
           {
             "label": "教练提示",
-            "text": "尽早找到你的终点，并预留充足的时间减速。"
+            "text": "尽早找到停车目标，用充足的时间开始减速，然后平稳停车。"
           },
           {
             "label": "考试重点",
@@ -14074,17 +14074,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "观察停车点，平稳地将车辆停下。"
+            "text": "它会平稳地停在所需位置，瞄准停车线或前方车辆。尽早向前看，判断距离和速度，然后适当减油门和刹车。如果有停车线，请确保车辆前端不会越过该线。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Pare suavemente na posição necessária, usando a linha de parada ou o veículo à frente como referência. Observe cedo, avalie distância e velocidade, alivie o acelerador e freie adequadamente. Mantenha a frente do carro antes da linha."
+            "text": "Permite parar o carro em um local planejado."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Encontre seu ponto de parada com antecedência e comece a reduzir a velocidade com bastante tempo de sobra."
+            "text": "Encontre seu objetivo de parada com antecedência, comece a desacelerar com bastante tempo e pare suavemente."
           },
           {
             "label": "Ponto do exame",
@@ -14100,17 +14100,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Observe o ponto de parada e faça com que o veículo pare suavemente."
+            "text": "Ele irá parar suavemente na posição desejada, visando a linha de parada ou o veículo da frente. Olhe com antecedência para avaliar a distância e a velocidade, depois reduza o acelerador e freie adequadamente. Se houver uma linha de parada, certifique-se de que a ponta do veículo não cruze a linha."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Berhenti halus pada posisi yang diperlukan dengan garis berhenti atau kendaraan depan sebagai patokan. Lihat lebih awal, nilai jarak dan laju, lepas gas lalu rem sesuai kebutuhan. Jangan biarkan bagian depan mobil melewati garis."
+            "text": "Memungkinkan Anda menghentikan mobil di lokasi yang direncanakan."
           },
           {
             "label": "Poin instruktur",
-            "text": "Temukan titik berhenti Anda lebih awal dan mulailah mengurangi kecepatan dengan waktu yang cukup."
+            "text": "Temukan target berhenti Anda lebih awal, mulailah mengurangi kecepatan dengan banyak waktu, dan berhentilah dengan mulus."
           },
           {
             "label": "Poin ujian",
@@ -14126,17 +14126,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Perhatikan titik pemberhentian dan hentikan kendaraan dengan mulus."
+            "text": "Ia akan berhenti dengan mulus pada posisi yang diinginkan, mengarah ke garis berhenti atau kendaraan di depannya. Lihatlah ke depan sejak dini untuk menilai jarak dan kecepatan, lalu kurangi gas dan rem dengan tepat. Jika terdapat garis berhenti, pastikan ujung kendaraan tidak melewati garis tersebut."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "स्टप लाइन वा अगाडिको गाडीलाई आधार मानेर आवश्यक स्थानमा सहज रूपमा रोक्नुहोस्। अगाडि चाँडै हेरी दूरी र गति बुझ्नुहोस्, एक्सेलरेटर छोडेर उचित ब्रेक लगाउनुहोस्। स्टप लाइन भए गाडीको अगाडिको भाग नकटाउनुहोस्।"
+            "text": "तपाईंलाई योजना गरिएको स्थानमा कार रोक्न सक्षम बनाउँछ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "आफ्नो रोकिने ठाउँ चाँडै पत्ता लगाउनुहोस् र प्रशस्त समय लिएर गति कम गर्न सुरु गर्नुहोस्।"
+            "text": "आफ्नो रोक्ने लक्ष्य चाँडै फेला पार्नुहोस्, धेरै समयको साथ ढिलो सुरु गर्नुहोस्, र एक सहज स्टपमा आउनुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -14152,17 +14152,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "रोकिने बिन्दु हेर्नुहोस् र गाडीलाई सहज रूपमा रोक्नुहोस्।"
+            "text": "यो आवश्यक स्थितिमा सहज रूपमा रोकिनेछ, स्टप लाइन वा अगाडिको गाडीलाई लक्षित गर्दै। दूरी र गतिको न्याय गर्न पहिले अगाडि हेर्नुहोस्, त्यसपछि ग्यास बन्द गर्नुहोस् र उचित रूपमा ब्रेक गर्नुहोस्। यदि त्यहाँ एक स्टप लाइन छ भने, सुनिश्चित गर्नुहोस् कि गाडीको टिप लाइन पार गर्दैन।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ရပ်မျဉ်း သို့မဟုတ် ရှေ့ကားကို အမှတ်ယူ၍ လိုအပ်သောနေရာတွင် ညင်သာစွာရပ်ပါ။ ရှေ့ကိုစောစောကြည့်၍ အကွာအဝေးနှင့် အရှိန်ကို ခန့်မှန်းပြီး အရှိန်တင်ခြေနင်းကို လွှတ်ကာ သင့်တော်စွာဘရိတ်နင်းပါ။ ကားခေါင်းသည် ရပ်မျဉ်းမကျော်စေပါနှင့်။"
+            "text": "စီစဉ်ထားသည့်နေရာ၌ ကားကိုရပ်ရန် သင့်အားခွင့်ပြုသည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "သင်ရပ်နားမည့်နေရာကို စောစောရှာဖွေပြီး အချိန်ပိုရလာသည်နှင့် အရှိန်လျှော့ပါ။"
+            "text": "သင်၏ရပ်တန့်ပစ်မှတ်ကို စောစီးစွာရှာဖွေပါ၊ အချိန်များစွာဖြင့် အရှိန်လျှော့ကာ ချောမွေ့စွာ ရပ်တန့်လိုက်ပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -14178,7 +14178,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ရပ်သည့်နေရာကိုကြည့်ပြီး ယာဉ်ကို ချောမွေ့စွာရပ်တန့်ပါ။"
+            "text": "မှတ်တိုင်မျဉ်း သို့မဟုတ် ရှေ့ယာဉ်ကို ရည်မှန်းပြီး လိုအပ်သော အနေအထားတွင် ချောမွေ့စွာ ရပ်တန့်သွားမည်ဖြစ်သည်။ အကွာအဝေးနှင့် အရှိန်ကို စောစီးစွာ ကြည့်ပါ၊ ထို့နောက် ဂတ်စ်ကို ပြန်ပိတ်ပြီး ဘရိတ်ကို သင့်လျော်သလို ချိန်ဆပါ။ မှတ်တိုင်တစ်ခုရှိလျှင် ယာဉ်၏အစွန်အဖျားသည် မျဉ်းမဖြတ်ကြောင်း သေချာပါစေ။"
           }
         ]
       },
@@ -15460,7 +15460,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "カーブや曲がり角では、道路の幅、曲がり具合、見通しに合わせて速度と走行位置を選びます。手前で減速し、対向車や歩行者、自転車を確認しながらなめらかに曲がります。出口の安全を確認してから加速します。"
+            "text": "曲がり具合に応じて走行位置を決め、速度を選ぶことができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -15480,13 +15480,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "カーブの先を見て、手前で十分に減速してください。"
+            "text": "カーブや曲がり角では、道路の幅、曲がり具合、見通しに合わせて速度と走行位置を選びます。手前で減速し、対向車や歩行者、自転車を確認しながらなめらかに曲がります。出口の安全を確認してから加速します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Ở cua và góc đường, chọn tốc độ và vị trí theo bề rộng, độ cong và tầm nhìn. Giảm tốc trước khi vào, rẽ êm khi quan sát xe ngược chiều, người đi bộ và xe đạp. Chỉ tăng tốc khi lối ra an toàn."
+            "text": "Nó cho phép bạn quyết định vị trí chạy và chọn tốc độ tùy theo mức độ uốn cong."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -15506,13 +15506,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy nhìn phía trước khúc cua và giảm tốc độ đủ trước khi đến đó."
+            "text": "Đối với những khúc cua và khúc cua, hãy chọn tốc độ và vị trí lái xe dựa trên chiều rộng của đường, mức độ khúc cua và tầm nhìn. Giảm tốc độ trước mặt bạn và rẽ nhẹ nhàng trong khi kiểm tra ô tô, người đi bộ và xe đạp đang chạy tới. Đảm bảo lối ra an toàn trước khi tăng tốc."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "At bends and corners, choose speed and position for the road width, shape and visibility. Slow before entering and turn smoothly while checking oncoming traffic, pedestrians and cyclists. Accelerate only when the exit is safe."
+            "text": "It allows you to decide the running position and select the speed depending on the degree of the bend."
           },
           {
             "label": "Instructor tip",
@@ -15532,13 +15532,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Look ahead to the curve and slow down sufficiently before reaching it."
+            "text": "For curves and bends, choose your speed and driving position based on the width of the road, the degree of the bend, and visibility. Slow down in front of you and make a smooth turn while checking for oncoming cars, pedestrians, and bicycles. Make sure the exit is safe before accelerating."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "在弯道和拐角，根据路宽、弯度和视野选择车速及位置。入弯前减速，注意对向车辆、行人和自行车，平稳转弯。确认出口安全后再加速。"
+            "text": "它允许您根据弯曲程度决定跑步位置并选择速度。"
           },
           {
             "label": "教练提示",
@@ -15558,13 +15558,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "提前观察弯道，并在到达弯道前充分减速。"
+            "text": "对于弯道和弯道，请根据道路宽度、弯道程度和能见度选择速度和驾驶位置。在前方减速并平稳转弯，同时检查迎面驶来的汽车、行人和自行车。加速前确保出口安全。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Em curvas e esquinas, escolha velocidade e posição conforme largura, traçado e visibilidade. Reduza antes e faça a curva suavemente, observando trânsito contrário, pedestres e ciclistas. Acelere só quando a saída estiver segura."
+            "text": "Permite decidir a posição de corrida e selecionar a velocidade dependendo do grau da curva."
           },
           {
             "label": "Dica do instrutor",
@@ -15584,13 +15584,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Antecipe a curva e reduza a velocidade o suficiente antes de chegar nela."
+            "text": "Para curvas e curvas, escolha sua velocidade e posição de direção com base na largura da estrada, no grau da curva e na visibilidade. Diminua a velocidade à sua frente e faça uma curva suave enquanto verifica se há carros, pedestres e bicicletas que se aproximam. Certifique-se de que a saída é segura antes de acelerar."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Di tikungan dan sudut jalan, pilih laju serta posisi sesuai lebar, bentuk, dan jarak pandang. Perlambat sebelum masuk dan belok halus sambil memeriksa kendaraan lawan arah, pejalan kaki, serta pesepeda. Percepat hanya setelah jalan keluar aman."
+            "text": "Hal ini memungkinkan Anda untuk menentukan posisi lari dan memilih kecepatan tergantung pada tingkat tikungan."
           },
           {
             "label": "Poin instruktur",
@@ -15610,13 +15610,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Perhatikan tikungan di depan dan kurangi kecepatan secukupnya sebelum mencapainya."
+            "text": "Untuk tikungan dan tikungan, pilih kecepatan dan posisi mengemudi berdasarkan lebar jalan, derajat tikungan, dan jarak pandang. Pelankan kecepatan di depan Anda dan belok mulus sambil memeriksa mobil, pejalan kaki, dan sepeda yang melaju. Pastikan pintu keluar aman sebelum berakselerasi."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "मोड र चोकको कुनामा सडकको चौडाइ, आकार र दृश्यताअनुसार गति र स्थान छान्नुहोस्। पस्नुअघि ढिलो गरेर विपरीत गाडी, पैदलयात्री र साइकल हेर्दै सहज रूपमा मोड्नुहोस्। निकास सुरक्षित भएपछि मात्र गति बढाउनुहोस्।"
+            "text": "यसले तपाइँलाई चलिरहेको स्थिति निर्णय गर्न र मोडको डिग्रीको आधारमा गति चयन गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -15636,13 +15636,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "घुमाउरो बाटोतिर हेर्नुहोस् र त्यहाँ पुग्नु अघि पर्याप्त गति कम गर्नुहोस्।"
+            "text": "कर्भ र बेन्डहरूका लागि, सडकको चौडाइ, मोडको डिग्री र दृश्यताको आधारमा आफ्नो गति र ड्राइभिङ स्थिति छनौट गर्नुहोस्। तपाईंको अगाडि ढिलो हुनुहोस् र आउँदै गरेको कार, पैदल यात्रीहरू र साइकलहरू जाँच गर्दा सहज मोड लिनुहोस्। सुनिश्चित गर्नुहोस् कि निकास छिटो हुनु अघि सुरक्षित छ।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ကွေ့နှင့် လမ်းထောင့်တွင် လမ်းအကျယ်၊ ကွေ့ပုံနှင့် မြင်ကွင်းအလိုက် အရှိန်နှင့်နေရာကို ရွေးပါ။ မဝင်မီနှေးပြီး မျက်နှာချင်းဆိုင်ကား၊ လူနှင့် စက်ဘီးကို စစ်လျက် ညင်သာစွာကွေ့ပါ။ အထွက်လုံခြုံမှ အရှိန်တင်ပါ။"
+            "text": "၎င်းသည် သင့်အား ပြေးနေသည့် အနေအထားကို ဆုံးဖြတ်နိုင်ပြီး ကွေးသည့်ဒီဂရီပေါ်မူတည်၍ အမြန်နှုန်းကို ရွေးချယ်နိုင်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -15662,7 +15662,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "မျဉ်းကွေးသို့ ရှေ့သို့ကြည့်ပြီး မရောက်မီ လုံလောက်သော အရှိန်လျှော့ပါ။"
+            "text": "အကွေ့အကောက်များနှင့် အကွေ့အကောက်များအတွက်၊ လမ်း၏အကျယ်၊ ကွေး၏ဒီဂရီနှင့် မြင်နိုင်စွမ်းပေါ်မူတည်၍ သင်၏အမြန်နှုန်းနှင့် မောင်းနှင်မှုအနေအထားကို ရွေးချယ်ပါ။ သင့်ရှေ့တွင် အရှိန်လျှော့ပြီး လာမည့်ကားများ၊ လမ်းသွားလမ်းလာများနှင့် စက်ဘီးများကို စစ်ဆေးနေစဉ် ချောမွေ့စွာကွေ့ပါ။ အရှိန်မမြှင့်မီ ထွက်ပေါက်သည် ဘေးကင်းကြောင်း သေချာပါစေ။"
           }
         ]
       },
@@ -16944,11 +16944,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "坂道では傾斜によって速度が変わり、停止時には車が前後に動くおそれがあります。見通しと路面を確認し、速度や走行レンジを車に合うよう調整します。停止と発進ではブレーキを確実に使い、後退を防ぎます。"
+            "text": "こう配に応じて速度とレンジを選ぶことができ、坂の途中で停止し、後退することなく発進することができるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "坂道では速度を早めに調整し、エンジンブレーキを上手に使いましょう。"
+            "text": "坂道では速度を早めに調整し、坂道発進では後退しないようにアクセルを少し踏みましょう。\n下り坂ではエンジンブレーキを上手に使いましょう。"
           },
           {
             "label": "検定ポイント",
@@ -16964,17 +16964,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "エンジンブレーキを使いましょう。坂道発進では後退しないようにアクセルを少し踏みましょう。"
+            "text": "坂道では傾斜によって速度が変わり、停止時には車が前後に動くおそれがあります。見通しと路面を確認し、速度や走行レンジを車に合うよう調整します。停止と発進ではブレーキを確実に使い、後退を防ぎます。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Trên dốc, độ nghiêng làm thay đổi tốc độ và xe dừng có thể trôi. Xem tầm nhìn, mặt đường và chọn tốc độ, vị trí số phù hợp với xe. Khi dừng hoặc đi, dùng phanh chắc chắn để tránh trôi lùi."
+            "text": "Bạn có thể chọn tốc độ và phạm vi tùy theo độ dốc, cho phép bạn dừng giữa dốc và xuất phát mà không cần lùi xe."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Khi lên dốc, hãy điều chỉnh tốc độ sớm và tận dụng tốt phanh động cơ."
+            "text": "Điều chỉnh tốc độ sớm trên đường dốc và nhấn nhẹ ga để tránh lùi xe khi xuất phát trên đường dốc.\nTận dụng tốt phanh động cơ khi xuống dốc."
           },
           {
             "label": "Điểm kiểm tra",
@@ -16990,17 +16990,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Sử dụng phanh động cơ. Khi khởi hành trên dốc, nhấn nhẹ chân ga để tránh xe lăn về phía sau."
+            "text": "Trên đường dốc, tốc độ thay đổi tùy theo độ dốc và xe có thể di chuyển tới lui khi dừng lại. Kiểm tra tầm nhìn và điều kiện đường, đồng thời điều chỉnh tốc độ và phạm vi cho phù hợp với xe của bạn. Đảm bảo sử dụng phanh khi dừng và khởi động để tránh lùi xe."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "On slopes, speed changes with the grade and a stopped car may roll. Check visibility and the road, and choose speed and drive range appropriate to the vehicle. Use the brakes securely when stopping and starting to prevent rollback."
+            "text": "You can choose the speed and range depending on the slope, allowing you to stop in the middle of a slope and start without backing up."
           },
           {
             "label": "Instructor tip",
-            "text": "When going uphill, adjust your speed early and make good use of engine braking."
+            "text": "Adjust your speed early on slopes, and press the accelerator slightly to avoid backing up when starting on a slope.\nMake good use of engine braking when going downhill."
           },
           {
             "label": "Test point",
@@ -17016,17 +17016,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Use engine braking. When starting on a hill, lightly press the accelerator to prevent rolling backward."
+            "text": "On a slope, the speed changes depending on the slope, and the car may move back and forth when stopped. Check visibility and road conditions, and adjust speed and range to suit your vehicle. Make sure to use the brakes when stopping and starting to prevent backing up."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "坡道上车速会随坡度变化，停车时车辆可能溜动。观察视野和路面，按车辆情况调整车速及行驶挡位。停车和起步时可靠使用制动，防止后溜。"
+            "text": "您可以根据坡度选择速度和范围，让您可以在坡道中间停止并启动而无需倒车。"
           },
           {
             "label": "教练提示",
-            "text": "上坡时，要提前调整车速，并充分利用发动机制动。"
+            "text": "上坡时尽早调整速度，起步时轻踩油门，避免倒车。\n下坡时充分利用发动机制动。"
           },
           {
             "label": "考试重点",
@@ -17042,17 +17042,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "利用发动机制动。在坡道上起步时，轻踩油门以防止车辆后溜。"
+            "text": "在斜坡上，速度根据坡度而变化，车辆停止时可能会前后移动。检查能见度和道路状况，并调整速度和范围以适合您的车辆。停车和起步时一定要使用刹车，防止倒车。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Nas rampas, a inclinação altera a velocidade e o carro parado pode rolar. Confira a visibilidade e o piso e escolha velocidade e posição de condução adequadas ao veículo. Use os freios com segurança ao parar e sair para evitar recuo."
+            "text": "Você pode escolher a velocidade e o alcance dependendo da inclinação, permitindo parar no meio de uma inclinação e começar sem recuar."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Ao subir ladeiras, ajuste a velocidade com antecedência e utilize bem o freio motor."
+            "text": "Ajuste a velocidade antecipadamente em declives e pressione levemente o acelerador para evitar recuar ao iniciar em um declive.\nFaça bom uso do freio motor ao descer ladeiras."
           },
           {
             "label": "Ponto do exame",
@@ -17068,17 +17068,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Use o freio motor. Ao arrancar em uma ladeira, pressione levemente o acelerador para evitar que o veículo recue."
+            "text": "Em um declive, a velocidade muda dependendo do declive e o carro pode se mover para frente e para trás quando parado. Verifique a visibilidade e as condições da estrada e ajuste a velocidade e o alcance de acordo com o seu veículo. Certifique-se de usar os freios ao parar e dar partida para evitar recuar."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Di jalan miring, laju berubah karena kemiringan dan mobil yang berhenti dapat menggelinding. Periksa pandangan dan jalan, lalu atur laju serta posisi gigi sesuai kendaraan. Gunakan rem dengan mantap saat berhenti dan mulai agar tidak mundur."
+            "text": "Anda dapat memilih kecepatan dan jangkauan tergantung pada kemiringannya, sehingga Anda dapat berhenti di tengah lereng dan memulai tanpa mundur."
           },
           {
             "label": "Poin instruktur",
-            "text": "Saat menanjak, sesuaikan kecepatan Anda sejak dini dan manfaatkan pengereman mesin dengan baik."
+            "text": "Sesuaikan kecepatan Anda sejak awal di tanjakan, dan tekan pedal gas sedikit untuk menghindari mundur saat memulai di tanjakan.\nManfaatkan engine brake dengan baik saat menuruni bukit."
           },
           {
             "label": "Poin ujian",
@@ -17094,17 +17094,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Gunakan pengereman mesin. Saat memulai di tanjakan, tekan pedal gas sedikit untuk mencegah kendaraan mundur."
+            "text": "Di suatu tanjakan, kecepatan berubah tergantung kemiringannya, dan mobil dapat bergerak maju mundur saat berhenti. Periksa jarak pandang dan kondisi jalan, serta sesuaikan kecepatan dan jangkauan agar sesuai dengan kendaraan Anda. Pastikan untuk menggunakan rem saat berhenti dan mulai untuk mencegah mundur."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "ढलानमा उचाइअनुसार गति बदलिन्छ र रोकिएको गाडी गुड्न सक्छ। दृश्यता र सडक हेरेर गाडीअनुकूल गति र गियर छान्नुहोस्। रोक्दा र चल्दा पछाडि नसरियोस् भनेर ब्रेक राम्ररी प्रयोग गर्नुहोस्।"
+            "text": "तपाईं ढलानको बीचमा रोक्न र ब्याकअप नगरी सुरु गर्न अनुमति दिँदै ढलानको आधारमा गति र दायरा छनौट गर्न सक्नुहुन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "उकालो चढ्दा, आफ्नो गति चाँडै समायोजन गर्नुहोस् र इन्जिन ब्रेकिङको राम्रो प्रयोग गर्नुहोस्।"
+            "text": "ढलानहरूमा चाँडै आफ्नो गति समायोजन गर्नुहोस्, र ढलानमा सुरु गर्दा ब्याकअप हुनबाट जोगिन एक्सेलेटरलाई थोरै थिच्नुहोस्।\nडाउनहिलमा जाँदा इन्जिन ब्रेकिङको राम्रो प्रयोग गर्नुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -17120,17 +17120,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "इन्जिन ब्रेकिङ प्रयोग गर्नुहोस्। पहाडमा सुरु गर्दा, पछाडि नघुम्न एक्सेलेरेटरलाई हल्का थिच्नुहोस्।"
+            "text": "ढलानमा, ढलानको आधारमा गति परिवर्तन हुन्छ, र कार रोकिँदा अगाडि पछाडि जान सक्छ। दृश्यता र सडक अवस्थाहरू जाँच गर्नुहोस्, र गति र दायरा समायोजन गर्नुहोस् तपाईंको गाडी अनुरूप। रोक्न र ब्याकअप रोक्न सुरु गर्दा ब्रेक प्रयोग गर्न निश्चित गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းစောင်းတွင် စောင်းမှုအလိုက် အရှိန်ပြောင်းပြီး ရပ်ထားသောကား လိမ့်နိုင်သည်။ မြင်ကွင်းနှင့် လမ်းကိုစစ်၍ ကားနှင့်သင့်တော်သောအရှိန်၊ ဂီယာကို ရွေးပါ။ ရပ်ချိန်နှင့် ထွက်ချိန်တွင် ဘရိတ်ကို သေချာသုံး၍ နောက်မလိမ့်စေပါနှင့်။"
+            "text": "ဆင်ခြေလျှောပေါ် မူတည်၍ အမြန်နှုန်းနှင့် အကွာအဝေးကို သင်ရွေးချယ်နိုင်ပြီး ကုန်းစောင်းတစ်ခု၏အလယ်တွင် ရပ်ကာ အရန်မတက်ဘဲ စတင်နိုင်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "တောင်တက်သည့်အခါ သင့်အမြန်နှုန်းကို စောစောစီးစီး ချိန်ညှိပြီး အင်ဂျင်ဘရိတ်ကို ကောင်းစွာအသုံးပြုပါ။"
+            "text": "တောင်စောင်းများတွင် သင်၏အရှိန်ကို စောစီးစွာ ချိန်ညှိပြီး ကုန်းစောင်းတစ်ခုတွင် စတင်သည့်အခါ အရန်သိမ်းခြင်းကို ရှောင်ရှားရန် အရှိန်မြှင့်စက်ကို အနည်းငယ်နှိပ်ပါ။\nတောင်ဆင်းချိန်တွင် အင်ဂျင်ဘရိတ်ကို ကောင်းစွာအသုံးပြုပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -17146,7 +17146,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "အင်ဂျင်ဘရိတ်ကိုသုံးပါ။ တောင်ကုန်းပေါ်တွင် စက်နှိုးသည့်အခါ နောက်ပြန်လိမ့်မသွားစေရန် လီဗာကို ညင်သာစွာနှိပ်ပါ။"
+            "text": "ဆင်ခြေလျှောတစ်ခုတွင်၊ ကုန်းစောင်းပေါ် မူတည်၍ အရှိန်ပြောင်းကာ ရပ်သွားသည့်အခါ ကားသည် နောက်ပြန်ရွေ့သွားနိုင်သည်။ မြင်နိုင်စွမ်းနှင့် လမ်းအခြေအနေများကို စစ်ဆေးပြီး သင့်ယာဉ်နှင့်လိုက်ဖက်ရန် အမြန်နှုန်းနှင့် အကွာအဝေးကို ချိန်ညှိပါ။ မိတ္တူကူးခြင်းကို တားဆီးရန် ရပ်တန့်ရန်နှင့် စတင်သည့်အခါ ဘရိတ်ကို အသုံးပြုရန် သေချာပါစေ။"
           }
         ]
       },
@@ -18217,7 +18217,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "後退するときは、進む先と車の左右に人や障害物がないか確認します。ミラーと目視を併用し、周囲を見続けながら歩く程度の低い速度で進みます。進路が見えないときや危険を感じたときは停止します。"
+            "text": "適切な進路と速度を選んで後退ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -18237,13 +18237,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "後方を確認して、ゆっくり後退してください。"
+            "text": "後退するときは、進む先と車の左右に人や障害物がないか確認します。ミラーと目視を併用し、周囲を見続けながら歩く程度の低い速度で進みます。進路が見えないときや危険を感じたときは停止します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Trước và trong khi lùi, kiểm tra đường đi và hai bên xem có người hay vật cản. Kết hợp gương với nhìn trực tiếp, lùi chậm ở tốc độ đi bộ. Dừng nếu không nhìn rõ hoặc thấy nguy hiểm."
+            "text": "Chọn một khóa học và tốc độ phù hợp để bạn có thể sao lưu."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -18263,13 +18263,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Kiểm tra phía sau và lùi xe từ từ."
+            "text": "Khi lùi xe, hãy kiểm tra xem có người hoặc chướng ngại vật ở hướng bạn đang đi và ở bên trái và bên phải xe của bạn hay không. Sử dụng kết hợp gương và kiểm tra trực quan, đồng thời tiến hành với tốc độ đi bộ chậm trong khi vẫn để ý đến xung quanh. Dừng lại nếu bạn không nhìn thấy đường đi hoặc cảm thấy nguy hiểm."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Before and during reversing, check the path and both sides for people and obstacles. Use mirrors and direct observation together, and move at a slow walking pace. Stop if the path is not visible or you sense danger."
+            "text": "Choose an appropriate course and speed so you can back up."
           },
           {
             "label": "Instructor tip",
@@ -18289,13 +18289,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Check behind you and reverse slowly."
+            "text": "When reversing, check for people or obstacles in the direction you are heading and to the left and right of your vehicle. Use a combination of mirrors and visual inspection, and proceed at a slow walking speed while keeping an eye on your surroundings. Stop if you cannot see the route or feel danger."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "倒车前及倒车时，检查路线和两侧有无人员及障碍物。结合后视镜与直接观察，以步行般的低速移动。看不清路线或感觉危险时停车。"
+            "text": "选择适当的路线和速度，以便您可以备份。"
           },
           {
             "label": "教练提示",
@@ -18315,13 +18315,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "检查后方并缓慢倒车。"
+            "text": "倒车时，请检查您行驶方向以及车辆左侧和右侧是否有人或障碍物。结合使用镜子和目视检查，以缓慢的步行速度前进，同时留意周围环境。如果您看不到路线或感到危险，请停下来。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Antes e durante a ré, confira o trajeto e os lados à procura de pessoas e obstáculos. Combine espelhos e visão direta e avance de ré devagar, à velocidade de caminhada. Pare se não enxergar ou perceber perigo."
+            "text": "Escolha um curso e velocidade apropriados para que você possa fazer backup."
           },
           {
             "label": "Dica do instrutor",
@@ -18341,13 +18341,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Olhe para trás e dê marcha à ré lentamente."
+            "text": "Ao fazer marcha-atrás, verifique se há pessoas ou obstáculos na direção que você está seguindo e à esquerda e à direita do veículo. Use uma combinação de espelhos e inspeção visual e prossiga em uma velocidade lenta enquanto fica de olho no que está ao seu redor. Pare se não conseguir ver a rota ou sentir perigo."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Sebelum dan selama mundur, cek jalur dan kedua sisi untuk orang atau halangan. Gunakan spion dan pandangan langsung bersama, lalu mundur pelan secepat orang berjalan. Berhenti bila jalur tak terlihat atau ada bahaya."
+            "text": "Pilih jalur dan kecepatan yang sesuai sehingga Anda dapat melakukan cadangan."
           },
           {
             "label": "Poin instruktur",
@@ -18367,13 +18367,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Periksa bagian belakang Anda dan mundurlah perlahan."
+            "text": "Saat mundur, periksa apakah ada orang atau rintangan di arah yang Anda tuju dan di kiri dan kanan kendaraan Anda. Gunakan kombinasi cermin dan inspeksi visual, dan lanjutkan dengan kecepatan berjalan lambat sambil tetap memperhatikan sekeliling Anda. Berhentilah jika Anda tidak dapat melihat rutenya atau merasakan bahaya."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "पछाडि जानुअघि र जाँदै गर्दा बाटो र दुवै छेउमा मानिस वा अवरोध छन् कि जाँच्नुहोस्। ऐना र प्रत्यक्ष दृष्टि दुवै प्रयोग गरेर हिँड्ने मानिसको जति ढिलो गतिमा जानुहोस्। बाटो नदेखिए वा खतरा लागे रोक्नुहोस्।"
+            "text": "उपयुक्त पाठ्यक्रम र गति छान्नुहोस् ताकि तपाईं ब्याकअप गर्न सक्नुहुन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -18393,13 +18393,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "आफ्नो पछाडि हेर्नुहोस् र बिस्तारै उल्टो गर्नुहोस्।"
+            "text": "उल्टो गर्दा, तपाईं जाँदै हुनुहुन्छ दिशामा मानिसहरू वा अवरोधहरू र तपाईंको गाडीको बायाँ र दायाँ तिर जाँच गर्नुहोस्। ऐना र भिजुअल निरीक्षणको संयोजन प्रयोग गर्नुहोस्, र आफ्नो वरपरको वरिपरि नजर राख्दै ढिलो हिड्ने गतिमा अगाडि बढ्नुहोस्। यदि तपाईं बाटो देख्न सक्नुहुन्न वा खतरा महसुस गर्नुहुन्छ भने रोक्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "နောက်မဆုတ်မီနှင့် ဆုတ်နေစဉ် လမ်းနှင့် နှစ်ဖက်တွင် လူ သို့မဟုတ် အတားအဆီးရှိမရှိ စစ်ပါ။ မှန်နှင့် တိုက်ရိုက်ကြည့်ခြင်းကို တွဲသုံး၍ လူလမ်းလျှောက်သလောက် ဖြည်းဖြည်းဆုတ်ပါ။ လမ်းမမြင်ရလျှင် သို့မဟုတ် အန္တရာယ်ရှိလျှင် ရပ်ပါ။"
+            "text": "အရန်သိမ်းနိုင်စေရန် သင့်လျော်သောသင်တန်းနှင့် မြန်နှုန်းကို ရွေးချယ်ပါ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -18419,7 +18419,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "သင့်နောက်ကို ကြည့်ပြီး ဖြည်းဖြည်းချင်း နောက်ပြန်ဆုတ်ပါ။"
+            "text": "နောက်ပြန်လှည့်သည့်အခါ၊ သင်သွားနေသည့် ဦးတည်ရာနှင့် သင့်ယာဉ်၏ ဘယ်ဘက်နှင့် ညာဘက်သို့ လူများ သို့မဟုတ် အတားအဆီးများကို စစ်ဆေးပါ။ မှန်များနှင့် အမြင်အာရုံစစ်ဆေးခြင်းတို့ကို ပေါင်းစပ်အသုံးပြုကာ သင့်ပတ်ဝန်းကျင်ကို စောင့်ကြည့်နေစဉ် နှေးကွေးသောလမ်းလျှောက်နှုန်းဖြင့် ရှေ့ဆက်ပါ။ လမ်းကိုမမြင်နိုင်လျှင် သို့မဟုတ် အန္တရာယ်ခံစားရပါက ရပ်ပါ။"
           }
         ]
       },
@@ -19490,7 +19490,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "狭い道路では、車幅と前後の車輪の通り道を意識し、縁石や障害物との間隔を保ちます。低い速度で前方と左右を見ながら、道路の形に合わせて進路を調整します。安全な間隔が取れないときは停止します。"
+            "text": "狭い道路において車両感覚をつかみ、適切な進路と速度を選んで通行できるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -19510,13 +19510,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "ゆっくり進み、前輪と後輪の位置を確認してください。"
+            "text": "狭い道路では、車幅と前後の車輪の通り道を意識し、縁石や障害物との間隔を保ちます。低い速度で前方と左右を見ながら、道路の形に合わせて進路を調整します。安全な間隔が取れないときは停止します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Trên đường hẹp, chú ý bề rộng xe và đường đi của bánh trước, bánh sau. Giữ khoảng cách với bó vỉa và vật cản. Đi chậm, nhìn trước và hai bên, điều chỉnh theo hình đường. Dừng nếu không đủ khoảng trống an toàn."
+            "text": "Cảm nhận chiếc xe trên những con đường hẹp và chọn hướng đi cũng như tốc độ thích hợp để điều hướng."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -19536,13 +19536,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Tiến hành chậm rãi và kiểm tra vị trí của bánh trước và bánh sau."
+            "text": "Trên những con đường hẹp, hãy chú ý đến chiều rộng của xe cũng như đường đi của bánh trước và bánh sau, đồng thời duy trì khoảng cách với lề đường và chướng ngại vật. Ở tốc độ thấp, hãy quan sát phía trước, sang trái và phải và điều chỉnh hướng đi của bạn cho phù hợp với hình dạng của đường. Nếu không thể duy trì khoảng cách an toàn, chúng tôi sẽ dừng lại."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "On narrow roads, consider the car’s width and the paths of the front and rear wheels. Leave clearance from curbs and obstacles. Move slowly, watching ahead and to both sides, and adjust to the road shape. Stop if there is not enough space."
+            "text": "Get a feel for the vehicle on narrow roads and choose the appropriate course and speed to navigate."
           },
           {
             "label": "Instructor tip",
@@ -19562,13 +19562,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Proceed slowly and check the position of the front and rear wheels."
+            "text": "On narrow roads, be aware of the width of your vehicle and the path of the front and rear wheels, and keep your distance from curbs and obstacles. At a low speed, look ahead and to the left and right and adjust your course to the shape of the road. If a safe distance cannot be maintained, we will stop."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "狭窄道路上注意车宽及前后轮轨迹，与路缘和障碍物保持间距。低速观察前方和两侧，按道路形状调整路线。无法留出安全间距时停车。"
+            "text": "在狭窄的道路上感受车辆并选择适当的路线和速度进行导航。"
           },
           {
             "label": "教练提示",
@@ -19588,13 +19588,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "缓慢行驶并检查前后轮的位置。"
+            "text": "在狭窄的道路上，请注意车辆的宽度以及前轮和后轮的路径，并与路缘石和障碍物保持距离。低速行驶时，向前、左右看，根据道路形状调整路线。如果无法保持安全距离，我们就会停下来。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Em vias estreitas, considere a largura do carro e os trajetos das rodas dianteiras e traseiras. Deixe espaço de meios-fios e obstáculos. Vá devagar observando à frente e aos lados e ajuste ao traçado. Pare se não houver espaço seguro."
+            "text": "Tenha uma ideia do veículo em estradas estreitas e escolha o rumo e a velocidade adequados para navegar."
           },
           {
             "label": "Dica do instrutor",
@@ -19614,13 +19614,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Proceda lentamente e verifique a posição das rodas dianteiras e traseiras."
+            "text": "Em estradas estreitas, esteja atento à largura do seu veículo e ao percurso das rodas dianteiras e traseiras, e mantenha distância de meios-fios e obstáculos. Em baixa velocidade, olhe para frente, para a esquerda e para a direita e ajuste seu curso ao formato da estrada. Se não for possível manter uma distância segura, pararemos."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Di jalan sempit, perhatikan lebar mobil dan lintasan roda depan serta belakang. Jaga jarak dari tepi dan halangan. Melaju pelan sambil melihat depan dan kedua sisi, lalu sesuaikan jalur dengan bentuk jalan. Berhenti bila ruang aman tidak cukup."
+            "text": "Rasakan kendaraan di jalan sempit dan pilih jalur serta kecepatan yang sesuai untuk bernavigasi."
           },
           {
             "label": "Poin instruktur",
@@ -19640,13 +19640,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Lakukan dengan perlahan dan periksa posisi roda depan dan belakang."
+            "text": "Di jalan sempit, waspadai lebar kendaraan Anda dan jalur roda depan dan belakang, serta jaga jarak dari tepi jalan dan rintangan. Pada kecepatan rendah, lihat ke depan dan ke kiri dan ke kanan dan sesuaikan jalur Anda dengan bentuk jalan. Jika jarak aman tidak bisa dijaga, kami akan berhenti."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "साँघुरो सडकमा गाडीको चौडाइ र अगाडि तथा पछाडिका पाङ्ग्राको बाटो ध्यान दिनुहोस्। किनारा र अवरोधबाट दूरी राख्नुहोस्। बिस्तारै अगाडि र दुवैतिर हेर्दै सडकको आकारअनुसार बाटो मिलाउनुहोस्। सुरक्षित ठाउँ नभए रोक्नुहोस्।"
+            "text": "साँघुरो सडकहरूमा सवारी साधनको अनुभूति लिनुहोस् र नेभिगेट गर्न उपयुक्त मार्ग र गति छनौट गर्नुहोस्।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -19666,13 +19666,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "बिस्तारै अगाडि बढ्नुहोस् र अगाडि र पछाडिका पाङ्ग्राहरूको स्थिति जाँच गर्नुहोस्।"
+            "text": "साँघुरो सडकहरूमा, आफ्नो सवारी साधनको चौडाइ र अगाडि र पछाडिका पाङ्ग्राहरूको मार्ग बारे सचेत रहनुहोस्, र कर्बहरू र अवरोधहरूबाट आफ्नो दूरी कायम राख्नुहोस्। कम गतिमा, अगाडि र बायाँ र दायाँ हेर्नुहोस् र सडकको आकारमा आफ्नो पाठ्यक्रम समायोजन गर्नुहोस्। यदि सुरक्षित दूरी कायम गर्न सकिएन भने, हामी रोकिनेछौं।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းကျဉ်းတွင် ကားအကျယ်နှင့် ရှေ့နောက်ဘီးများ၏ လမ်းကြောင်းကို သတိထားပါ။ လမ်းဘောင်နှင့် အတားအဆီးများမှ အကွာအဝေးထားပါ။ ဖြည်းဖြည်းမောင်း၍ ရှေ့နှင့် နှစ်ဖက်ကြည့်လျက် လမ်းပုံစံအလိုက် ညှိပါ။ လုံခြုံသောနေရာမလုံလောက်လျှင် ရပ်ပါ။"
+            "text": "ကျဉ်းမြောင်းသောလမ်းများပေါ်ရှိ ယာဉ်အတွက် ခံစားကြည့်ရှုပြီး သွားလာရန် သင့်လျော်သော လမ်းကြောင်းနှင့် မြန်နှုန်းကို ရွေးချယ်ပါ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -19692,7 +19692,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဖြည်းဖြည်းချင်း ဆက်သွားပြီး ရှေ့နှင့်နောက်ဘီးများ၏ အနေအထားကို စစ်ဆေးပါ။"
+            "text": "ကျဉ်းမြောင်းသောလမ်းများတွင် သင့်ကား၏အကျယ်နှင့် ရှေ့နှင့်နောက်ဘီးများ၏လမ်းကြောင်းကို သတိပြုပြီး အတားအဆီးများနှင့် အကွာအဝေးကို ထိန်းသိမ်းပါ။ အရှိန်အဟုန်ဖြင့်၊ ရှေ့နှင့်ဘယ်ညာကိုကြည့်ကာ လမ်း၏ပုံသဏ္ဍာန်အတိုင်း သင့်လမ်းကို ချိန်ညှိပါ။ လုံခြုံသောအကွာအဝေးကို မထိန်းနိုင်လျှင် ရပ်တန့်ပါမည်။"
           }
         ]
       },
@@ -20763,7 +20763,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "道路幅や交通の流れに合わせて、安全な通行位置を選びます。障害物を避けるなど進路変更が必要なときは、周囲を確認し、合図を出して安全な間隔ができてからなめらかに移動します。"
+            "text": "道路および交通の状況にあった通行位置を選ぶことができ、タイミングよく進路を変えることができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -20783,13 +20783,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "周囲を確認して、合図を出してから進路を変えてください。"
+            "text": "道路幅や交通の流れに合わせて、安全な通行位置を選びます。障害物を避けるなど進路変更が必要なときは、周囲を確認し、合図を出して安全な間隔ができてからなめらかに移動します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Chọn vị trí đi an toàn theo bề rộng đường và dòng xe. Khi cần đổi hướng để tránh vật cản, quan sát xung quanh, báo hiệu và chờ khoảng trống an toàn rồi chuyển êm."
+            "text": "Điều này cho phép bạn chọn vị trí lái xe phù hợp với điều kiện đường xá và giao thông, giúp bạn chuyển hướng kịp thời."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -20809,13 +20809,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Quan sát xung quanh, phát tín hiệu, rồi đổi hướng."
+            "text": "Chọn vị trí đi qua an toàn theo chiều rộng đường và lưu lượng giao thông. Nếu bạn cần thay đổi hướng đi, chẳng hạn như để tránh chướng ngại vật, hãy kiểm tra xung quanh, đưa ra tín hiệu và di chuyển nhẹ nhàng sau khi tạo khoảng cách an toàn."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Choose a safe road position for the road width and traffic flow. When a path change is needed, such as to pass an obstruction, check around, signal and wait for a safe gap before moving smoothly."
+            "text": "This allows you to choose a driving position that suits the road and traffic conditions, allowing you to change course in a timely manner."
           },
           {
             "label": "Instructor tip",
@@ -20835,13 +20835,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Check your surroundings, give a signal, and then change your course."
+            "text": "Choose a safe passage position according to road width and traffic flow. If you need to change course, such as to avoid an obstacle, check your surroundings, give a signal, and move smoothly after creating a safe distance."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "根据路宽和交通流选择安全行驶位置。需要避开障碍等改变路线时，观察周围、打灯，等有安全间隙后平稳移动。"
+            "text": "这使您可以选择适合道路和交通状况的驾驶位置，以便您及时改变路线。"
           },
           {
             "label": "教练提示",
@@ -20861,13 +20861,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "观察周围环境，发出信号，然后改变航向。"
+            "text": "根据道路宽度和交通流量选择安全通行位置。如果需要改变路线，例如躲避障碍物，请检查周围环境，发出信号，并在建立安全距离后平稳移动。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Escolha uma posição segura conforme a largura da via e o fluxo. Se precisar mudar a trajetória, por exemplo para evitar um obstáculo, confira ao redor, sinalize e espere uma abertura segura antes de mover suavemente."
+            "text": "Isto permite-lhe escolher uma posição de condução adequada às condições da estrada e do trânsito, permitindo-lhe mudar de rumo em tempo útil."
           },
           {
             "label": "Dica do instrutor",
@@ -20887,13 +20887,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Verifique seus arredores, dê um sinal e então mude de direção."
+            "text": "Escolha uma posição de passagem segura de acordo com a largura da estrada e o fluxo de tráfego. Se precisar mudar de rumo, como para evitar um obstáculo, verifique os arredores, dê um sinal e mova-se suavemente após criar uma distância segura."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pilih posisi aman sesuai lebar jalan dan arus lalu lintas. Bila perlu mengubah jalur, misalnya menghindari halangan, periksa sekitar, beri sein, dan tunggu celah aman sebelum bergerak halus."
+            "text": "Hal ini memungkinkan Anda memilih posisi mengemudi yang sesuai dengan kondisi jalan dan lalu lintas, sehingga memungkinkan Anda mengubah arah pada waktu yang tepat."
           },
           {
             "label": "Poin instruktur",
@@ -20913,13 +20913,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Perhatikan lingkungan sekitar, beri isyarat, lalu ubah arah."
+            "text": "Pilih posisi lalu lintas yang aman sesuai dengan lebar jalan dan arus lalu lintas. Jika Anda perlu mengubah haluan, seperti menghindari rintangan, periksa sekeliling, berikan sinyal, dan bergerak dengan lancar setelah menciptakan jarak aman."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "सडकको चौडाइ र यातायातको बहावअनुसार सुरक्षित स्थान छान्नुहोस्। अवरोध छल्न वा मार्ग बदल्नुपरे वरिपरि जाँचेर संकेत दिनुहोस् र सुरक्षित खाली ठाउँ भएपछि सहज रूपमा सर्नुहोस्।"
+            "text": "यसले तपाईंलाई सडक र ट्राफिक अवस्थाहरू अनुरूप ड्राइभिङ स्थिति छनौट गर्न अनुमति दिन्छ, तपाईंलाई समयमै पाठ्यक्रम परिवर्तन गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -20939,13 +20939,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "आफ्नो वरपरको अवस्था हेर्नुहोस्, संकेत दिनुहोस्, र त्यसपछि आफ्नो बाटो परिवर्तन गर्नुहोस्।"
+            "text": "सडक चौडाइ र ट्राफिक प्रवाह अनुसार सुरक्षित मार्ग स्थान छनौट गर्नुहोस्। यदि तपाईलाई बाटो परिवर्तन गर्न आवश्यक छ भने, जस्तै अवरोधबाट बच्नको लागि, आफ्नो वरपरको अवस्था जाँच गर्नुहोस्, संकेत दिनुहोस्, र सुरक्षित दूरी बनाएपछि सहज रूपमा सर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းအကျယ်နှင့် ယာဉ်စီးဆင်းမှုအလိုက် လုံခြုံသောနေရာရွေးပါ။ အတားအဆီးရှောင်ရန် လမ်းကြောင်းပြောင်းရလျှင် ပတ်ဝန်းကျင်စစ်၊ အချက်ပြပြီး လုံခြုံသောအကွာအဟရမှ ညင်သာစွာရွှေ့ပါ။"
+            "text": "၎င်းသည် သင့်အား လမ်းနှင့် ယာဉ်ကြောအခြေအနေနှင့် ကိုက်ညီသည့် ယာဉ်မောင်းနေရာကို ရွေးချယ်နိုင်စေပြီး လမ်းကြောင်းကို အချိန်နှင့်တစ်ပြေးညီ ပြောင်းလဲနိုင်စေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -20965,7 +20965,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ပတ်ဝန်းကျင်ကို စစ်ဆေးပါ၊ အချက်ပြမှုတစ်ခု ပေးလိုက်ပါ၊ ထို့နောက် လမ်းကြောင်းပြောင်းပါ။"
+            "text": "လမ်းအကျယ်နှင့် ယာဉ်ကြောအသွားအလာအလိုက် ဘေးကင်းသောလမ်းကြောင်းကို ရွေးချယ်ပါ။ အကယ်၍ သင်သည် အတားအဆီးတစ်ခုကို ရှောင်ရန်၊ သင့်ပတ်ဝန်းကျင်ကို စစ်ဆေးရန်၊ အချက်ပြပေးကာ လုံခြုံသောအကွာအဝေးကို ဖန်တီးပြီးနောက် ချောမွေ့စွာ ရွေ့လျားခြင်းကဲ့သို့သော လမ်းကြောင်းကို ပြောင်းလဲရန်လိုအပ်ပါက။"
           }
         ]
       },
@@ -22247,11 +22247,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "前方を広く見て、駐車車両、工事箇所、落下物などを早めに見つけます。障害物の近くに人や自転車がいないかも確認します。見つけたら距離を見積もり、急操作を避けられるよう早めにアクセルを戻します。"
+            "text": "障害物の状況を早期に読み取り、安全な進路と速度が選べるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "障害物だけでなく、その先の道路状況も同時に確認しましょう。"
+            "text": "前方の障害物を早めに確認し、障害物だけでなく、その先の道路状況も同時に確認しましょう。"
           },
           {
             "label": "検定ポイント",
@@ -22267,17 +22267,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "前方の障害物を早めに確認してください。"
+            "text": "前方を広く見て、駐車車両、工事箇所、落下物などを早めに見つけます。障害物の近くに人や自転車がいないかも確認します。見つけたら距離を見積もり、急操作を避けられるよう早めにアクセルを戻します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Quan sát rộng phía trước để sớm thấy xe đỗ, công trình hay đồ rơi. Xem có người hoặc xe đạp gần đó không. Ước lượng khoảng cách và nhả ga sớm để tránh thao tác đột ngột."
+            "text": "Nó cho phép bạn nhanh chóng đọc tình hình chướng ngại vật và chọn hướng đi và tốc độ an toàn."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Ngoài việc kiểm tra chướng ngại vật, hãy kiểm tra cả tình trạng đường phía trước."
+            "text": "Hãy sớm kiểm tra các chướng ngại vật phía trước và không chỉ kiểm tra các chướng ngại vật mà còn cả tình trạng đường phía trước."
           },
           {
             "label": "Điểm kiểm tra",
@@ -22293,17 +22293,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy kiểm tra các chướng ngại vật phía trước càng sớm càng tốt."
+            "text": "Nhìn rộng về phía trước và nhanh chóng phát hiện các phương tiện đang đỗ, công trường, vật rơi, v.v. Ngoài ra, hãy kiểm tra xem không có người hoặc xe đạp nào gần chướng ngại vật. Khi đã tìm thấy, hãy ước tính khoảng cách và nhả chân ga càng sớm càng tốt để tránh những chuyển động đột ngột."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Scan ahead for parked vehicles, roadworks and debris. Look for people and cyclists near them. Estimate the distance and ease off the accelerator early so you can avoid abrupt action."
+            "text": "It allows you to quickly read the situation of obstacles and choose a safe course and speed."
           },
           {
             "label": "Instructor tip",
-            "text": "In addition to checking for obstacles, also check the road conditions ahead."
+            "text": "Check for obstacles in front of you early, and check not only the obstacles but also the road conditions ahead."
           },
           {
             "label": "Test point",
@@ -22319,17 +22319,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please check for obstacles ahead as early as possible."
+            "text": "Look wide ahead and quickly spot parked vehicles, construction sites, fallen objects, etc. Also check that there are no people or bicycles near the obstacle. Once you find it, estimate the distance and release the accelerator as soon as possible to avoid sudden maneuvers."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "广泛观察前方，及早发现停放车辆、施工和掉落物。留意附近有无行人或自行车。估算距离，及早松油门，避免突然操作。"
+            "text": "它可以让您快速了解障碍物的情况并选择安全的路线和速度。"
           },
           {
             "label": "教练提示",
-            "text": "除了检查障碍物外，还要检查前方路况。"
+            "text": "尽早检查前方是否有障碍物，不仅要检查障碍物，还要检查前方的路况。"
           },
           {
             "label": "考试重点",
@@ -22345,17 +22345,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请尽早查看前方是否有障碍物。"
+            "text": "环视前方，快速发现停放的车辆、建筑工地、掉落的物体等。还要检查障碍物附近没有人或自行车。一旦找到，估计距离并尽快松开油门，避免突然机动。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Observe amplamente à frente para identificar carros parados, obras e objetos caídos. Procure pessoas e ciclistas perto deles. Estime a distância e alivie cedo o acelerador para evitar ações bruscas."
+            "text": "Permite ler rapidamente a situação dos obstáculos e escolher um percurso e velocidade seguros."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Além de verificar se há obstáculos, verifique também as condições da estrada à frente."
+            "text": "Verifique antecipadamente se há obstáculos à sua frente e verifique não apenas os obstáculos, mas também as condições da estrada à frente."
           },
           {
             "label": "Ponto do exame",
@@ -22371,17 +22371,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Por favor, verifique se há obstáculos à frente o mais cedo possível."
+            "text": "Olhe bem à frente e localize rapidamente veículos estacionados, canteiros de obras, objetos caídos, etc. Verifique também se não há pessoas ou bicicletas perto do obstáculo. Depois de encontrá-lo, estime a distância e solte o acelerador o mais rápido possível para evitar manobras bruscas."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pandang luas ke depan untuk melihat mobil parkir, pekerjaan jalan, dan benda jatuh. Cek orang atau pesepeda di dekatnya. Perkirakan jarak dan lepas gas lebih awal agar tidak perlu bermanuver mendadak."
+            "text": "Hal ini memungkinkan Anda dengan cepat membaca situasi rintangan dan memilih jalur dan kecepatan yang aman."
           },
           {
             "label": "Poin instruktur",
-            "text": "Selain memeriksa adanya rintangan, periksa juga kondisi jalan di depan."
+            "text": "Periksa rintangan di depan Anda sejak dini, dan periksa tidak hanya rintangan tersebut tetapi juga kondisi jalan di depan."
           },
           {
             "label": "Poin ujian",
@@ -22397,17 +22397,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Mohon periksa kemungkinan adanya rintangan di depan sedini mungkin."
+            "text": "Lihatlah jauh ke depan dan segera temukan kendaraan yang diparkir, lokasi konstruksi, benda jatuh, dll. Periksa juga bahwa tidak ada orang atau sepeda di dekat rintangan. Setelah Anda menemukannya, perkirakan jaraknya dan lepaskan pedal gas sesegera mungkin untuk menghindari manuver mendadak."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "अगाडि फराकिलो हेरेर पार्क गाडी, सडक निर्माण र खसेका वस्तु चाँडै देख्नुहोस्। नजिक मानिस वा साइकल छन् कि हेर्नुहोस्। दूरी अनुमान गरेर अचानक चलाउन नपरोस् भनी चाँडै एक्सेलरेटर छोड्नुहोस्।"
+            "text": "यसले तपाईंलाई द्रुत रूपमा अवरोधहरूको अवस्था पढ्न र सुरक्षित पाठ्यक्रम र गति छनौट गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "अवरोधहरू जाँच गर्नुको साथै, अगाडिको सडकको अवस्था पनि जाँच गर्नुहोस्।"
+            "text": "तपाईंको अगाडि बाधाहरू छिट्टै जाँच गर्नुहोस्, र अवरोधहरू मात्र होइन तर अगाडिको सडक अवस्थाहरू पनि जाँच गर्नुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -22423,17 +22423,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "कृपया सकेसम्म चाँडो अगाडि अवरोधहरू जाँच गर्नुहोस्।"
+            "text": "अगाडि हेर्नुहोस् र पार्क गरिएका सवारी साधनहरू, निर्माण स्थलहरू, खसेका वस्तुहरू, इत्यादिलाई तुरुन्तै पत्ता लगाउनुहोस्। बाधा नजिक कुनै व्यक्ति वा साइकलहरू छैनन् भनेर पनि जाँच गर्नुहोस्। एकचोटि तपाईंले फेला पार्नुभयो, दूरी अनुमान गर्नुहोस् र अचानक चालहरूबाट बच्न सकेसम्म चाँडो एक्सेलेटर छोड्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ရှေ့ကိုကျယ်ကျယ်ကြည့်၍ ရပ်ထားသောကား၊ လမ်းပြင်နေရာနှင့် ကျနေသောပစ္စည်းများကို စောစောမြင်ပါ။ အနီးတွင် လူနှင့် စက်ဘီးရှိမရှိ စစ်ပါ။ အကွာအဝေးခန့်မှန်း၍ ရုတ်တရက်မလုပ်ရအောင် အရှိန်တင်ခြေနင်းကို စောစောလွှတ်ပါ။"
+            "text": "၎င်းသည် သင့်အား အတားအဆီးများ၏ အခြေအနေကို လျင်မြန်စွာ ဖတ်ရှုနိုင်ပြီး လုံခြုံသော လမ်းကြောင်းနှင့် မြန်နှုန်းကို ရွေးချယ်နိုင်စေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "အတားအဆီးများကို စစ်ဆေးခြင်းအပြင် ရှေ့ရှိလမ်းအခြေအနေကိုလည်း စစ်ဆေးပါ။"
+            "text": "သင့်ရှေ့ရှိ အတားအဆီးများကို စောစီးစွာစစ်ဆေးပြီး အတားအဆီးများသာမက ရှေ့လမ်းအခြေအနေများကိုလည်း စစ်ဆေးပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -22449,7 +22449,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ရှေ့မှာ အတားအဆီးတွေ ရှိမရှိ အမြန်ဆုံး စစ်ဆေးပါ။"
+            "text": "ရှေ့ကို ကျယ်ကျယ် ကြည့်လိုက်ပြီး ရပ်ထားသည့် ယာဉ်များ၊ ဆောက်လုပ်ရေး လုပ်ငန်းခွင်များ၊ပြုတ်ကျနေသော အရာဝတ္ထုများ စသည်တို့ကို လျင်မြန်စွာ တွေ့ရှိပြီး အတားအဆီးအနီးတွင် လူများ သို့မဟုတ် စက်ဘီးများ မရှိကြောင်းကိုလည်း စစ်ဆေးပါ။၎င်းကိုတွေ့သောအခါ၊ အကွာအဝေးကို ခန့်မှန်းပြီး ရုတ်တရက် လှုပ်ရှားခြင်းမှ ရှောင်ရှားရန် အရှိန်မြှင့်စက်ကို အမြန်ဆုံး လွှတ်လိုက်ပါ။"
           }
         ]
       },
@@ -23309,7 +23309,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "道路標識と路面標示は、通行できる方向や停止位置、車線の使い方を知らせます。前方と道路脇を早めに見て、信号や周囲の交通も確認します。指示に合わせて速度と進路を余裕をもって調整します。"
+            "text": "必要な標識・標示をすばやく読みとり、それに従った走行ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -23329,13 +23329,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "前方の標識を確認してください。停止線の手前で確実に停止しましょう。"
+            "text": "道路標識と路面標示は、通行できる方向や停止位置、車線の使い方を知らせます。前方と道路脇を早めに見て、信号や周囲の交通も確認します。指示に合わせて速度と進路を余裕をもって調整します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Biển và vạch đường cho biết hướng được đi, chỗ dừng và cách dùng làn. Quan sát sớm phía trước và bên đường, đồng thời xem đèn và giao thông. Điều chỉnh tốc độ, hướng đi từ sớm theo chỉ dẫn."
+            "text": "Cho phép bạn nhanh chóng đọc các biển báo và dấu hiệu cần thiết và lái xe phù hợp."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -23355,13 +23355,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Vui lòng kiểm tra các biển báo phía trước. Hãy chắc chắn dừng hẳn lại trước vạch dừng."
+            "text": "Biển báo và vạch kẻ đường cho bạn biết hướng lái xe nào, điểm dừng và cách sử dụng làn đường. Nhìn về phía trước và bên đường sớm để kiểm tra đèn giao thông và xe cộ xung quanh. Điều chỉnh tốc độ và hướng đi của bạn với nhiều thời gian để phù hợp với hướng dẫn của bạn."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Signs and road markings indicate permitted directions, stopping points and lane use. Look ahead and to the roadside early, also checking signals and traffic. Adjust speed and path in good time to follow the instructions."
+            "text": "Allows you to quickly read necessary signs and markings and drive accordingly."
           },
           {
             "label": "Instructor tip",
@@ -23381,13 +23381,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please check the signs ahead. Make sure to come to a complete stop before the stop line."
+            "text": "Road signs and road markings tell you which directions to drive, where to stop, and how to use lanes. Look ahead and to the side of the road early to check for traffic lights and surrounding traffic. Adjust your speed and course with plenty of time to match your instructions."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "道路标志和标线提示允许方向、停车位置及车道用途。及早观察前方和路边，同时查看信号及周围交通。按指示提前调整车速和路线。"
+            "text": "让您能够快速阅读必要的标志和标记并相应地驾驶。"
           },
           {
             "label": "教练提示",
@@ -23407,13 +23407,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请查看前方标志。务必在停车线前完全停车。"
+            "text": "路标和道路标记告诉您行驶方向、停车地点以及如何使用车道。尽早向前看并观察路边，检查红绿灯和周围的交通情况。用足够的时间调整您的速度和路线以符合您的指示。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Placas e marcas no piso indicam direções permitidas, pontos de parada e uso das faixas. Observe cedo à frente e nas laterais, além dos sinais e do trânsito. Ajuste velocidade e trajetória com antecedência."
+            "text": "Permite que você leia rapidamente os sinais e marcações necessários e dirija de acordo."
           },
           {
             "label": "Dica do instrutor",
@@ -23433,13 +23433,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Por favor, verifique a sinalização à frente. Certifique-se de parar completamente antes da linha de parada obrigatória."
+            "text": "Os sinais e marcações rodoviárias indicam quais direções dirigir, onde parar e como usar as faixas. Olhe para frente e para o acostamento da estrada com antecedência para verificar os semáforos e o tráfego ao redor. Ajuste sua velocidade e curso com bastante tempo para corresponder às suas instruções."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Rambu dan marka menunjukkan arah yang diizinkan, tempat berhenti, dan penggunaan lajur. Lihat ke depan serta tepi jalan lebih awal, sambil memeriksa lampu dan lalu lintas. Atur laju dan jalur sejak awal sesuai petunjuk."
+            "text": "Memungkinkan Anda dengan cepat membaca tanda-tanda dan tanda-tanda yang diperlukan dan mengemudi sesuai dengan itu."
           },
           {
             "label": "Poin instruktur",
@@ -23459,13 +23459,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Harap perhatikan rambu-rambu di depan. Pastikan untuk berhenti total sebelum garis berhenti."
+            "text": "Rambu jalan dan marka jalan memberi tahu Anda arah mana yang harus dilalui, tempat berhenti, dan cara menggunakan jalur. Lihatlah ke depan dan ke sisi jalan lebih awal untuk memeriksa lampu lalu lintas dan lalu lintas di sekitarnya. Sesuaikan kecepatan dan jalur Anda dengan banyak waktu agar sesuai dengan instruksi Anda."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "सडकका संकेत र रेखाले जान मिल्ने दिशा, रोक्ने ठाउँ र लेनको प्रयोग बताउँछन्। अगाडि र सडकछेउ चाँडै हेरेर बत्ती र यातायात पनि जाँच्नुहोस्। निर्देशनअनुसार गति र मार्ग समयमै मिलाउनुहोस्।"
+            "text": "तपाईंलाई आवश्यक संकेतहरू र चिन्हहरू छिटो पढ्न र तदनुसार ड्राइभ गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -23485,13 +23485,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "कृपया अगाडिका संकेतहरू हेर्नुहोस्। स्टप लाइन भन्दा पहिले पूर्ण रूपमा रोकिन निश्चित गर्नुहोस्।"
+            "text": "सडक चिन्हहरू र सडक चिन्हहरूले तपाईंलाई ड्राइभ गर्ने दिशाहरू, कहाँ रोक्ने, र लेनहरू कसरी प्रयोग गर्ने भनेर बताउँछन्। ट्राफिक बत्ती र वरपरको ट्राफिक जाँच गर्न अगाडि र सडकको छेउमा हेर्नुहोस्। तपाईंको निर्देशनहरू मिलाउन धेरै समयको साथ तपाईंको गति र पाठ्यक्रम समायोजन गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းဆိုင်းဘုတ်နှင့် လမ်းပေါ်အမှတ်အသားများက သွားခွင့်ရှိသည့်ဘက်၊ ရပ်ရမည့်နေရာနှင့် လမ်းကြောင်းသုံးပုံကို ပြသည်။ ရှေ့နှင့် လမ်းဘေးကို စောစောကြည့်ပြီး မီးပွိုင့်နှင့် ယာဉ်အသွားအလာကိုလည်း စစ်ပါ။ ညွှန်ကြားချက်အလိုက် အရှိန်နှင့် လမ်းကြောင်းကို ကြိုညှိပါ။"
+            "text": "လိုအပ်သော ဆိုင်းဘုတ်များနှင့် အမှတ်အသားများကို လျင်မြန်စွာ ဖတ်နိုင်ပြီး လိုက်လျောညီထွေ မောင်းနှင်နိုင်စေပါသည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -23511,7 +23511,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ရှေ့မှာပြထားတဲ့ ဆိုင်းဘုတ်တွေကို စစ်ဆေးပါ။ ရပ်မျဉ်းမကူးခင်မှာ လုံးဝရပ်ဖို့ သေချာလုပ်ပါ။"
+            "text": "လမ်းဆိုင်းဘုတ်များနှင့် လမ်းအမှတ်အသားများသည် မည်သည့်လမ်းကြောင်းကို မောင်းနှင်ရမည်၊ မည်သည့်နေရာတွင် ရပ်တန့်ရမည်နှင့် လမ်းကြောများကို အသုံးပြုရပုံကို ပြောပြသည်။ မီးပွိုင့်နှင့် အနီးပတ်ဝန်းကျင်ရှိ ယာဉ်ကြောများကို စစ်ဆေးရန် စောစောစီးစီး လမ်းဘေးကို ကြည့်ပါ။ သင်၏ညွှန်ကြားချက်များနှင့်ကိုက်ညီရန် အချိန်များစွာဖြင့် သင်၏အမြန်နှုန်းနှင့် သင်တန်းကို ချိန်ညှိပါ။"
           }
         ]
       },
@@ -24582,7 +24582,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "信号の意味を理解し、自分の進行方向に適用される信号に従います。交差点では信号とともに歩行者、自転車、対向車を確認します。青でも安全に通過できることを確かめて進みます。"
+            "text": "信号をすばやく読みとり、適切な判断により信号に従った走行ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -24602,13 +24602,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "信号を確認して、安全を確かめてから進んでください。"
+            "text": "信号の意味を理解し、自分の進行方向に適用される信号に従います。交差点では信号とともに歩行者、自転車、対向車を確認します。青でも安全に通過できることを確かめて進みます。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Hiểu ý nghĩa đèn và tuân theo đèn dành cho hướng đi của mình. Ở giao lộ, ngoài đèn hãy xem người đi bộ, xe đạp và xe ngược chiều. Đèn xanh vẫn phải chắc chắn đi qua an toàn."
+            "text": "Đọc tín hiệu nhanh chóng và đưa ra phán đoán phù hợp để lái xe theo tín hiệu."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -24628,13 +24628,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Vui lòng kiểm tra tín hiệu giao thông và đảm bảo an toàn trước khi tiếp tục di chuyển."
+            "text": "Hiểu ý nghĩa của đèn giao thông và tuân theo các tín hiệu áp dụng theo hướng của bạn. Tại các giao lộ, hãy kiểm tra đèn giao thông, người đi bộ, xe đạp và các phương tiện đang chạy tới. Hãy chắc chắn rằng bạn có thể vượt qua một cách an toàn ngay cả khi đường có màu xanh lam trước khi tiếp tục."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Understand the signals and follow the one that applies to your direction. At intersections, check pedestrians, cyclists and oncoming traffic as well as the light. Even on green, proceed only when you can pass safely."
+            "text": "Read signals quickly and use appropriate judgment to drive according to the signals."
           },
           {
             "label": "Instructor tip",
@@ -24654,13 +24654,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please check the traffic signals and ensure it is safe before proceeding."
+            "text": "Understand the meaning of traffic lights and follow the signals that apply in your direction. At intersections, check for traffic lights, pedestrians, bicycles, and oncoming vehicles. Make sure you can pass safely even if it is blue before proceeding."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "理解信号含义，遵守适用于本行驶方向的信号。路口除看灯外，还要观察行人、自行车和对向车辆。绿灯也要确认能安全通过再行驶。"
+            "text": "快速读取信号，并根据信号做出适当的判断来驾驶。"
           },
           {
             "label": "教练提示",
@@ -24680,13 +24680,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请先查看交通信号灯，确保安全后再通行。"
+            "text": "了解交通信号灯的含义并遵循您所在方向的信号灯。在十字路口，检查红绿灯、行人、自行车和迎面驶来的车辆。即使是蓝色的，也请确保您可以安全通过，然后再继续。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Entenda os sinais e siga o que se aplica à sua direção. No cruzamento, confira também pedestres, ciclistas e veículos contrários. Mesmo no verde, avance só quando for seguro passar."
+            "text": "Leia os sinais rapidamente e use o julgamento apropriado para dirigir de acordo com os sinais."
           },
           {
             "label": "Dica do instrutor",
@@ -24706,13 +24706,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Por favor, verifique os sinais de trânsito e certifique-se de que é seguro antes de prosseguir."
+            "text": "Entenda o significado dos semáforos e siga os sinais que se aplicam em sua direção. Nos cruzamentos, verifique se há semáforos, pedestres, bicicletas e veículos em sentido contrário. Certifique-se de que você pode passar com segurança, mesmo que esteja azul, antes de prosseguir."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pahami arti lampu dan ikuti yang berlaku untuk arah Anda. Di simpang, selain lampu periksa pejalan kaki, pesepeda, dan kendaraan lawan arah. Meski hijau, maju hanya jika aman."
+            "text": "Baca sinyal dengan cepat dan gunakan penilaian yang tepat untuk mengemudi sesuai sinyal."
           },
           {
             "label": "Poin instruktur",
@@ -24732,13 +24732,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Harap periksa rambu lalu lintas dan pastikan kondisi aman sebelum melanjutkan perjalanan."
+            "text": "Pahami arti lampu lalu lintas dan ikuti sinyal yang berlaku ke arah Anda. Di persimpangan, periksa lampu lalu lintas, pejalan kaki, sepeda, dan kendaraan yang melaju. Pastikan Anda dapat lewat dengan aman meskipun warnanya biru sebelum melanjutkan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "बत्तीको अर्थ बुझेर आफ्नो दिशामा लागू हुने संकेत पालना गर्नुहोस्। चोकमा बत्तीसँगै पैदलयात्री, साइकल र विपरीत गाडी हेर्नुहोस्। हरियो भए पनि सुरक्षित रूपमा पार गर्न सकिने भएपछि मात्र जानुहोस्।"
+            "text": "संकेतहरू छिटो पढ्नुहोस् र संकेतहरू अनुसार ड्राइभ गर्न उपयुक्त निर्णय प्रयोग गर्नुहोस्।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -24758,13 +24758,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "अगाडि बढ्नु अघि कृपया ट्राफिक सिग्नलहरू जाँच गर्नुहोस् र सुरक्षित छ भनी सुनिश्चित गर्नुहोस्।"
+            "text": "ट्राफिक लाइटको अर्थ बुझ्नुहोस् र तपाईंको दिशामा लागू हुने संकेतहरूको पालना गर्नुहोस्। चौराहहरूमा, ट्राफिक लाइटहरू, पैदल यात्रीहरू, साइकलहरू, र आउँदै गरेको सवारीहरूको लागि जाँच गर्नुहोस्। अगाडि बढ्नु अघि निलो भए तापनि तपाईं सुरक्षित रूपमा पास गर्न सक्नुहुन्छ भन्ने कुरा सुनिश्चित गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "မီးပွိုင့်အဓိပ္ပာယ်ကို သိပြီး မိမိသွားမည့်ဘက်အတွက် သက်ဆိုင်သောမီးကို လိုက်နာပါ။ လမ်းဆုံတွင် မီးအပြင် လူ၊ စက်ဘီးနှင့် မျက်နှာချင်းဆိုင်ကားကို စစ်ပါ။ မီးစိမ်းလည်း လုံခြုံစွာဖြတ်နိုင်မှ သွားပါ။"
+            "text": "အချက်ပြမှုများကို လျင်မြန်စွာဖတ်ပြီး အချက်ပြမှုများနှင့်အညီ မောင်းနှင်ရန် သင့်လျော်သော ဆုံးဖြတ်ချက်ကို အသုံးပြုပါ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -24784,7 +24784,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဆက်လက်မလုပ်ဆောင်မီ ယာဉ်အသွားအလာအချက်ပြမှုများကို စစ်ဆေးပြီး ဘေးကင်းကြောင်း သေချာပါစေ။"
+            "text": "မီးပွိုင့်များ၏ အဓိပ္ပါယ်ကို နားလည်ပြီး သင့်ဦးတည်ရာသို့ သက်ရောက်သည့် အချက်ပြများကို လိုက်နာပါ။ လမ်းဆုံများတွင် မီးပွိုင့်များ၊ လမ်းသွားလမ်းလာများ၊ စက်ဘီးများနှင့် လာမည့်ယာဉ်များကို စစ်ဆေးပါ။ ဆက်လက်မလုပ်ဆောင်မီ အပြာရောင်ဖြစ်နေသော်လည်း လုံခြုံစွာဖြတ်သန်းနိုင်စေရန် သေချာပါစေ။"
           }
         ]
       },
@@ -25855,7 +25855,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "交差点を直進するときは、手前から信号、標識、左右の見通しを確認します。車や歩行者の動きを見て安全な速度を選び、交差点内では車線に沿って安定した進路を保ちます。"
+            "text": "交差点とその付近の交通に対する気配りができ、安全な速度と方法で通行できるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -25875,13 +25875,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "交差点です。速度を落として、左右を確認して直進してください。"
+            "text": "交差点を直進するときは、手前から信号、標識、左右の見通しを確認します。車や歩行者の動きを見て安全な速度を選び、交差点内では車線に沿って安定した進路を保ちます。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Khi đi thẳng qua giao lộ, sớm xem đèn, biển và tầm nhìn hai bên. Quan sát xe và người đi bộ, chọn tốc độ an toàn và giữ đường đi ổn định theo làn."
+            "text": "Hãy chú ý đến giao thông tại và xung quanh các giao lộ và đảm bảo rằng bạn di chuyển với tốc độ và cách thức an toàn."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -25901,13 +25901,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Đây là ngã tư. Giảm tốc độ, quan sát bên trái và bên phải, rồi đi thẳng."
+            "text": "Khi đi thẳng qua ngã tư, hãy kiểm tra đèn giao thông, biển báo và tầm nhìn về bên trái và bên phải từ phía trước. Chọn tốc độ an toàn bằng cách quan sát chuyển động của ô tô và người đi bộ, đồng thời duy trì tốc độ ổn định trong làn đường tại các giao lộ."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "When going straight through an intersection, check signals, signs and visibility to both sides early. Watch vehicles and pedestrians, choose a safe speed and hold a steady path along your lane."
+            "text": "Be aware of the traffic at and around intersections and ensure that you travel at a safe speed and manner."
           },
           {
             "label": "Instructor tip",
@@ -25927,13 +25927,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "This is an intersection. Slow down, check left and right, and proceed straight."
+            "text": "When going straight through an intersection, check the traffic lights, signs, and visibility to the left and right from the front. Choose a safe speed by observing the movement of cars and pedestrians, and maintain a steady course within the lane at intersections."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "直行通过路口时，及早查看信号、标志及左右视野。观察车辆和行人，选择安全车速，沿车道保持稳定路线。"
+            "text": "注意十字路口及其周围的交通，确保您以安全的速度和方式行驶。"
           },
           {
             "label": "教练提示",
@@ -25953,13 +25953,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "这是一个十字路口。减速慢行，观察左右两侧，然后直行。"
+            "text": "直行通过十字路口时，请检查前方的交通灯、标志以及左右的能见度。通过观察汽车和行人的移动情况选择安全速度，并在交叉路口保持车道内稳定行驶。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Ao seguir reto num cruzamento, confira cedo sinais, placas e a visão dos dois lados. Observe veículos e pedestres, escolha velocidade segura e mantenha trajetória estável na faixa."
+            "text": "Esteja atento ao tráfego nos cruzamentos e ao redor deles e certifique-se de viajar em velocidade e maneira seguras."
           },
           {
             "label": "Dica do instrutor",
@@ -25979,13 +25979,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Este é um cruzamento. Diminua a velocidade, olhe para a esquerda e para a direita e siga em frente."
+            "text": "Ao passar direto por um cruzamento, verifique os semáforos, as placas e a visibilidade à esquerda e à direita pela frente. Escolha uma velocidade segura observando o movimento de carros e pedestres e mantenha um percurso constante dentro da faixa nos cruzamentos."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Saat lurus melewati simpang, cek lampu, rambu, dan pandangan kedua sisi lebih awal. Amati kendaraan dan pejalan kaki, pilih laju aman, dan jaga jalur stabil sesuai lajur."
+            "text": "Waspadai lalu lintas di dan sekitar persimpangan dan pastikan Anda bepergian dengan kecepatan dan cara yang aman."
           },
           {
             "label": "Poin instruktur",
@@ -26005,13 +26005,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Ini adalah persimpangan. Kurangi kecepatan, perhatikan kiri dan kanan, dan terus lurus."
+            "text": "Apabila berjalan lurus melewati suatu persimpangan, periksalah lampu lalu lintas, rambu-rambu, dan jarak pandang ke kiri dan kanan dari depan. Pilih kecepatan yang aman dengan mengamati pergerakan mobil dan pejalan kaki, dan pertahankan jalur yang stabil di jalur di persimpangan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "चोकमा सिधा जाँदा बत्ती, संकेत र दुवैतिरको दृश्य चाँडै जाँच्नुहोस्। गाडी र पैदलयात्री हेरेर सुरक्षित गति छान्नुहोस् र लेनअनुसार स्थिर बाटो राख्नुहोस्।"
+            "text": "चौराहेमा र वरपर ट्राफिकको बारेमा सचेत रहनुहोस् र सुनिश्चित गर्नुहोस् कि तपाइँ सुरक्षित गति र तरिकामा यात्रा गर्नुहुन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -26031,13 +26031,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "यो एउटा चौबाटो हो। ढिलो गर्नुहोस्, बायाँ र दायाँ जाँच गर्नुहोस्, र सिधा अगाडि बढ्नुहोस्।"
+            "text": "एक चौराहेबाट सीधा जाँदा, अगाडिबाट बायाँ र दायाँ ट्राफिक लाइटहरू, संकेतहरू, र दृश्यता जाँच गर्नुहोस्। कार र पैदल यात्रीहरूको आवागमन हेरेर सुरक्षित गति छनौट गर्नुहोस्, र चौराहहरूमा लेन भित्र स्थिर मार्ग कायम राख्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းဆုံကို တည့်တည့်ဖြတ်ရာတွင် မီး၊ ဆိုင်းဘုတ်နှင့် ဘယ်ညာမြင်ကွင်းကို စောစောစစ်ပါ။ ကားနှင့် လူများကိုကြည့်၍ လုံခြုံသောအရှိန်ရွေးကာ လမ်းကြောင်းအတိုင်း တည်ငြိမ်စွာသွားပါ။"
+            "text": "လမ်းဆုံများအနီးနှင့် လမ်းဆုံများတွင် ယာဉ်ကြောပိတ်ဆို့မှုများကို သတိပြုပြီး အန္တရာယ်ကင်းသော အရှိန်နှင့် နည်းလမ်းဖြင့် သွားလာရန် သေချာပါစေ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -26057,7 +26057,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဒါက လမ်းဆုံပါ။ အရှိန်လျှော့ပါ၊ ဘယ်ညာ စစ်ဆေးပြီး တည့်တည့်သွားပါ။"
+            "text": "လမ်းဆုံတစ်ခုကို တည့်တည့်သွားသည့်အခါ၊ အရှေ့မှ ဘယ်ညာသို့ မီးပွိုင့်၊ ဆိုင်းဘုတ်များနှင့် မြင်နိုင်စွမ်းကို စစ်ဆေးပါ။ ကားများနှင့် လမ်းသွားလမ်းလာများကို စောင့်ကြည့်ခြင်းဖြင့် ဘေးကင်းသောအမြန်နှုန်းကို ရွေးချယ်ကာ လမ်းဆုံများတွင် လမ်းကြောအတွင်း တည်ငြိမ်သောလမ်းကြောင်းကို ထိန်းသိမ်းပါ။"
           }
         ]
       },
@@ -27339,11 +27339,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "左折するときは、早めに交差点と横断歩道の状況を確認します。合図を出して安全に左へ寄せ、左側の自転車や歩行者を巻き込まないよう徐行します。曲がった先も確認してから速度を戻します。"
+            "text": "交差点とその付近の交通に対する気配りができ、安全な速度と方法で通行できるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "左折では歩行者、自転車、二輪車を最優先に確認しましょう。"
+            "text": "左折ではできるかぎり左へ寄せて、巻き込みを確認し、歩行者、自転車、二輪車を最優先に確認し、ゆっくり曲がってください。"
           },
           {
             "label": "検定ポイント",
@@ -27359,17 +27359,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "左折です。左へ寄せて、巻き込みを確認し、ゆっくり曲がってください。"
+            "text": "左折するときは、早めに交差点と横断歩道の状況を確認します。合図を出して安全に左へ寄せ、左側の自転車や歩行者を巻き込まないよう徐行します。曲がった先も確認してから速度を戻します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Khi rẽ trái, sớm kiểm tra giao lộ và lối qua đường. Báo hiệu, dịch trái an toàn và rẽ chậm đến mức có thể dừng, chú ý xe đạp và người đi bộ bên trái. Xem đường sau khi rẽ rồi mới tăng tốc."
+            "text": "Hãy chú ý đến giao thông tại và xung quanh các giao lộ và đảm bảo rằng bạn di chuyển với tốc độ và cách thức an toàn."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Khi rẽ trái, hãy luôn ưu tiên kiểm tra xem có người đi bộ, người đi xe đạp và người đi xe máy hay không."
+            "text": "Khi rẽ trái, hãy tấp xe càng xa về bên trái càng tốt, kiểm tra chướng ngại vật, ưu tiên cho người đi bộ, xe đạp, xe máy rồi rẽ chậm."
           },
           {
             "label": "Điểm kiểm tra",
@@ -27385,17 +27385,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Rẽ trái. Tấp xe vào lề đường bên trái, kiểm tra điểm mù và rẽ từ từ."
+            "text": "Khi rẽ trái, hãy kiểm tra sớm tình trạng giao lộ và lối sang đường dành cho người đi bộ. Báo hiệu tấp vào bên trái an toàn và lái xe chậm để tránh liên quan đến người đi xe đạp và người đi bộ ở bên trái. Kiểm tra nơi bạn rẽ trước khi quay lại tốc độ."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "For a left turn, check the intersection and crossings early. Signal and move left safely, then turn slowly enough to stop, watching for cyclists and pedestrians on the left. Check the road beyond before resuming speed."
+            "text": "Be aware of the traffic at and around intersections and ensure that you travel at a safe speed and manner."
           },
           {
             "label": "Instructor tip",
-            "text": "When turning left, always prioritize checking for pedestrians, cyclists, and motorcyclists."
+            "text": "When making a left turn, pull as far to the left as possible, check for obstructions, give priority to pedestrians, bicycles, and motorcycles, and turn slowly."
           },
           {
             "label": "Test point",
@@ -27411,17 +27411,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Turn left. Pull over to the left, check for blind spots, and turn slowly."
+            "text": "When making a left turn, check the intersection and crosswalk conditions early. Signal to safely pull over to the left, and drive slowly to avoid involving cyclists and pedestrians on the left. Check where you turned before returning to speed."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "左转时及早观察路口和横道。打灯并安全靠左，以能随时停车的低速转弯，注意左侧自行车和行人。确认转弯后的道路再恢复车速。"
+            "text": "注意十字路口及其周围的交通，确保您以安全的速度和方式行驶。"
           },
           {
             "label": "教练提示",
-            "text": "左转时，务必优先观察行人、骑自行车的人和骑摩托车的人。"
+            "text": "左转时，尽量靠左行驶，检查是否有障碍物，让行人、自行车、摩托车优先通行，缓慢转弯。"
           },
           {
             "label": "考试重点",
@@ -27437,17 +27437,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "向左转。靠左行驶，检查盲区，然后缓慢转弯。"
+            "text": "左转时，请尽早检查交叉路口和人行横道的状况。发出安全信号靠左停车，并缓慢行驶，以避免涉及左侧的骑自行车者和行人。在恢复速度之前检查您转向的位置。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Para virar à esquerda, confira cedo o cruzamento e as travessias. Sinalize e aproxime-se da esquerda com segurança, virando devagar a ponto de parar imediatamente. Observe ciclistas e pedestres à esquerda. Confira a via antes de retomar a velocidade."
+            "text": "Esteja atento ao tráfego nos cruzamentos e ao redor deles e certifique-se de viajar em velocidade e maneira seguras."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Ao virar à esquerda, priorize sempre a verificação de pedestres, ciclistas e motociclistas."
+            "text": "Ao virar à esquerda, puxe o máximo para a esquerda possível, verifique se há obstruções, dê prioridade aos pedestres, bicicletas e motocicletas e vire lentamente."
           },
           {
             "label": "Ponto do exame",
@@ -27463,17 +27463,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Vire à esquerda. Encoste à esquerda, verifique os pontos cegos e vire devagar."
+            "text": "Ao virar à esquerda, verifique antecipadamente as condições do cruzamento e da faixa de pedestres. Sinalize para encostar com segurança à esquerda e dirija devagar para evitar envolver ciclistas e pedestres à esquerda. Verifique para onde você virou antes de voltar à velocidade."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Saat belok kiri, cek simpang dan penyeberangan lebih awal. Beri sein dan mendekat ke kiri dengan aman, lalu belok pelan hingga bisa segera berhenti sambil mengawasi pesepeda dan pejalan kaki di kiri. Cek jalan setelah belok sebelum menambah laju."
+            "text": "Waspadai lalu lintas di dan sekitar persimpangan dan pastikan Anda bepergian dengan kecepatan dan cara yang aman."
           },
           {
             "label": "Poin instruktur",
-            "text": "Saat berbelok ke kiri, selalu prioritaskan untuk memeriksa keberadaan pejalan kaki, pengendara sepeda, dan pengendara sepeda motor."
+            "text": "Saat berbelok ke kiri, tariklah sejauh mungkin ke kiri, periksa apakah ada penghalang, utamakan pejalan kaki, sepeda, dan sepeda motor, lalu belok perlahan."
           },
           {
             "label": "Poin ujian",
@@ -27489,17 +27489,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Belok kiri. Menepi ke sebelah kiri, periksa titik buta, dan belok perlahan."
+            "text": "Saat berbelok ke kiri, periksalah kondisi persimpangan dan penyeberangan lebih awal. Memberi isyarat untuk menepi dengan aman ke kiri, dan mengemudi perlahan untuk menghindari keterlibatan pengendara sepeda dan pejalan kaki di sebelah kiri. Periksa ke mana Anda berbelok sebelum kembali ke kecepatan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "बायाँ मोड्दा चोक र क्रसिङ चाँडै जाँच्नुहोस्। संकेत दिएर सुरक्षित रूपमा बायाँ नजिक जानुहोस् र बायाँका साइकल तथा पैदलयात्रीलाई नछेक्ने गरी तुरुन्त रोक्न सकिने गतिमा मोड्नुहोस्। अगाडिको बाटो हेरेर मात्र गति बढाउनुहोस्।"
+            "text": "चौराहेमा र वरपर ट्राफिकको बारेमा सचेत रहनुहोस् र सुनिश्चित गर्नुहोस् कि तपाइँ सुरक्षित गति र तरिकामा यात्रा गर्नुहुन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "बायाँ मोड्दा, पैदल यात्री, साइकल चालक र मोटरसाइकल चालकहरूको जाँचलाई सधैं प्राथमिकता दिनुहोस्।"
+            "text": "बायाँ मोड गर्दा, सकेसम्म बायाँ तिर तान्नुहोस्, अवरोधहरू जाँच गर्नुहोस्, पैदल यात्री, साइकल र मोटरसाइकललाई प्राथमिकता दिनुहोस्, र बिस्तारै घुम्नुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -27515,17 +27515,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "बायाँ मोड्नुहोस्। बायाँतिर तान्नुहोस्, अन्धा ठाउँहरू छन् कि भनेर जाँच गर्नुहोस्, र बिस्तारै मोड्नुहोस्।"
+            "text": "बायाँ मोड गर्दा, छेउछाउ र क्रसवाक अवस्थाहरू चाँडै जाँच गर्नुहोस्। सुरक्षित रूपमा बायाँ तिर तान्न संकेत गर्नुहोस्, र बायाँ तर्फ साइकल चालक र पैदल यात्रीहरू समावेश हुनबाट जोगिन बिस्तारै ड्राइभ गर्नुहोस्। गति मा फर्कनु अघि तपाईं कता मोडिनुभयो जाँच गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ဘယ်ကွေ့ရာတွင် လမ်းဆုံနှင့် လူကူးမျဉ်းကို စောစောစစ်ပါ။ အချက်ပြ၍ လုံခြုံစွာဘယ်နီးပြီး ဘယ်ဘက်ရှိ စက်ဘီးနှင့် လူများကို မညပ်စေရန် ချက်ချင်းရပ်နိုင်သောအရှိန်ဖြင့် ကွေ့ပါ။ အထွက်လမ်းကို စစ်ပြီးမှ အရှိန်ပြန်တင်ပါ။"
+            "text": "လမ်းဆုံများအနီးနှင့် လမ်းဆုံများတွင် ယာဉ်ကြောပိတ်ဆို့မှုများကို သတိပြုပြီး အန္တရာယ်ကင်းသော အရှိန်နှင့် နည်းလမ်းဖြင့် သွားလာရန် သေချာပါစေ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "ဘယ်ဘက်သို့ကွေ့သည့်အခါ လမ်းသွားလမ်းလာများ၊ စက်ဘီးစီးသူများနှင့် မော်တော်ဆိုင်ကယ်စီးသူများကို အမြဲတမ်း ဦးစားပေးစစ်ဆေးပါ။"
+            "text": "ဘယ်ဘက်ကွေ့တဲ့အခါ တတ်နိုင်သမျှ ဘယ်ဘက်အစွန်ဆုံးကို ဆွဲထုတ်ပြီး အတားအဆီးတွေကို စစ်ဆေးပါ၊ လမ်းသွားလမ်းလာတွေ၊ စက်ဘီးနဲ့ ဆိုင်ကယ်တွေကို ဦးစားပေးပြီး ဖြည်းညှင်းစွာ ကွေ့ပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -27541,7 +27541,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဘယ်ဘက်သို့ ကွေ့ပါ။ ဘယ်ဘက်သို့ ကားကို ရပ်ပါ၊ မျက်ကွယ်နေရာများ ရှိမရှိ စစ်ဆေးပါ၊ ထို့နောက် ဖြည်းဖြည်းချင်း ကွေ့ပါ။"
+            "text": "ဘယ်ဘက်ကွေ့တဲ့အခါ လမ်းဆုံနဲ့ လူကူးမျဉ်းကြားအခြေအနေတွေကို စောစောစီးစီး စစ်ဆေးပါ။ စက်ဘီးစီးသူများနှင့် လမ်းသွားလမ်းလာများ မပါဝင်စေရန် ဘယ်ဘက်သို့ လုံခြုံစွာဆွဲယူရန် အချက်ပြပြီး ဖြည်းညှင်းစွာမောင်းနှင်ပါ။ အရှိန်မပြန်မီ သင်လှည့်သည့်နေရာကို စစ်ဆေးပါ။"
           }
         ]
       },
@@ -28823,11 +28823,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "右折するときは、信号、標識、車線と対向車の動きを早めに確認します。合図を出して適切な位置に寄り、徐行して直進車や左折車の進行を妨げずに曲がります。右折先の横断者も確認します。"
+            "text": "交差点とその付近の交通に対する気配りができ、安全な速度と方法で通行できるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "右折では対向車だけでなく、横断歩道の歩行者と自転車も必ず確認しましょう。"
+            "text": "右折ではできるかぎり中央へ寄せて、対向車だけでなく、横断歩道の歩行者と自転車も必ず確認しましょう。"
           },
           {
             "label": "検定ポイント",
@@ -28843,17 +28843,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "右折です。中央へ寄せて、対向車と横断歩道を確認してください。"
+            "text": "右折するときは、信号、標識、車線と対向車の動きを早めに確認します。合図を出して適切な位置に寄り、徐行して直進車や左折車の進行を妨げずに曲がります。右折先の横断者も確認します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Khi rẽ phải, sớm xem đèn, biển, làn và xe ngược chiều. Báo hiệu, vào vị trí phù hợp và rẽ thật chậm, không cản xe đi thẳng hay rẽ trái. Kiểm tra người qua đường ở lối rẽ vào."
+            "text": "Hãy chú ý đến giao thông tại và xung quanh các giao lộ và đảm bảo rằng bạn di chuyển với tốc độ và cách thức an toàn."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Khi rẽ phải, hãy nhớ kiểm tra không chỉ các phương tiện đang đến mà còn cả người đi bộ và người đi xe đạp trên vạch sang đường."
+            "text": "Khi rẽ phải, hãy tấp vào càng gần trung tâm càng tốt và nhớ kiểm tra không chỉ các xe cộ đang chạy tới mà còn cả người đi bộ và người đi xe đạp ở lối qua đường dành cho người đi bộ."
           },
           {
             "label": "Điểm kiểm tra",
@@ -28869,17 +28869,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Rẽ phải. Di chuyển vào giữa đường và kiểm tra xem có xe c oncoming và vạch sang đường dành cho người đi bộ hay không."
+            "text": "Khi rẽ phải, hãy sớm kiểm tra đèn giao thông, biển báo, làn đường và xe cộ đang chạy tới. Ra hiệu, tấp vào vị trí thích hợp, giảm tốc độ, rẽ không cản trở tiến trình của xe đi thẳng hoặc rẽ trái. Đồng thời kiểm tra người qua đường trước khi rẽ phải."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "For a right turn, check signals, signs, lanes and oncoming traffic early. Signal, move to the appropriate position and turn at a crawl without impeding straight or left-turning traffic. Check for people crossing on the road you enter."
+            "text": "Be aware of the traffic at and around intersections and ensure that you travel at a safe speed and manner."
           },
           {
             "label": "Instructor tip",
-            "text": "When turning right, be sure to check not only for oncoming traffic, but also for pedestrians and cyclists on crosswalks."
+            "text": "When making a right turn, pull as close to the center as possible and be sure to check not only for oncoming traffic, but also for pedestrians and cyclists at crosswalks."
           },
           {
             "label": "Test point",
@@ -28895,17 +28895,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Turn right. Move to the center of the road and check for oncoming traffic and the pedestrian crossing."
+            "text": "When making a right turn, check early for traffic lights, signs, lanes, and oncoming traffic. Give the signal, pull up to the appropriate position, slow down, and turn without blocking the progress of vehicles going straight or turning left. Also check for people crossing the road before turning right."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "右转前及早查看信号、标志、车道和对向车。打灯并靠至适当位置，以能立即停车的速度转弯，不妨碍直行及左转车辆。注意转入道路的过街者。"
+            "text": "注意十字路口及其周围的交通，确保您以安全的速度和方式行驶。"
           },
           {
             "label": "教练提示",
-            "text": "右转时，不仅要注意来往车辆，还要注意人行横道上的行人和骑自行车的人。"
+            "text": "右转时，尽可能靠近中心行驶，不仅要检查迎面驶来的车辆，还要检查人行横道上的行人和骑自行车的人。"
           },
           {
             "label": "考试重点",
@@ -28921,17 +28921,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "向右转。走到路中央，观察来车情况和人行横道。"
+            "text": "右转时，请尽早检查交通灯、标志、车道和迎面驶来的车辆。发出信号，拉至适当位置，减速并转弯，不妨碍直行或左转车辆的前进。右转前还要检查是否有人过马路。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Para virar à direita, confira cedo sinais, placas, faixas e tráfego contrário. Sinalize, posicione-se adequadamente e vire bem devagar sem impedir quem segue reto ou vira à esquerda. Observe a travessia na via de destino."
+            "text": "Esteja atento ao tráfego nos cruzamentos e ao redor deles e certifique-se de viajar em velocidade e maneira seguras."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Ao virar à direita, certifique-se de verificar não apenas o tráfego que se aproxima, mas também os pedestres e ciclistas nas faixas de pedestres."
+            "text": "Ao virar à direita, pare o mais próximo possível do centro e certifique-se de verificar não apenas o tráfego em sentido contrário, mas também os pedestres e ciclistas nas faixas de pedestres."
           },
           {
             "label": "Ponto do exame",
@@ -28947,17 +28947,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Vire à direita. Posicione-se no centro da rua e verifique se há trânsito vindo em sua direção e a faixa de pedestres."
+            "text": "Ao virar à direita, verifique com antecedência se há semáforos, sinais, faixas e tráfego em sentido contrário. Dê o sinal, pare na posição adequada, reduza a velocidade e vire sem bloquear o avanço dos veículos que seguem em frente ou viram à esquerda. Verifique também se há pessoas atravessando a rua antes de virar à direita."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Saat belok kanan, cek lampu, rambu, lajur, dan kendaraan lawan arah lebih awal. Beri sein, ambil posisi tepat, lalu belok sangat pelan tanpa menghalangi yang lurus atau belok kiri. Cek penyeberang di jalan tujuan."
+            "text": "Waspadai lalu lintas di dan sekitar persimpangan dan pastikan Anda bepergian dengan kecepatan dan cara yang aman."
           },
           {
             "label": "Poin instruktur",
-            "text": "Saat berbelok ke kanan, pastikan untuk memeriksa tidak hanya lalu lintas yang datang dari arah berlawanan, tetapi juga pejalan kaki dan pengendara sepeda di penyeberangan."
+            "text": "Saat berbelok ke kanan, tariklah sedekat mungkin ke tengah dan pastikan untuk memeriksa tidak hanya lalu lintas yang datang, tetapi juga pejalan kaki dan pengendara sepeda di penyeberangan."
           },
           {
             "label": "Poin ujian",
@@ -28973,17 +28973,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Belok kanan. Bergeraklah ke tengah jalan dan perhatikan lalu lintas yang datang dan penyeberangan pejalan kaki."
+            "text": "Saat berbelok ke kanan, periksa lebih awal lampu lalu lintas, rambu, jalur, dan lalu lintas yang melaju. Memberi aba-aba, menarik diri ke posisi yang sesuai, memperlambat kecepatan, dan berbelok tanpa menghalangi gerak kendaraan yang berjalan lurus atau berbelok ke kiri. Periksa juga orang yang menyeberang jalan sebelum berbelok ke kanan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "दायाँ मोड्दा बत्ती, संकेत, लेन र विपरीत गाडी चाँडै जाँच्नुहोस्। संकेत दिएर उचित स्थानमा गई सिधा वा बायाँ मोड्ने गाडीलाई नछेक्ने गरी निकै ढिलो मोड्नुहोस्। जाने सडकमा बाटो काट्ने मानिस पनि हेर्नुहोस्।"
+            "text": "चौराहेमा र वरपर ट्राफिकको बारेमा सचेत रहनुहोस् र सुनिश्चित गर्नुहोस् कि तपाइँ सुरक्षित गति र तरिकामा यात्रा गर्नुहुन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "दायाँ मोड्दा, आउँदै गरेको ट्राफिकको मात्र नभई क्रसवाकमा पैदल यात्री र साइकल चालकहरूको पनि जाँच गर्नुहोस्।"
+            "text": "दायाँ मोड लिँदा, सकेसम्म केन्द्रको नजिक तान्नुहोस् र आउँदै गरेको ट्राफिकको लागि मात्र होइन, तर क्रसवाकहरूमा पैदल यात्रीहरू र साइकल चालकहरूको लागि पनि जाँच गर्न निश्चित हुनुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -28999,17 +28999,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "दायाँ मोड्नुहोस्। सडकको बीचमा जानुहोस् र आउँदै गरेको ट्राफिक र पैदल यात्री क्रसिङको लागि जाँच गर्नुहोस्।"
+            "text": "दायाँ मोड गर्दा, ट्राफिक लाइटहरू, संकेतहरू, लेनहरू, र आउँदै गरेको ट्राफिकको लागि चाँडै जाँच गर्नुहोस्। सिग्नल दिनुहोस्, उपयुक्त स्थितिमा तान्नुहोस्, ढिलो गर्नुहोस्, र सीधा वा बायाँ मोडिने सवारीहरूको प्रगतिलाई अवरुद्ध नगरी घुमाउनुहोस्। दायाँ मोड्नु अघि सडक पार गर्ने मानिसहरूलाई पनि जाँच गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ညာကွေ့ရာတွင် မီး၊ ဆိုင်းဘုတ်၊ လမ်းကြောင်းနှင့် မျက်နှာချင်းဆိုင်ကားကို စောစောစစ်ပါ။ အချက်ပြ၍ သင့်တော်သောနေရာသို့ ကပ်ကာ တည့်သွားနှင့် ဘယ်ကွေ့ကားကို မတားဘဲ ချက်ချင်းရပ်နိုင်သောအရှိန်ဖြင့် ကွေ့ပါ။ ဝင်မည့်လမ်းရှိ ကူးသူများကိုလည်း စစ်ပါ။"
+            "text": "လမ်းဆုံများအနီးနှင့် လမ်းဆုံများတွင် ယာဉ်ကြောပိတ်ဆို့မှုများကို သတိပြုပြီး အန္တရာယ်ကင်းသော အရှိန်နှင့် နည်းလမ်းဖြင့် သွားလာရန် သေချာပါစေ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "ညာဘက်သို့ကွေ့သည့်အခါ မျက်နှာချင်းဆိုင်လာနေသော ယာဉ်ကြောများကိုသာမက လူကူးမျဉ်းကြားပေါ်ရှိ လမ်းသွားလမ်းလာများနှင့် စက်ဘီးစီးသူများကိုပါ စစ်ဆေးပါ။"
+            "text": "ညာဘက်ကွေ့သည့်အခါ အလယ်ဗဟိုသို့ တတ်နိုင်သမျှ နီးကပ်အောင် ဆွဲထုတ်ပြီး ဝင်လာမည့် ယာဉ်ကြောပိတ်ဆို့မှုအတွက်သာမက လမ်းသွားလမ်းလာများနှင့် စက်ဘီးသမားများကိုပါ စစ်ဆေးရန် သေချာစေပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -29025,7 +29025,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ညာဘက်သို့ ကွေ့ပါ။ လမ်းအလယ်ဗဟိုသို့ ရွှေ့ပြီး မျက်နှာချင်းဆိုင် ယာဉ်ကြောနှင့် လူကူးမျဉ်းကျား ရှိမရှိ စစ်ဆေးပါ။"
+            "text": "ညာဘက်ကွေ့သည့်အခါ မီးပွိုင့်များ၊ ဆိုင်းဘုတ်များ၊ လမ်းကြောများနှင့် လာမည့် ယာဉ်လမ်းကြောင်းများကို စောစောစစ်ဆေးပါ။ အချက်ပြပါ၊ သင့်လျော်သော အနေအထားသို့ ဆွဲတင်ပါ၊ အရှိန်လျှော့ကာ ဖြောင့်သွားသော သို့မဟုတ် ဘယ်ဘက်သို့ ကွေ့နေသော ယာဉ်များ၏ တိုးတက်မှုကို မပိတ်ဆို့ဘဲ ကွေ့ပါ။ ညာဘက်မကွေ့မီ လမ်းဖြတ်ကူးသူများကိုလည်း စစ်ဆေးပါ။"
           }
         ]
       },
@@ -30307,11 +30307,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "見通しの悪い交差点では、建物や塀の向こうに車、自転車、歩行者がいる可能性を考えます。信号や標識、優先関係を確認し、すぐ止まれる速度で慎重に進みます。停止の指示があれば必ず止まります。"
+            "text": "見通しの悪い交差点の危険性を読みとり、安全な速度と方法で通行できるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "見えない場所から車、自転車、歩行者が出てくることを予測して運転しましょう。"
+            "text": "見えない場所から車、自転車、歩行者が出てくることを予測し、交差点に進入する際は、徐行して左右を確認してください。"
           },
           {
             "label": "検定ポイント",
@@ -30327,17 +30327,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "見通しが悪い交差点です。徐行して左右を確認してください。"
+            "text": "見通しの悪い交差点では、建物や塀の向こうに車、自転車、歩行者がいる可能性を考えます。信号や標識、優先関係を確認し、すぐ止まれる速度で慎重に進みます。停止の指示があれば必ず止まります。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Ở giao lộ khuất tầm nhìn, dự phòng xe, xe đạp hoặc người sau nhà hay tường. Xem đèn, biển và quyền ưu tiên; đi thận trọng ở tốc độ có thể dừng ngay. Dừng khi có yêu cầu."
+            "text": "Nhận biết sự nguy hiểm của các giao lộ có tầm nhìn kém và đảm bảo đi với tốc độ và cách thức an toàn."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Khi lái xe, hãy luôn chuẩn bị tinh thần rằng ô tô, xe đạp và người đi bộ có thể bất ngờ xuất hiện từ những vị trí không nhìn thấy."
+            "text": "Dự kiến ​​ô tô, xe đạp và người đi bộ có thể khuất tầm mắt và khi đi vào giao lộ, hãy lái xe chậm và quan sát cả hai hướng."
           },
           {
             "label": "Điểm kiểm tra",
@@ -30353,17 +30353,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Đây là ngã tư có tầm nhìn hạn chế. Vui lòng giảm tốc độ và kiểm tra cả bên trái và bên phải."
+            "text": "Tại các giao lộ có tầm nhìn kém, hãy cân nhắc khả năng có thể có ô tô, xe đạp hoặc người đi bộ ở phía bên kia của tòa nhà hoặc hàng rào. Kiểm tra đèn giao thông, biển báo và quyền ưu tiên, đồng thời tiến hành cẩn thận và ở tốc độ cho phép bạn dừng lại nhanh chóng. Nó sẽ luôn dừng nếu có lệnh dừng."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "At a junction with poor visibility, expect vehicles, cyclists or pedestrians behind buildings or walls. Check signals, signs and priority, and proceed cautiously at a speed that allows an immediate stop. Stop where required."
+            "text": "Recognize the dangers of intersections with poor visibility and ensure safe speed and manner of passage."
           },
           {
             "label": "Instructor tip",
-            "text": "When driving, anticipate that cars, bicycles, and pedestrians may suddenly appear from unseen locations."
+            "text": "Anticipate that cars, bicycles, and pedestrians may come out of sight, and when entering an intersection, drive slowly and look both ways."
           },
           {
             "label": "Test point",
@@ -30379,17 +30379,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "This is an intersection with poor visibility. Please slow down and check both left and right."
+            "text": "At intersections with poor visibility, consider the possibility that there may be cars, bicycles, or pedestrians on the other side of buildings or fences. Check traffic lights, signs, and right-of-way, and proceed carefully and at a speed that allows you to stop quickly. It will always stop if there is an instruction to stop."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "视线不良的路口要考虑建筑或围墙后可能有车辆、自行车及行人。查看信号、标志和优先关系，以能立即停车的速度谨慎前进。有停车要求时必须停车。"
+            "text": "认识到能见度较差的十字路口的危险，并确保以安全的速度和方式行驶。"
           },
           {
             "label": "教练提示",
-            "text": "驾车时，要预料到汽车、自行车和行人可能会突然从意想不到的地方出现。"
+            "text": "预计汽车、自行车和行人可能会消失在视线之外，进入十字路口时，缓慢行驶并观察两侧。"
           },
           {
             "label": "考试重点",
@@ -30405,17 +30405,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "这是一个能见度较差的十字路口。请减速慢行，并仔细观察左右两侧。"
+            "text": "在能见度较差的十字路口，请考虑建筑物或栅栏另一侧可能有汽车、自行车或行人。检查交通灯、标志和路权，并小心行驶并以允许您快速停车的速度行驶。如果有停止指令，它总是会停止。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Num cruzamento de pouca visibilidade, espere veículos, ciclistas ou pedestres atrás de prédios e muros. Confira sinais, placas e preferência e avance cautelosamente em velocidade que permita parar de imediato. Pare quando exigido."
+            "text": "Reconheça os perigos dos cruzamentos com pouca visibilidade e certifique-se de prosseguir em velocidade e maneira seguras."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Ao dirigir, esteja preparado para a possibilidade de carros, bicicletas e pedestres surgirem repentinamente de locais inesperados."
+            "text": "Antecipe que carros, bicicletas e pedestres podem sair de vista e, ao entrar em um cruzamento, dirija devagar e olhe para os dois lados."
           },
           {
             "label": "Ponto do exame",
@@ -30431,17 +30431,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Este cruzamento tem visibilidade reduzida. Por favor, diminua a velocidade e olhe para ambos os lados."
+            "text": "Nos cruzamentos com pouca visibilidade, considere a possibilidade de haver carros, bicicletas ou pedestres do outro lado dos edifícios ou cercas. Verifique os semáforos, as placas e a faixa de domínio e prossiga com cuidado e a uma velocidade que lhe permita parar rapidamente. Ele sempre irá parar se houver uma instrução para parar."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Di simpang dengan pandangan buruk, antisipasi kendaraan, pesepeda, atau pejalan kaki di balik bangunan dan tembok. Cek lampu, rambu, dan prioritas; maju hati-hati dengan laju yang bisa segera berhenti. Berhenti bila diwajibkan."
+            "text": "Kenali bahaya persimpangan dengan jarak pandang yang buruk dan pastikan untuk melaju dengan kecepatan dan cara yang aman."
           },
           {
             "label": "Poin instruktur",
-            "text": "Saat berkendara, antisipasi bahwa mobil, sepeda, dan pejalan kaki dapat tiba-tiba muncul dari tempat yang tidak terlihat."
+            "text": "Antisipasi jika mobil, sepeda, dan pejalan kaki mungkin tidak terlihat, dan ketika memasuki persimpangan, berkendaralah perlahan dan lihat ke dua arah."
           },
           {
             "label": "Poin ujian",
@@ -30457,17 +30457,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Ini adalah persimpangan dengan jarak pandang yang buruk. Harap kurangi kecepatan dan perhatikan jalan kiri dan kanan."
+            "text": "Di persimpangan dengan jarak pandang yang buruk, pertimbangkan kemungkinan terdapat mobil, sepeda, atau pejalan kaki di sisi lain bangunan atau pagar. Periksa lampu lalu lintas, rambu-rambu, dan jalur kanan jalan, dan lanjutkan dengan hati-hati dan pada kecepatan yang memungkinkan Anda berhenti dengan cepat. Akan selalu berhenti jika ada instruksi untuk berhenti."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "दृश्यता कम भएको चोकमा भवन वा पर्खालपछाडि गाडी, साइकल वा पैदलयात्री हुन सक्छन्। बत्ती, संकेत र प्राथमिकता जाँचेर तुरुन्त रोक्न सकिने गतिमा सावधानीपूर्वक जानुहोस्। रोक्नुपर्ने भए रोक्नुहोस्।"
+            "text": "कमजोर दृश्यताका साथ चौराहहरूको खतराहरू पहिचान गर्नुहोस् र सुरक्षित गति र तरिकामा अगाडि बढ्न सुनिश्चित गर्नुहोस्।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "गाडी चलाउँदा, कार, साइकल र पैदल यात्रीहरू अचानक नदेखिने स्थानहरूबाट देखा पर्न सक्छन् भन्ने कुराको अनुमान गर्नुहोस्।"
+            "text": "कार, ​​साइकल र पैदल यात्रीहरू नजरबाट बाहिर निस्कन सक्छन् भन्ने अनुमान गर्नुहोस्, र एक चौराहेमा प्रवेश गर्दा, बिस्तारै ड्राइभ गर्नुहोस् र दुबै तर्फ हेर्नुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -30483,17 +30483,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "यो दृश्यता कमजोर भएको चौबाटो हो। कृपया ढिलो गर्नुहोस् र बायाँ र दायाँ दुवै जाँच गर्नुहोस्।"
+            "text": "कमजोर दृश्यता भएका चौराहहरूमा, भवन वा बारको अर्को छेउमा कार, साइकल वा पैदल यात्रीहरू हुन सक्ने सम्भावनालाई विचार गर्नुहोस्। ट्राफिक लाइटहरू, संकेतहरू, र सही-मार्ग जाँच गर्नुहोस्, र सावधानीपूर्वक र एक गतिमा अगाडि बढ्नुहोस् जसले तपाईंलाई छिटो रोक्न अनुमति दिन्छ। यदि त्यहाँ रोक्न निर्देशन छ भने यो सधैं रोकिन्छ।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "မြင်ကွင်းမကောင်းသောလမ်းဆုံတွင် အဆောက်အအုံ သို့မဟုတ် တံတိုင်းနောက် ကား၊ စက်ဘီးနှင့် လူရှိနိုင်ကြောင်း တွက်ဆပါ။ မီး၊ ဆိုင်းဘုတ်နှင့် ဦးစားပေးမှုကိုစစ်၍ ချက်ချင်းရပ်နိုင်သောအရှိန်ဖြင့် သတိထားသွားပါ။ ရပ်ရန်ညွှန်ကြားလျှင် ရပ်ပါ။"
+            "text": "မြင်နိုင်စွမ်းအားနည်းသော လမ်းဆုံများ၏ အန္တရာယ်များကို အသိအမှတ်ပြုပြီး ဘေးကင်းသော အရှိန်နှင့် နည်းလမ်းဖြင့် ဆက်လက်လုပ်ဆောင်ရန် သေချာပါစေ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "မောင်းနှင်နေစဉ် ကားများ၊ စက်ဘီးများနှင့် လမ်းသွားလမ်းလာများသည် မမြင်ရသောနေရာများမှ ရုတ်တရက်ပေါ်လာနိုင်ကြောင်း ကြိုတင်ခန့်မှန်းထားပါ။"
+            "text": "ကားများ၊ စက်ဘီးများနှင့် လမ်းသွားလမ်းလာများ သည် လမ်းဆုံတစ်ခုသို့ ဝင်ရောက်သည့်အခါ ဖြည်းညှင်းစွာ မောင်းနှင်ပြီး လမ်းကြောင်းနှစ်ခုလုံးကို ကြည့်ပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -30509,7 +30509,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဒါက မြင်ကွင်းမကောင်းသော လမ်းဆုံတစ်ခုဖြစ်သည်။ ကျေးဇူးပြု၍ အရှိန်လျှော့ပြီး ဘယ်ညာ နှစ်ဖက်စလုံးကို စစ်ဆေးပါ။"
+            "text": "မြင်နိုင်စွမ်းမရှိသော လမ်းဆုံများတွင်၊ အဆောက်အဦ သို့မဟုတ် ခြံစည်းရိုးတစ်ဖက်တွင် ကားများ၊ စက်ဘီးများ သို့မဟုတ် လမ်းသွားလမ်းလာများ ရှိနိုင်သည်ကို ထည့်သွင်းစဉ်းစားပါ။ မီးပွိုင့်များ၊ ဆိုင်းဘုတ်များနှင့် လမ်းညာဘက်ကို စစ်ဆေးပြီး လျင်မြန်စွာ ရပ်တန့်နိုင်စေမည့် အရှိန်ဖြင့် ဂရုတစိုက် ရှေ့ဆက်ပါ။ ရပ်တန့်ရန် ညွှန်ကြားချက်ရှိလျှင် အမြဲတမ်း ရပ်တန့်သွားပါမည်။"
           }
         ]
       },
@@ -31791,7 +31791,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "踏切では列車の接近を目と耳で確認し、向こう側まで渡り切れる空間を確かめます。原則として停止線の直前で一時停止し、安全を確認してから通過します。踏切信号に従う場合はその表示を守ります。"
+            "text": "一時停止と安全確認を確実に行い、すみやかに通過することができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -31811,13 +31811,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "踏切です。停止線の手前で止まり、左右と音を確認してください。"
+            "text": "踏切では列車の接近を目と耳で確認し、向こう側まで渡り切れる空間を確かめます。原則として停止線の直前で一時停止し、安全を確認してから通過します。踏切信号に従う場合はその表示を守ります。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Ở đường ngang, nhìn và nghe để kiểm tra tàu, xem phía bên kia có đủ chỗ thoát hết không. Thông thường dừng trước vạch rồi xác nhận an toàn mới qua. Tuân theo đèn tín hiệu điều khiển đường ngang nếu có."
+            "text": "Chúng tôi sẽ đảm bảo dừng lại và kiểm tra an toàn để bạn có thể đi qua nhanh chóng."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -31837,13 +31837,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Đây là đường ngang giao cắt với đường sắt. Dừng lại trước vạch dừng và kiểm tra bên trái, bên phải, đồng thời lắng nghe xem có tiếng động gì không."
+            "text": "Tại các điểm giao nhau với đường sắt, hãy kiểm tra bằng mắt và tai để biết các đoàn tàu đang đến gần và đảm bảo có đủ khoảng trống để sang phía bên kia. Theo nguyên tắc chung, hãy dừng ngay trước vạch dừng và đảm bảo an toàn trước khi vượt. Khi tuân theo tín hiệu qua đường sắt, hãy tuân theo biển báo."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "At a railway crossing, check for trains by looking and listening, and make sure there is room beyond to clear the tracks. Normally stop just before the line and check safety before crossing. Follow the crossing signal where one controls traffic."
+            "text": "We will make sure to stop and check safety so that you can pass through quickly."
           },
           {
             "label": "Instructor tip",
@@ -31863,13 +31863,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "This is a level crossing. Stop before the stop line and check left, right, and listen for any sounds."
+            "text": "At railroad crossings, check with your eyes and ears for approaching trains, and make sure there is enough space to cross to the other side. As a general rule, stop just before the stop line and make sure it is safe before passing. When obeying railroad crossing signals, obey the signs."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "铁路道口应看和听有无列车，并确认对面有足够空间驶离轨道。通常在停止线前停车确认安全后通过。有控制通行的信号时遵守其显示。"
+            "text": "我们将确保停下来检查安全，以便您能够快速通过。"
           },
           {
             "label": "教练提示",
@@ -31889,13 +31889,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "这是铁路道口。请在停止线前停车，并观察左侧、右侧，注意是否有任何声响。"
+            "text": "在铁路道口，用眼睛和耳朵检查是否有正在驶近的火车，并确保有足够的空间穿过铁路道口。一般来说，应在停车线前停车并确保安全后再超车。遵守铁路道口信号时，请遵守标志。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Na passagem de nível, veja e escute se vem trem e confira espaço para sair do outro lado. Em geral, pare antes da linha e confirme a segurança. Se houver sinal de trânsito controlando a passagem, obedeça-o."
+            "text": "Faremos questão de parar e verificar a segurança para que você possa passar rapidamente."
           },
           {
             "label": "Dica do instrutor",
@@ -31915,13 +31915,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Esta é uma passagem de nível. Pare antes da linha de parada e olhe para a esquerda e para a direita, e ouça qualquer som."
+            "text": "Nos cruzamentos ferroviários, verifique com os olhos e ouvidos a aproximação dos trens e certifique-se de que há espaço suficiente para atravessar para o outro lado. Como regra geral, pare um pouco antes da linha de parada e certifique-se de que é seguro antes de ultrapassar. Ao obedecer aos sinais de cruzamento ferroviário, obedeça aos sinais."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Di perlintasan kereta, lihat dan dengarkan datangnya kereta serta pastikan ruang di seberang cukup untuk keluar. Biasanya berhenti sebelum garis dan cek keamanan. Patuhi lampu pengatur perlintasan bila ada."
+            "text": "Kami akan pastikan untuk berhenti dan memeriksa keamanan agar Anda dapat melewatinya dengan cepat."
           },
           {
             "label": "Poin instruktur",
@@ -31941,13 +31941,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Ini adalah perlintasan kereta api. Berhenti sebelum garis berhenti dan periksa kiri, kanan, serta dengarkan apakah ada suara."
+            "text": "Di perlintasan kereta api, periksa dengan mata dan telinga Anda apakah ada kereta yang mendekat, dan pastikan ada cukup ruang untuk menyeberang ke sisi lain. Sebagai aturan umum, berhentilah tepat sebelum garis berhenti dan pastikan aman sebelum melewatinya. Saat menaati rambu perlintasan kereta api, patuhi rambu."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "रेल क्रसिङमा रेल आउँछ कि हेरेर र सुनेर जाँच्नुहोस् र पारि पूरा निस्कने ठाउँ छ कि हेर्नुहोस्। सामान्यतया रेखाअघि रोकिएर सुरक्षा जाँचपछि मात्र जानुहोस्। क्रसिङको ट्राफिक बत्ती भए त्यसको पालना गर्नुहोस्।"
+            "text": "हामी रोक्न र सुरक्षा जाँच गर्न सुनिश्चित गर्नेछौं ताकि तपाईं छिट्टै पास गर्न सक्नुहुन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -31967,13 +31967,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "यो लेभल क्रसिङ हो। स्टप लाइन अगाडि रोक्नुहोस् र बायाँ, दायाँ जाँच गर्नुहोस्, र कुनै आवाज छ कि छैन सुन्नुहोस्।"
+            "text": "रेलमार्ग क्रसिङहरूमा, नजिकै रहेका रेलहरूको लागि आफ्नो आँखा र कान जाँच गर्नुहोस्, र अर्को छेउमा पार गर्न पर्याप्त ठाउँ छ भनी सुनिश्चित गर्नुहोस्। सामान्य नियमको रूपमा, स्टप लाइनको ठीक अघि रोक्नुहोस् र पार गर्नु अघि यो सुरक्षित छ भनी सुनिश्चित गर्नुहोस्। रेलमार्ग क्रसिङ संकेतहरू पालन गर्दा, संकेतहरूको पालना गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ရထားလမ်းကူးရာတွင် ရထားလာမလာ ကြည့်၍ နားထောင်ပြီး တစ်ဖက်တွင် လုံးဝထွက်နိုင်သောနေရာရှိမရှိ စစ်ပါ။ ပုံမှန်အားဖြင့် ရပ်မျဉ်းမတိုင်မီ ရပ်၍ လုံခြုံမှ ဖြတ်ပါ။ ဖြတ်လမ်းကို ထိန်းသည့်မီးရှိလျှင် ထိုမီးကို လိုက်နာပါ။"
+            "text": "လျင်မြန်စွာ ဖြတ်ကျော်နိုင်စေရန် ရပ်တန့်ပြီး လုံခြုံရေးစစ်ဆေးပါမည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -31993,7 +31993,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဒါက မြေညီလမ်းဖြတ်ကူးတဲ့နေရာပါ။ ရပ်မျဉ်းမတိုင်ခင် ရပ်ပြီး ဘယ်၊ ညာ စစ်ဆေးပြီး အသံတွေ ရှိမရှိ နားထောင်ပါ။"
+            "text": "ရထားလမ်းဖြတ်များတွင်၊ ရထားများချဉ်းကပ်ရန် သင့်မျက်လုံးနှင့် နားတို့ကို စစ်ဆေးပြီး တစ်ဖက်သို့ဖြတ်ရန် နေရာအလုံအလောက်ရှိမရှိ သေချာပါစေ။ ယေဘူယျ စည်းမျဉ်းအတိုင်း၊ မှတ်တိုင်မျဉ်းရှေ့မှာ ရပ်ပြီး မဖြတ်သန်းခင်မှာ ဘေးကင်းကြောင်း သေချာပါစေ။ ရထားလမ်းဖြတ်ကူးတဲ့ အချက်ပြတွေကို နာခံတဲ့အခါ ဆိုင်းဘုတ်တွေကို နာခံပါ။"
           }
         ]
       },
@@ -33275,7 +33275,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "急加速によって車の動きが大きく変わることを理解し、意図しない発進時に確実に停止できるようにします。体験は指導員の管理する教習コースで行い、操作と停止方法を事前に確認します。公道で急発進を試さないでください。"
+            "text": "急加速ができ、急発進したときただちに停止できるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -33295,13 +33295,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "アクセルから足を離して、すぐブレーキを踏んでください。"
+            "text": "急加速によって車の動きが大きく変わることを理解し、意図しない発進時に確実に停止できるようにします。体験は指導員の管理する教習コースで行い、操作と停止方法を事前に確認します。公道で急発進を試さないでください。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Hiểu tăng tốc mạnh làm xe chuyển động thay đổi thế nào và cách dừng khi xe bất ngờ lao đi. Chỉ thực hành trên sân có giáo viên quản lý, sau khi xem cách điều khiển và dừng. Không thử khởi hành đột ngột trên đường công cộng."
+            "text": "Cho phép tăng tốc nhanh chóng và cho phép xe dừng lại ngay lập tức sau khi khởi động đột ngột."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -33321,13 +33321,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Nhả chân khỏi bàn đạp ga và lập tức nhấn phanh."
+            "text": "Hiểu rằng việc tăng tốc đột ngột có thể thay đổi đáng kể hành vi của xe và đảm bảo rằng bạn có thể dừng xe trong trường hợp khởi động ngoài ý muốn. Trải nghiệm sẽ được tổ chức trong một khóa đào tạo do người hướng dẫn quản lý và bạn sẽ xác nhận trước cách vận hành và dừng máy. Đừng cố khởi động đột ngột trên đường công cộng."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Learn how rapid acceleration changes vehicle movement and how to stop if the car moves unexpectedly. Practise only on a controlled training course with an instructor, after reviewing the controls and stopping method. Do not test sudden starts on public roads."
+            "text": "Enables rapid acceleration and allows the vehicle to stop immediately after a sudden start."
           },
           {
             "label": "Instructor tip",
@@ -33347,13 +33347,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Take your foot off the accelerator and immediately press the brake."
+            "text": "Understand that sudden acceleration can greatly change the behavior of your vehicle, and ensure that you can stop the vehicle in the event of an unintended start. The experience will be held in a training course managed by an instructor, and you will confirm in advance how to operate and stop the machine. Do not attempt sudden starts on public roads."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "了解快速加速如何改变车辆运动，以及意外起步时如何停车。仅在教练管理的封闭场地练习，事先确认操作和停车方法。不要在公共道路上试急起步。"
+            "text": "实现快速加速并允许车辆在突然启动后立即停止。"
           },
           {
             "label": "教练提示",
@@ -33373,13 +33373,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "松开油门，立即踩下刹车。"
+            "text": "了解突然加速会极大地改变车辆的行为，并确保您可以在意外启动时停止车辆。体验将在由讲师管理的培训课程中进行，您将提前确认如何操作和停止机器。不要尝试在公共道路上突然启动。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Entenda como a aceleração forte altera o movimento e como parar se o carro sair inesperadamente. Pratique apenas em pista controlada com instrutor, após revisar os comandos e a parada. Não teste arrancadas bruscas em vias públicas."
+            "text": "Permite aceleração rápida e permite que o veículo pare imediatamente após uma partida repentina."
           },
           {
             "label": "Dica do instrutor",
@@ -33399,13 +33399,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Retire o pé do acelerador e pressione imediatamente o freio."
+            "text": "Entenda que a aceleração repentina pode alterar significativamente o comportamento do seu veículo e garanta que você possa parar o veículo no caso de uma partida involuntária. A experiência será realizada em um treinamento ministrado por um instrutor, e você confirmará previamente como operar e parar a máquina. Não tente partidas repentinas em vias públicas."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pahami perubahan gerak akibat akselerasi kuat dan cara berhenti bila mobil bergerak tak terduga. Berlatih hanya di lintasan terkendali bersama instruktur setelah memeriksa cara mengoperasikan dan berhenti. Jangan uji start mendadak di jalan umum."
+            "text": "Memungkinkan akselerasi cepat dan memungkinkan kendaraan berhenti segera setelah start mendadak."
           },
           {
             "label": "Poin instruktur",
@@ -33425,13 +33425,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Lepaskan kaki Anda dari pedal gas dan segera tekan rem."
+            "text": "Pahami bahwa akselerasi mendadak dapat sangat mengubah perilaku kendaraan Anda, dan pastikan Anda dapat menghentikan kendaraan jika terjadi start yang tidak diinginkan. Pengalaman tersebut akan diadakan dalam kursus pelatihan yang dikelola oleh seorang instruktur, dan Anda akan mengonfirmasi terlebih dahulu cara mengoperasikan dan menghentikan mesin. Jangan mencoba melakukan start mendadak di jalan umum."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "तीव्र गति बढ्दा गाडीको चाल कसरी बदलिन्छ र अचानक सरेमा कसरी रोक्ने बुझ्नुहोस्। नियन्त्रण गरिएको प्रशिक्षण क्षेत्रमा प्रशिक्षकसँग मात्र अभ्यास गर्नुहोस् र पहिले नियन्त्रण तथा रोक्ने विधि बुझ्नुहोस्। सार्वजनिक सडकमा अचानक सुरु गर्ने परीक्षण नगर्नुहोस्।"
+            "text": "द्रुत गतिलाई सक्षम पार्छ र गाडीलाई अचानक सुरु भएपछि तुरुन्तै रोक्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -33451,13 +33451,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "एक्सिलेटरबाट आफ्नो खुट्टा हटाउनुहोस् र तुरुन्तै ब्रेक थिच्नुहोस्।"
+            "text": "बुझ्नुहोस् कि अचानक गतिले तपाईंको गाडीको व्यवहारमा ठूलो परिवर्तन ल्याउन सक्छ, र यो सुनिश्चित गर्नुहोस् कि तपाईंले अनपेक्षित रूपमा सुरु भएको अवस्थामा गाडी रोक्न सक्नुहुन्छ। अनुभव एक प्रशिक्षक द्वारा प्रबन्धित एक प्रशिक्षण पाठ्यक्रम मा आयोजित हुनेछ, र तपाइँ कसरी मेसिन सञ्चालन र रोक्न अग्रिम पुष्टि गर्नुहुनेछ। सार्वजनिक सडकमा अचानक सुरु गर्ने प्रयास नगर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "အရှိန်ပြင်းစွာတင်လျှင် ကားရွေ့ပုံပြောင်းလဲမှုနှင့် မမျှော်လင့်ဘဲရွေ့လျှင် ရပ်နည်းကို သိပါ။ သင်တန်းဆရာကြီးကြပ်သော ထိန်းချုပ်ထားသည့်ကွင်းတွင်သာ လေ့ကျင့်ပြီး ထိန်းချုပ်မှုနှင့် ရပ်နည်းကို ကြိုစစ်ပါ။ အများသုံးလမ်းတွင် ရုတ်တရက်ထွက်ခြင်း မစမ်းပါနှင့်။"
+            "text": "အရှိန်အဟုန်ဖြင့် အရှိန်မြှင့်ပေးကာ ရုတ်တရက် စတင်ပြီးနောက် ချက်ချင်းရပ်တန့်ရန် ခွင့်ပြုသည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -33477,7 +33477,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "လီဗာပေါ်မှ ခြေထောက်ကို ဖြုတ်ပြီး ဘရိတ်ကို ချက်ချင်းနှိပ်ပါ။"
+            "text": "ရုတ်တရတ်အရှိန်မြှင့်ခြင်းသည် သင့်ယာဉ်၏အမူအကျင့်ကို ကြီးမားစွာပြောင်းလဲစေနိုင်ကြောင်းနှင့် မရည်ရွယ်ဘဲစတင်သည့်အခါတွင် ယာဉ်ကိုရပ်တန့်နိုင်စေကြောင်း သေချာစေပါ။ အတွေ့အကြုံကို နည်းပြတစ်ဦးမှ စီမံခန့်ခွဲသည့် သင်တန်းတစ်ခုတွင် ကျင်းပမည်ဖြစ်ပြီး စက်လည်ပတ်ပုံနှင့် ရပ်တန့်ပုံတို့ကို သင်ကြိုတင်အတည်ပြုမည်ဖြစ်သည်။ အများသူငှာ လမ်းများပေါ်တွင် ရုတ်တရက် စတင်ရန် မကြိုးစားပါနှင့်။"
           }
         ]
       },
@@ -34548,11 +34548,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "みきわめは、第1段階で学んだ基本操作と安全確認が身についているかを指導員と確認する教習です。乗車準備から発進、走行、停止、降車までを落ち着いて行います。課題が残れば指導を受けて練習します。"
+            "text": "第1段階の内容全般について、安全に気配りしながら、基本的な走行ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "一つ一つの操作だけでなく、認知・判断・操作をつなげて安全に運転しましょう。"
+            "text": "第1段階で学んだことを意識して、一つ一つの操作だけでなく、認知・判断・操作をつなげて安全に運転しましょう。"
           },
           {
             "label": "検定ポイント",
@@ -34568,17 +34568,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "第1段階で学んだことを意識して、安全に走行してください。"
+            "text": "みきわめは、第1段階で学んだ基本操作と安全確認が身についているかを指導員と確認する教習です。乗車準備から発進、走行、停止、降車までを落ち着いて行います。課題が残れば指導を受けて練習します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Mikiwame là buổi kiểm tra trong giờ học cùng giáo viên xem đã nắm thao tác cơ bản và quan sát an toàn giai đoạn 1 chưa. Bình tĩnh từ lên xe, khởi hành, chạy, dừng đến xuống xe. Nếu còn thiếu, luyện thêm theo hướng dẫn."
+            "text": "Về nội dung chung của giai đoạn đầu tiên, chúng tôi sẽ giúp bạn học lái xe cơ bản đồng thời chú ý đến an toàn."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Hãy lái xe an toàn bằng cách kết nối nhận thức, phán đoán và hành động, chứ không chỉ tập trung vào từng thao tác riêng lẻ."
+            "text": "Hãy ghi nhớ những gì đã học ở giai đoạn đầu, hãy lái xe an toàn bằng cách liên kết nhận biết, phán đoán và vận hành, thay vì chỉ thực hiện từng thao tác một."
           },
           {
             "label": "Điểm kiểm tra",
@@ -34594,17 +34594,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy lái xe an toàn, ghi nhớ những gì bạn đã học được ở giai đoạn đầu."
+            "text": "Buổi đào tạo là buổi đào tạo trong đó bạn kiểm tra với người hướng dẫn xem bạn đã nắm vững các thao tác cơ bản và kiểm tra an toàn đã học ở giai đoạn đầu hay chưa. Chúng tôi bình tĩnh xử lý mọi việc từ chuẩn bị lên xe cho đến khởi động, lái xe, dừng xe và xuống xe. Nếu bạn còn bài tập nào, hãy thực hành với sự hướng dẫn."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Mikiwame is a lesson to review with the instructor whether you have learned the first-stage controls and safety checks. Work calmly from getting in through starting, driving, stopping and getting out. Practise further with guidance if needed."
+            "text": "Regarding the general content of the first stage, we will help you learn basic driving while paying attention to safety."
           },
           {
             "label": "Instructor tip",
-            "text": "Let's drive safely by connecting perception, judgment, and action, not just focusing on each individual operation."
+            "text": "Keeping in mind what you learned in the first stage, let's drive safely by linking recognition, judgment, and operation, rather than just performing each operation one by one."
           },
           {
             "label": "Test point",
@@ -34620,17 +34620,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please drive safely, keeping in mind what you learned in the first stage."
+            "text": "The training session is a training session where you check with your instructor whether you have mastered the basic operations and safety checks learned in the first stage. We calmly handle everything from preparing to board the vehicle to starting, driving, stopping, and disembarking. If you have any remaining assignments, practice with guidance."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "阶段技能确认课由教练与学员一起检查第一阶段的基本操作和安全观察是否已掌握。从上车准备到起步、行驶、停车和下车，都要沉着完成。有不足时接受指导并继续练习。"
+            "text": "关于第一阶段的大致内容，我们会帮助您学习基础驾驶，同时注意安全。"
           },
           {
             "label": "教练提示",
-            "text": "让我们通过连接感知、判断和行动来安全驾驶，而不仅仅关注每一个单独的操作。"
+            "text": "牢记第一阶段所学的内容，让我们将识别、判断、操作联系起来，而不是一个一个地进行操作，从而安全驾驶。"
           },
           {
             "label": "考试重点",
@@ -34646,17 +34646,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请安全驾驶，牢记第一阶段学到的知识。"
+            "text": "培训课是和教练一起检查第一阶段所学的基本操作和安全检查是否掌握的培训课程。从准备上车到起步、行驶、停车、下车，我们从容应对。如果您还有剩余作业，请在指导下练习。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "O mikiwame é uma aula de revisão com o instrutor para verificar os controles e as checagens de segurança da primeira etapa. Faça com calma da entrada à saída, passando por partida, condução e parada. Pratique mais com orientação se necessário."
+            "text": "Quanto ao conteúdo geral da primeira etapa, iremos ajudá-lo a aprender os princípios básicos de condução, prestando atenção à segurança."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Vamos dirigir com segurança, conectando percepção, julgamento e ação, e não nos concentrando apenas em cada operação individual."
+            "text": "Tendo em mente o que você aprendeu no primeiro estágio, vamos dirigir com segurança, vinculando reconhecimento, julgamento e operação, em vez de apenas realizar cada operação uma por uma."
           },
           {
             "label": "Ponto do exame",
@@ -34672,17 +34672,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Por favor, dirija com segurança, lembrando-se do que você aprendeu na primeira etapa."
+            "text": "A sessão de treinamento é uma sessão de treinamento onde você verifica com seu instrutor se domina as operações básicas e verificações de segurança aprendidas na primeira etapa. Cuidamos de tudo com calma, desde a preparação para embarcar no veículo até a partida, condução, parada e desembarque. Se você tiver alguma tarefa restante, pratique com orientação."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Mikiwame adalah sesi bersama instruktur untuk memeriksa penguasaan kontrol dasar dan cek keselamatan tahap pertama. Lakukan dengan tenang dari naik, mulai, berkendara, berhenti hingga turun. Berlatih lagi dengan bimbingan bila perlu."
+            "text": "Mengenai isi umum tahap pertama, kami akan membantu Anda mempelajari dasar mengemudi dengan tetap memperhatikan keselamatan."
           },
           {
             "label": "Poin instruktur",
-            "text": "Mari kita berkendara dengan aman dengan menghubungkan persepsi, penilaian, dan tindakan, bukan hanya berfokus pada setiap operasi individual."
+            "text": "Mengingat apa yang telah Anda pelajari di tahap pertama, mari berkendara dengan aman dengan menghubungkan pengenalan, penilaian, dan pengoperasian, daripada hanya melakukan setiap pengoperasian satu per satu."
           },
           {
             "label": "Poin ujian",
@@ -34698,17 +34698,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Harap berkendara dengan aman, dengan mengingat apa yang telah Anda pelajari pada tahap pertama."
+            "text": "Sesi pelatihan adalah sesi pelatihan di mana Anda memeriksa dengan instruktur Anda apakah Anda telah menguasai pengoperasian dasar dan pemeriksaan keselamatan yang dipelajari pada tahap pertama. Kami dengan tenang menangani semuanya mulai dari persiapan menaiki kendaraan hingga memulai, mengemudi, berhenti, dan turun. Jika Anda memiliki tugas yang tersisa, berlatihlah dengan bimbingan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "मिकिवामे पहिलो चरणका आधारभूत नियन्त्रण र सुरक्षा जाँच सिकियो कि भनेर प्रशिक्षकसँग हेर्ने पाठ हो। चढ्ने तयारीदेखि चलाउने, रोक्ने र ओर्लनेसम्म शान्त भएर गर्नुहोस्। बाँकी सीप निर्देशनमा फेरि अभ्यास गर्नुहोस्।"
+            "text": "पहिलो चरणको सामान्य सामग्रीको सन्दर्भमा, हामी तपाईंलाई सुरक्षामा ध्यान दिँदै आधारभूत ड्राइभिङ सिक्न मद्दत गर्नेछौं।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "प्रत्येक व्यक्तिगत कार्यमा मात्र ध्यान केन्द्रित नगरी धारणा, निर्णय र कार्यलाई जोडेर सुरक्षित रूपमा ड्राइभ गरौं।"
+            "text": "तपाईंले पहिलो चरणमा के सिक्नुभयो भन्ने कुरालाई ध्यानमा राख्दै, प्रत्येक अपरेशन एक-एक गरेर मात्र गर्नुको सट्टा पहिचान, निर्णय र अपरेशनलाई लिङ्क गरेर सुरक्षित रूपमा ड्राइभ गरौं।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -34724,17 +34724,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "पहिलो चरणमा सिकेका कुराहरूलाई ध्यानमा राख्दै कृपया सुरक्षित रूपमा गाडी चलाउनुहोस्।"
+            "text": "प्रशिक्षण सत्र एउटा प्रशिक्षण सत्र हो जहाँ तपाईंले आफ्नो प्रशिक्षकसँग जाँच गर्नुहुन्छ कि तपाईंले पहिलो चरणमा सिकेका आधारभूत कार्यहरू र सुरक्षा जाँचहरूमा महारत हासिल गर्नुभएको छ कि छैन। हामी शान्तपूर्वक गाडी चढ्ने तयारीदेखि सुरु गर्ने, ड्राइभिङ गर्ने, रोक्ने र ओर्लनेसम्मका सबै कुराहरू शान्तपूर्वक ह्यान्डल गर्छौं। यदि तपाइँसँग कुनै बाँकी कार्यहरू छन् भने, मार्गदर्शनको साथ अभ्यास गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "မိကိဝမဲသည် ပထမအဆင့်၏ အခြေခံထိန်းချုပ်မှုနှင့် လုံခြုံရေးစစ်ဆေးမှုကို ဆရာနှင့် အတည်ပြုသည့်သင်ခန်းစာဖြစ်သည်။ တက်ခြင်းမှ ထွက်၊ မောင်း၊ ရပ်၊ ဆင်းခြင်းအထိ တည်ငြိမ်စွာလုပ်ပါ။ လိုအပ်လျှင် ဆရာညွှန်ကြားမှုဖြင့် ထပ်လေ့ကျင့်ပါ။"
+            "text": "ပထမအဆင့်၏ ယေဘူယျအကြောင်းအရာနှင့်ပတ်သက်၍၊ ဘေးကင်းရေးကို အာရုံစိုက်နေချိန်တွင် အခြေခံမောင်းနှင်မှုကို လေ့လာရန် ကျွန်ုပ်တို့ ကူညီပေးပါမည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "လုပ်ဆောင်ချက်တစ်ခုချင်းစီကို အာရုံစိုက်မယ့်အစား အာရုံခံစားမှု၊ ဆုံးဖြတ်ချက်နဲ့ လုပ်ဆောင်ချက်တွေကို ချိတ်ဆက်ပြီး ဘေးကင်းစွာ မောင်းနှင်ကြပါစို့။"
+            "text": "ပထမအဆင့်တွင် သင်သင်ယူခဲ့ရာကို မှတ်သားထားပါ၊ လုပ်ဆောင်ချက်တစ်ခုစီကို တစ်ခုပြီးတစ်ခုလုပ်ဆောင်ရုံထက် အသိအမှတ်ပြုမှု၊ စီရင်ဆုံးဖြတ်မှုနှင့် လုပ်ဆောင်ချက်ကို ချိတ်ဆက်ခြင်းဖြင့် ဘေးကင်းစွာမောင်းနှင်ကြပါစို့။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -34750,7 +34750,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ပထမအဆင့်မှာ သင်ယူခဲ့တာတွေကို သတိရပြီး ဘေးကင်းစွာ မောင်းနှင်ပါ။"
+            "text": "သင်တန်းကာလသည် ပထမအဆင့်တွင် သင်ယူခဲ့သော အခြေခံလုပ်ငန်းဆောင်တာများနှင့် ဘေးကင်းရေးစစ်ဆေးမှုများကို ကျွမ်းကျင်မှုရှိမရှိ သင်၏နည်းပြနှင့် စစ်ဆေးသည့် လေ့ကျင့်ရေးအပိုင်းဖြစ်သည်။ ကျွန်ုပ်တို့သည် ယာဉ်စတင်ရန် ပြင်ဆင်ချိန်မှ စတင်ရန်၊ မောင်းနှင်ရန်၊ ရပ်တန့်ရန်နှင့် လေယာဉ်ဆင်းချိန်အထိ အရာအားလုံးကို အေးအေးဆေးဆေး ကိုင်တွယ်ဖြေရှင်းပါသည်။ ကျန်တာဝန်များရှိပါက လမ်းညွှန်မှုဖြင့် လေ့ကျင့်ပါ။"
           }
         ]
       },
@@ -36032,7 +36032,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "路上では所内コースと違い、歩行者、自転車、対向車などがさまざまに動きます。出発前に車両と持ち物を点検し、道路の状況を早めに見て安全に判断する準備をします。仮免許での練習は必要な指導者と標識を確認します。"
+            "text": "所内コースと実際の道路の違いを理解するとともに、路上運転をするにあたっての点検、準備を確実に行うことができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -36052,13 +36052,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "周囲と車の状態を確認して、路上運転の準備をしてください。"
+            "text": "路上では所内コースと違い、歩行者、自転車、対向車などがさまざまに動きます。出発前に車両と持ち物を点検し、道路の状況を早めに見て安全に判断する準備をします。仮免許での練習は必要な指導者と標識を確認します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Khác sân tập, trên đường công cộng người đi bộ, xe đạp và xe ngược chiều di chuyển đa dạng. Kiểm tra xe và đồ cần mang trước khi đi. Khi tập với bằng tạm ở Nhật, xác nhận người hướng dẫn và biển tập lái cần thiết."
+            "text": "Chúng tôi sẽ giúp bạn hiểu sự khác biệt giữa đường trường và đường thực tế, đồng thời đảm bảo rằng bạn có thể kiểm tra và chuẩn bị đúng cách cho việc lái xe trên đường."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -36078,13 +36078,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Kiểm tra xung quanh và tình trạng xe của bạn, rồi chuẩn bị lái xe ra đường."
+            "text": "Trên đường, không giống như trên đường đi học, người đi bộ, xe đạp, ô tô đang chạy tới, v.v. di chuyển theo nhiều cách khác nhau. Kiểm tra xe và đồ đạc của bạn trước khi khởi hành, đồng thời chuẩn bị xem xét sớm tình trạng đường sá và đưa ra quyết định an toàn. Kiểm tra người hướng dẫn và biển báo cần thiết khi hành nghề với giấy phép tạm thời."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Unlike a closed course, public roads have pedestrians, cyclists and oncoming vehicles moving unpredictably. Check the vehicle and required items before leaving. For provisional-licence practice in Japan, confirm the required supervising driver and practice signs."
+            "text": "We will help you understand the difference between the school course and the actual road, and ensure that you can properly inspect and prepare for driving on the road."
           },
           {
             "label": "Instructor tip",
@@ -36104,13 +36104,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Check your surroundings and the condition of your vehicle, and prepare to drive on the road."
+            "text": "On the road, unlike on the school course, pedestrians, bicycles, oncoming cars, etc. move in a variety of ways. Inspect your vehicle and belongings before you depart, and be prepared to take an early look at road conditions and make safe decisions. Check the necessary instructors and signs when practicing with a provisional license."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "公共道路不同于封闭场地，行人、自行车和对向车辆的动态多变。出发前检查车辆和所需物品，准备及早观察并安全判断。日本临时驾照练习须确认合资格指导者和练习标志。"
+            "text": "我们将帮助您了解学校课程与实际道路的差异，确保您能够正确检查和准备上路驾驶。"
           },
           {
             "label": "教练提示",
@@ -36130,13 +36130,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "检查周围环境和车辆状况，做好上路行驶的准备。"
+            "text": "与学校课程不同，在路上，行人、自行车、迎面驶来的汽车等以各种方式移动。出发前检查您的车辆和财物，并准备好尽早查看路况并做出安全决定。持有临时执照进行练习时，请检查必要的教练和标志。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Na via pública, pedestres, ciclistas e veículos contrários se movem de modos variados. Confira o carro e os itens antes de sair. No Japão, para praticar com licença provisória, confirme o acompanhante habilitado e as placas de treino."
+            "text": "Nós o ajudaremos a entender a diferença entre o curso escolar e a estrada real e garantiremos que você possa inspecionar e se preparar adequadamente para dirigir na estrada."
           },
           {
             "label": "Dica do instrutor",
@@ -36156,13 +36156,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Verifique seus arredores e as condições do seu veículo e prepare-se para dirigir na estrada."
+            "text": "Na estrada, ao contrário do percurso escolar, os pedestres, as bicicletas, os carros que se aproximam, etc., movimentam-se de diversas maneiras. Inspecione seu veículo e seus pertences antes de partir e esteja preparado para analisar antecipadamente as condições da estrada e tomar decisões seguras. Verifique os instrutores e sinalização necessários ao praticar com licença provisória."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Di jalan umum, pejalan kaki, pesepeda, dan kendaraan lawan arah bergerak beragam. Periksa mobil dan barang wajib sebelum berangkat. Untuk latihan dengan izin sementara di Jepang, pastikan pendamping yang memenuhi syarat dan tanda latihan."
+            "text": "Kami akan membantu Anda memahami perbedaan antara kursus sekolah dan jalan sebenarnya, dan memastikan bahwa Anda dapat memeriksa dan mempersiapkan diri dengan baik untuk mengemudi di jalan raya."
           },
           {
             "label": "Poin instruktur",
@@ -36182,13 +36182,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Periksa lingkungan sekitar dan kondisi kendaraan Anda, lalu bersiaplah untuk berkendara di jalan."
+            "text": "Di jalan raya, tidak seperti di jalur sekolah, pejalan kaki, sepeda, mobil yang melaju, dll bergerak dengan berbagai cara. Periksa kendaraan dan barang bawaan Anda sebelum berangkat, dan bersiaplah untuk melihat kondisi jalan sejak dini dan mengambil keputusan yang aman. Periksa instruktur dan tanda-tanda yang diperlukan saat berlatih dengan lisensi sementara."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "सार्वजनिक सडकमा पैदलयात्री, साइकल र विपरीत गाडीको चाल फरक हुन्छ। निस्कनुअघि गाडी र आवश्यक सामान जाँच्नुहोस्। जापानमा अस्थायी लाइसेन्सको अभ्यास गर्दा योग्य प्रशिक्षक र अभ्यास चिन्ह सुनिश्चित गर्नुहोस्।"
+            "text": "हामी तपाईंलाई स्कूलको पाठ्यक्रम र वास्तविक सडक बीचको भिन्नता बुझ्न मद्दत गर्नेछौं, र तपाईंले सडकमा ड्राइभिङको लागि राम्ररी निरीक्षण र तयारी गर्न सक्नुहुन्छ भन्ने कुरा सुनिश्चित गर्नेछौं।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -36208,13 +36208,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "आफ्नो वरपरको वातावरण र आफ्नो गाडीको अवस्था जाँच गर्नुहोस्, र सडकमा गाडी चलाउन तयार हुनुहोस्।"
+            "text": "सडकमा, स्कूलको पाठ्यक्रममा नभई, पैदल यात्रीहरू, साइकलहरू, आउँदै गरेको कारहरू, आदि विभिन्न तरिकामा चल्छन्। तपाईं प्रस्थान गर्नु अघि आफ्नो सवारी साधन र सामानहरू निरीक्षण गर्नुहोस्, र सडक अवस्थाहरूमा प्रारम्भिक अवलोकन गर्न र सुरक्षित निर्णयहरू लिन तयार हुनुहोस्। अस्थायी इजाजतपत्रको साथ अभ्यास गर्दा आवश्यक प्रशिक्षकहरू र संकेतहरू जाँच गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "အများသုံးလမ်းတွင် လူ၊ စက်ဘီးနှင့် မျက်နှာချင်းဆိုင်ကားတို့ ရွေ့လျားပုံအမျိုးမျိုးရှိသည်။ မထွက်မီ ကားနှင့် လိုအပ်သောပစ္စည်းများကို စစ်ပါ။ ဂျပန်တွင် ယာယီလိုင်စင်ဖြင့်လေ့ကျင့်လျှင် အရည်အချင်းပြည့်ကြီးကြပ်သူနှင့် လေ့ကျင့်ဆိုင်းဘုတ်ကို စစ်ပါ။"
+            "text": "ကျောင်းသင်တန်းနှင့် အမှန်တကယ်လမ်းကြား ခြားနားချက်ကို သင့်အား နားလည်ကူညီပေးမည်ဖြစ်ပြီး လမ်းပေါ်တွင် မောင်းနှင်ရန်အတွက် သေချာစွာ စစ်ဆေးပြင်ဆင်နိုင်စေရန် သေချာစေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -36234,7 +36234,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "သင့်ပတ်ဝန်းကျင်နှင့် သင့်ယာဉ်၏အခြေအနေကို စစ်ဆေးပြီး လမ်းပေါ်တွင် မောင်းနှင်ရန် ပြင်ဆင်ပါ။"
+            "text": "ကျောင်းသင်တန်းနှင့်မတူဘဲ လမ်းပေါ်တွင် လမ်းသွားလမ်းလာများ၊ စက်ဘီးများ၊ ကားများစသည်ဖြင့် ပုံစံအမျိုးမျိုးဖြင့် ရွေ့လျားနေကြသည်။ မထွက်ခွာမီ သင်၏ယာဉ်နှင့် ပစ္စည်းများကို စစ်ဆေးပြီး လမ်းအခြေအနေများကို စောစီးစွာကြည့်ရှုကာ အန္တရာယ်ကင်းသော ဆုံးဖြတ်ချက်များချရန် ပြင်ဆင်ပါ။ ယာယီလိုင်စင်ဖြင့် လေ့ကျင့်သည့်အခါ လိုအပ်သော နည်းပြများနှင့် ဆိုင်းဘုတ်များကို စစ်ဆေးပါ။"
           }
         ]
       },
@@ -38361,7 +38361,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "交通の流れを見て、安全な間隔で合流し、道路に合った速度を選びます。制限速度を守り、前車が急に止まっても対応できる車間距離を保ちます。流れが速くても無理に合わせません。"
+            "text": "交通の流れに機敏かつ安全に入ることができ、流れにあわせた速度を選び、適切な車間距離をとることができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -38381,13 +38381,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "周囲を確認し、流れに合わせて加速し、十分な車間距離をとってください。"
+            "text": "交通の流れを見て、安全な間隔で合流し、道路に合った速度を選びます。制限速度を守り、前車が急に止まっても対応できる車間距離を保ちます。流れが速くても無理に合わせません。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Quan sát dòng xe, nhập vào khoảng trống an toàn và chọn tốc độ hợp đường. Tuân thủ giới hạn và giữ đủ khoảng cách nếu xe trước dừng đột ngột. Không cố chạy theo dòng xe quá nhanh."
+            "text": "Cho phép bạn di chuyển nhanh chóng và an toàn vào luồng giao thông, chọn tốc độ phù hợp với luồng và duy trì khoảng cách theo sau thích hợp."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -38407,13 +38407,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Quan sát xung quanh, tăng tốc để phù hợp với lưu lượng giao thông và duy trì khoảng cách an toàn với xe phía trước."
+            "text": "Quan sát luồng giao thông, nhập làn ở những khoảng thời gian an toàn và chọn tốc độ phù hợp với đường đi. Tuân thủ tốc độ giới hạn và duy trì khoảng cách an toàn phía sau ngay cả khi xe phía trước đột ngột dừng lại. Ngay cả khi dòng chảy nhanh, đừng ép nó phải khớp."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Observe traffic, merge into a safe gap and choose a speed suited to the road. Stay within the limit and leave enough distance to respond if the car ahead stops suddenly. Do not force yourself to match fast traffic."
+            "text": "Enables you to move quickly and safely into the traffic flow, choose a speed that suits the flow, and maintain an appropriate following distance."
           },
           {
             "label": "Instructor tip",
@@ -38433,13 +38433,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Check your surroundings, accelerate to match the flow of traffic, and maintain a safe distance from the vehicle in front."
+            "text": "Watch the flow of traffic, merge at safe intervals, and choose a speed that suits the road. Obey the speed limit and maintain a safe following distance even if the vehicle in front of you suddenly stops. Even if the flow is fast, do not force it to match."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "观察车流，在安全间隙汇入并选择适合道路的速度。遵守限速，与前车保持即使其突然停车也能应对的距离。不要勉强追随过快车流。"
+            "text": "使您能够快速、安全地进入车流，选择适合车流的速度，并保持适当的跟随距离。"
           },
           {
             "label": "教练提示",
@@ -38459,13 +38459,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "注意周围环境，加速以适应车流速度，并与前车保持安全距离。"
+            "text": "观察交通流量，以安全间隔并道，并选择适合道路的速度。即使前方车辆突然停止，也要遵守速度限制并保持安全跟车距离。即使流量很快，也不要强行匹配。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Observe o fluxo, entre numa abertura segura e escolha velocidade adequada à via. Respeite o limite e mantenha distância para reagir se o carro da frente parar de repente. Não force acompanhar tráfego rápido."
+            "text": "Permite que você se mova com rapidez e segurança no fluxo de tráfego, escolha uma velocidade adequada ao fluxo e mantenha uma distância de seguimento adequada."
           },
           {
             "label": "Dica do instrutor",
@@ -38485,13 +38485,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Verifique seus arredores, acelere para acompanhar o fluxo do trânsito e mantenha uma distância segura do veículo à frente."
+            "text": "Observe o fluxo do tráfego, faça cruzamentos em intervalos seguros e escolha uma velocidade adequada à estrada. Obedeça ao limite de velocidade e mantenha uma distância segura, mesmo que o veículo à sua frente pare repentinamente. Mesmo que o fluxo seja rápido, não o force a corresponder."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Amati arus, masuk ke celah aman, dan pilih laju sesuai jalan. Patuhi batas dan jaga jarak agar bisa merespons bila mobil depan berhenti mendadak. Jangan memaksakan diri mengikuti arus cepat."
+            "text": "Memungkinkan Anda bergerak dengan cepat dan aman ke dalam arus lalu lintas, memilih kecepatan yang sesuai dengan arus, dan menjaga jarak mengikuti yang sesuai."
           },
           {
             "label": "Poin instruktur",
@@ -38511,13 +38511,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Perhatikan lingkungan sekitar, percepat laju kendaraan untuk menyesuaikan dengan arus lalu lintas, dan jaga jarak aman dari kendaraan di depan."
+            "text": "Perhatikan arus lalu lintas, gabung pada interval yang aman, dan pilih kecepatan yang sesuai dengan jalan. Patuhi batas kecepatan dan jaga jarak aman meskipun kendaraan di depan Anda tiba-tiba berhenti. Sekalipun alirannya deras, jangan dipaksakan agar serasi."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "यातायात हेरेर सुरक्षित खाली ठाउँमा मिसिनुहोस् र सडकअनुकूल गति छान्नुहोस्। गति सीमा पालना गरी अगाडिको गाडी अचानक रोकिँदा प्रतिक्रिया दिन सक्ने दूरी राख्नुहोस्। छिटो बहावसँग जबरजस्ती नचल्नुहोस्।"
+            "text": "तपाईंलाई ट्राफिक प्रवाहमा छिटो र सुरक्षित रूपमा सार्न सक्षम बनाउँछ, प्रवाहको लागि उपयुक्त गति छनोट गर्न र निम्न दूरीको उपयुक्त कायम राख्न।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -38537,13 +38537,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "आफ्नो वरपरको अवस्था जाँच गर्नुहोस्, ट्राफिकको प्रवाहसँग मेल खाने गरी गति बढाउनुहोस्, र अगाडिको गाडीबाट सुरक्षित दूरी कायम राख्नुहोस्।"
+            "text": "ट्राफिकको प्रवाह हेर्नुहोस्, सुरक्षित अन्तरालहरूमा मर्ज गर्नुहोस्, र सडकको लागि उपयुक्त गति छनौट गर्नुहोस्। गति सीमाको पालना गर्नुहोस् र तपाईंको अगाडिको गाडी अचानक रोकिए पनि सुरक्षित दूरी कायम गर्नुहोस्। यदि प्रवाह छिटो छ भने, यसलाई मिलाउन जबरजस्ती नगर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ယာဉ်စီးဆင်းမှုကိုကြည့်၍ လုံခြုံသောနေရာလွတ်မှ ပေါင်းဝင်ကာ လမ်းနှင့်သင့်တော်သောအရှိန်ကို ရွေးပါ။ အရှိန်ကန့်သတ်ချက်လိုက်နာ၍ ရှေ့ကားရုတ်တရက်ရပ်လျှင် တုံ့ပြန်နိုင်သောအကွာအဝေးထားပါ။ အရှိန်မြန်သောကားတန်းကို အတင်းမလိုက်ပါနှင့်။"
+            "text": "ယာဉ်ကြောအသွားအလာသို့ လျင်မြန်စွာ ဘေးကင်းစွာ ရွေ့လျားနိုင်စေသည်၊ စီးဆင်းမှုနှင့် ကိုက်ညီသော အမြန်နှုန်းကို ရွေးချယ်ကာ သင့်လျော်သော အောက်ပါအကွာအဝေးကို ထိန်းသိမ်းနိုင်စေပါသည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -38563,7 +38563,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "သင့်ပတ်ဝန်းကျင်ကို စစ်ဆေးပါ၊ ယာဉ်ကြောပိတ်ဆို့မှုနှင့် ကိုက်ညီစေရန် အရှိန်မြှင့်ပါ၊ ရှေ့ကားနှင့် ဘေးကင်းသော အကွာအဝေးကို ထိန်းသိမ်းပါ။"
+            "text": "ယာဉ်အသွားအလာ စီးဆင်းမှုကို ကြည့်ရှုပါ၊ ဘေးကင်းသော ကြားကာလများတွင် ပေါင်းစည်းကာ လမ်းနှင့် ကိုက်ညီသော အရှိန်ကို ရွေးချယ်ပါ။ အရှိန်ကန့်သတ်ချက်ကို လိုက်နာပြီး သင့်ရှေ့တွင် ရုတ်တရက် ရပ်သွားသည့်တိုင် ဘေးကင်းသော အကွာအဝေးကို ထိန်းသိမ်းပါ။ စီးဆင်းမှု မြန်နေရင်တောင် လိုက်ဖက်အောင် အတင်းမတိုက်ပါနဲ့။"
           }
         ]
       },
@@ -40056,7 +40056,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "道路幅、車線、歩行者、自転車や対向車を見て、安全な通行位置を選びます。日本では左側通行を基本とし、道路端や障害物との間隔を保ちます。位置を変える前にはミラーと目視で安全を確認します。"
+            "text": "道路の形状にあわせて適切な通行位置を選べるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -40076,13 +40076,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "道路の状況を見て、安全な通行位置を選んでください。"
+            "text": "道路幅、車線、歩行者、自転車や対向車を見て、安全な通行位置を選びます。日本では左側通行を基本とし、道路端や障害物との間隔を保ちます。位置を変える前にはミラーと目視で安全を確認します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Chọn vị trí theo bề rộng, làn và chuyển động của người đi bộ, xe đạp, xe ngược chiều. Ở Nhật đi bên trái, giữ khoảng cách với mép và vật cản. Trước khi đổi vị trí, xem gương và nhìn trực tiếp."
+            "text": "Điều này cho phép bạn chọn vị trí giao thông phù hợp theo hình dạng của con đường."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -40102,13 +40102,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Vui lòng kiểm tra tình trạng đường sá và chọn tuyến đường an toàn."
+            "text": "Nhìn vào chiều rộng đường, làn đường, người đi bộ, người đi xe đạp và các phương tiện đang chạy tới để chọn vị trí vượt qua an toàn. Ở Nhật Bản, chúng tôi thường lái xe bên trái và duy trì khoảng cách với mép đường và chướng ngại vật. Trước khi thay đổi vị trí, hãy kiểm tra gương và quan sát để đảm bảo an toàn."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Choose a position using road width, lanes and the movements of pedestrians, cyclists and oncoming traffic. In Japan, keep to the left while leaving clearance from edges and obstacles. Check mirrors and look directly before changing position."
+            "text": "This allows you to choose the appropriate traffic location according to the shape of the road."
           },
           {
             "label": "Instructor tip",
@@ -40128,13 +40128,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please check the road conditions and choose a safe route."
+            "text": "Look at road width, lanes, pedestrians, cyclists, and oncoming vehicles to choose a safe passage position. In Japan, we generally drive on the left and maintain distance from the edge of the road and obstacles. Before changing positions, check the mirror and visually to ensure safety."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "根据路宽、车道及行人、自行车和对向车动态选择安全位置。日本以靠左行驶为基本，同时与路边和障碍物保持间距。改变位置前查看后视镜并直接观察。"
+            "text": "这样您就可以根据道路的形状选择合适的交通位置。"
           },
           {
             "label": "教练提示",
@@ -40154,13 +40154,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请查看路况并选择安全路线。"
+            "text": "查看道路宽度、车道、行人、骑自行车的人和迎面而来的车辆，以选择安全的通行位置。在日本，我们一般靠左行驶，与道路边缘和障碍物保持距离。在改变位置之前，检查镜子并目视以确保安全。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Escolha a posição conforme largura, faixas e movimentos de pedestres, ciclistas e tráfego contrário. No Japão, mantenha-se à esquerda com espaço das bordas e obstáculos. Confira espelhos e diretamente antes de mudar."
+            "text": "Isso permite que você escolha o local de tráfego apropriado de acordo com o formato da estrada."
           },
           {
             "label": "Dica do instrutor",
@@ -40180,13 +40180,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Por favor, verifique as condições da estrada e escolha uma rota segura."
+            "text": "Observe a largura da estrada, as faixas, os pedestres, os ciclistas e os veículos que se aproximam para escolher uma posição de passagem segura. No Japão, geralmente dirigimos pela esquerda e mantemos distância da beira da estrada e dos obstáculos. Antes de mudar de posição, verifique o espelho e visualmente para garantir a segurança."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pilih posisi menurut lebar jalan, lajur, serta gerak pejalan kaki, pesepeda, dan kendaraan lawan arah. Di Jepang, tetap di kiri dengan jarak dari tepi dan halangan. Cek spion dan lihat langsung sebelum bergeser."
+            "text": "Hal ini memungkinkan Anda memilih lokasi lalu lintas yang sesuai dengan bentuk jalan."
           },
           {
             "label": "Poin instruktur",
@@ -40206,13 +40206,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Mohon periksa kondisi jalan dan pilih rute yang aman."
+            "text": "Perhatikan lebar jalan, lajur, pejalan kaki, pengendara sepeda, dan kendaraan yang melaju untuk memilih posisi lalu lintas yang aman. Di Jepang, kami umumnya mengemudi di sebelah kiri dan menjaga jarak dari tepi jalan dan rintangan. Sebelum berganti posisi, periksa kaca spion dan visual untuk memastikan keamanan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "सडकको चौडाइ, लेन र पैदलयात्री, साइकल तथा विपरीत गाडीको चालअनुसार सुरक्षित स्थान छान्नुहोस्। जापानमा बायाँ चल्दै किनारा र अवरोधसँग दूरी राख्नुहोस्। स्थान बदल्नुअघि ऐना र प्रत्यक्ष दृष्टि जाँच्नुहोस्।"
+            "text": "यसले तपाईंलाई सडकको आकार अनुसार उपयुक्त ट्राफिक स्थान छनौट गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -40232,13 +40232,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "कृपया सडकको अवस्था जाँच गर्नुहोस् र सुरक्षित मार्ग छनौट गर्नुहोस्।"
+            "text": "सडकको चौडाइ, लेनहरू, पैदल यात्रीहरू, साइकल चालकहरू, र आउँदै गरेको सवारी साधनहरू सुरक्षित बाटोको स्थान छनौट गर्न हेर्नुहोस्। जापानमा, हामी सामान्यतया बायाँतर्फ ड्राइभ गर्छौं र सडकको छेउ र अवरोधहरूबाट दूरी कायम राख्छौं। स्थिति परिवर्तन गर्नु अघि, सुरक्षा सुनिश्चित गर्न ऐना र दृश्यात्मक जाँच गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းအကျယ်၊ လမ်းကြောင်းနှင့် လူ၊ စက်ဘီး၊ မျက်နှာချင်းဆိုင်ကားတို့၏ လှုပ်ရှားမှုအလိုက် လုံခြုံသောနေရာရွေးပါ။ ဂျပန်တွင် ဘယ်ဘက်မောင်း၍ လမ်းအစွန်းနှင့် အတားအဆီးမှ ခွာပါ။ မရွှေ့မီ မှန်နှင့် တိုက်ရိုက်စစ်ပါ။"
+            "text": "၎င်းသည် သင့်အား လမ်း၏ပုံသဏ္ဍာန်နှင့်အညီ သင့်လျော်သော ယာဉ်လမ်းကြောင်းကို ရွေးချယ်နိုင်စေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -40258,7 +40258,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "လမ်းအခြေအနေများကို စစ်ဆေးပြီး ဘေးကင်းသောလမ်းကြောင်းကို ရွေးချယ်ပါ။"
+            "text": "ဘေးကင်းလုံခြုံသောလမ်းကြောင်းကိုရွေးချယ်ရန် လမ်းအကျယ်၊ လမ်းသွားများ၊ လမ်းသွားလမ်းလာများ၊ စက်ဘီးစီးသူများနှင့် လာမည့်ယာဉ်များကို ကြည့်ပါ။ ဂျပန်တွင် ယေဘူယျအားဖြင့် ကျွန်ုပ်တို့သည် လက်ဝဲဘက်တွင် မောင်းနှင်ပြီး လမ်းအစွန်းနှင့် အတားအဆီးများနှင့် အကွာအဝေးကို ထိန်းသိမ်းထားသည်။ ရာထူးမပြောင်းမီ ဘေးကင်းကြောင်း သေချာစေရန် မှန်နှင့် အမြင်အာရုံကို စစ်ဆေးပါ။"
           }
         ]
       },
@@ -41329,11 +41329,11 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "進路変更では、移動先の車線や側方に安全な間隔があるか判断します。ミラーと目視で確認し、合図を出してからなめらかに移動します。後続車に急ブレーキや急な回避をさせる場合は待ちます。"
+            "text": "交通の状況を的確に読み取り、タイミングよく進路変更ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
-            "text": "進路変更は、合図だけでなく、ミラー・目視・速度調整を一連で行いましょう。"
+            "text": "進路変更は、合図だけでなく、ミラー・目視・速度調整を一連で行い、緩やかに進路変えてください。"
           },
           {
             "label": "検定ポイント",
@@ -41349,17 +41349,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "ミラーと目視で安全を確認し、合図を出してからゆっくり進路を変えてください。"
+            "text": "進路変更では、移動先の車線や側方に安全な間隔があるか判断します。ミラーと目視で確認し、合図を出してからなめらかに移動します。後続車に急ブレーキや急な回避をさせる場合は待ちます。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Khi đổi hướng đi, đánh giá khoảng trống an toàn ở làn hoặc bên định chuyển. Xem gương và nhìn trực tiếp, báo hiệu rồi chuyển êm. Chờ nếu xe sau phải phanh hay tránh gấp."
+            "text": "Nó cho phép bạn đọc chính xác tình hình giao thông và thay đổi hướng đi kịp thời."
           },
           {
             "label": "Lời khuyên của giáo viên",
-            "text": "Khi chuyển làn, bạn không chỉ nên bật đèn xi nhan mà còn phải kiểm tra gương chiếu hậu, quan sát xung quanh và điều chỉnh tốc độ theo trình tự."
+            "text": "Khi chuyển hướng, vui lòng không chỉ ra tín hiệu mà còn kiểm tra gương, bằng mắt, điều chỉnh tốc độ và chuyển hướng một cách nhẹ nhàng."
           },
           {
             "label": "Điểm kiểm tra",
@@ -41375,17 +41375,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Kiểm tra gương chiếu hậu và xác nhận bằng mắt thường để đảm bảo an toàn, sau đó bật đèn xi nhan và từ từ chuyển làn."
+            "text": "Khi chuyển hướng, hãy xác định xem giữa bạn và làn đường bạn đang di chuyển có khoảng cách an toàn hay không. Soi gương và quan sát, đưa ra tín hiệu rồi di chuyển nhẹ nhàng. Hãy đợi nếu bạn muốn xe phía sau phanh gấp hoặc đột ngột né tránh."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "To change path, judge whether there is a safe gap in the destination lane or beside you. Check mirrors and directly, signal, then move smoothly. Wait if the move would force following traffic to brake or swerve."
+            "text": "It allows you to accurately read the traffic situation and change course in a timely manner."
           },
           {
             "label": "Instructor tip",
-            "text": "When changing lanes, don't just signal; perform a series of actions including checking your mirrors, looking around, and adjusting your speed."
+            "text": "When changing course, please do not just give a signal, but also check your mirrors, visually, and adjust your speed, and change course gently."
           },
           {
             "label": "Test point",
@@ -41401,17 +41401,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Check your mirrors and visually confirm that it is safe, then signal and slowly change your lane."
+            "text": "When changing direction, determine whether there is a safe distance between you and the lane you are moving to. Check in the mirror and visually, give a signal, and then move smoothly. Wait if you want the vehicle behind you to brake suddenly or make a sudden evasion."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "变更路线时，判断目标车道或侧方是否有安全间隙。查看后视镜并直接观察，打灯后平顺移动。若会迫使后车急刹或急避，应等待。"
+            "text": "它可以让您准确读取交通状况并及时改变路线。"
           },
           {
             "label": "教练提示",
-            "text": "变换车道时，不仅要打转向灯，还要查看后视镜、环顾四周，并按顺序调整车速。"
+            "text": "改变航向时，不仅要发出信号，还要检查后视镜、目视并调整速度，轻轻改变航向。"
           },
           {
             "label": "考试重点",
@@ -41427,17 +41427,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "查看后视镜，目测确认安全后，打转向灯，缓慢变换车道。"
+            "text": "改变方向时，确定您与要行驶的车道之间是否存在安全距离。检查镜子并目视，发出信号，然后平稳移动。如果您希望后面的车辆突然刹车或突然躲避，请等待。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Para mudar a trajetória, avalie o espaço na faixa ou ao lado. Confira espelhos e diretamente, sinalize e mova-se suavemente. Espere se o carro atrás tiver de frear ou desviar bruscamente."
+            "text": "Ele permite que você leia com precisão a situação do trânsito e mude de rumo em tempo hábil."
           },
           {
             "label": "Dica do instrutor",
-            "text": "Ao mudar de faixa, não se limite a sinalizar; execute uma série de ações, incluindo verificar os espelhos, olhar ao redor e ajustar a velocidade."
+            "text": "Ao mudar de rumo, não apenas dê um sinal, mas também verifique visualmente seus espelhos, ajuste sua velocidade e mude de rumo suavemente."
           },
           {
             "label": "Ponto do exame",
@@ -41453,17 +41453,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Verifique seus espelhos e confirme visualmente que é seguro, depois sinalize e mude de faixa lentamente."
+            "text": "Ao mudar de direção, determine se existe uma distância segura entre você e a faixa para a qual está se deslocando. Verifique no espelho e visualmente, dê um sinal e depois mova-se suavemente. Espere se quiser que o veículo atrás de você freie repentinamente ou faça uma evasão repentina."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Saat berpindah jalur, nilai celah aman di lajur tujuan atau samping. Cek spion dan lihat langsung, beri sein lalu bergeser halus. Tunggu jika kendaraan belakang harus mengerem atau menghindar mendadak."
+            "text": "Ini memungkinkan Anda membaca situasi lalu lintas secara akurat dan mengubah arah pada waktu yang tepat."
           },
           {
             "label": "Poin instruktur",
-            "text": "Saat berpindah jalur, jangan hanya memberi sinyal; lakukan serangkaian tindakan termasuk memeriksa kaca spion, melihat sekeliling, dan menyesuaikan kecepatan."
+            "text": "Saat berpindah jalur, mohon jangan hanya memberi sinyal, tetapi periksa juga kaca spion Anda, secara visual, dan sesuaikan kecepatan Anda, serta ubah jalur dengan hati-hati."
           },
           {
             "label": "Poin ujian",
@@ -41479,17 +41479,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Periksa kaca spion dan pastikan secara visual bahwa keadaan aman, kemudian beri sinyal dan perlahan-lahan pindah jalur."
+            "text": "Saat berpindah arah, tentukan apakah ada jarak aman antara Anda dan jalur yang Anda tuju. Periksa di cermin dan secara visual, beri sinyal, lalu bergerak dengan lancar. Tunggu jika ingin kendaraan di belakang Anda mengerem secara tiba-tiba atau melakukan penghindaran mendadak."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "मार्ग बदल्दा जाने लेन वा छेउमा सुरक्षित ठाउँ छ कि बुझ्नुहोस्। ऐना र प्रत्यक्ष दृष्टि जाँचेर संकेत दिई सहज सर्नुहोस्। पछाडिको गाडीलाई अचानक ब्रेक वा छल्न बाध्य भए पर्खनुहोस्।"
+            "text": "यसले तपाईंलाई सही रूपमा ट्राफिक अवस्था पढ्न र समयमै पाठ्यक्रम परिवर्तन गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
-            "text": "लेन परिवर्तन गर्दा, तपाईंले संकेत मात्र गर्नु हुँदैन, तर आफ्नो ऐना पनि हेर्नु पर्छ, वरिपरि हेर्नु पर्छ, र क्रमबद्ध रूपमा आफ्नो गति समायोजन गर्नु पर्छ।"
+            "text": "पाठ्यक्रम परिवर्तन गर्दा, कृपया संकेत मात्र नदिनुहोस्, तर आफ्नो मिररहरू हेर्नुहोस्, दृश्यात्मक रूपमा, र आफ्नो गति समायोजन गर्नुहोस्, र बिस्तारै पाठ्यक्रम परिवर्तन गर्नुहोस्।"
           },
           {
             "label": "परीक्षण बुँदा",
@@ -41505,17 +41505,17 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "आफ्नो ऐना हेर्नुहोस् र यो सुरक्षित छ भनी दृश्यात्मक रूपमा पुष्टि गर्नुहोस्, त्यसपछि संकेत गर्नुहोस् र बिस्तारै आफ्नो लेन परिवर्तन गर्नुहोस्।"
+            "text": "दिशा परिवर्तन गर्दा, तपाईं र तपाईं जाँदै गरेको लेन बीच सुरक्षित दूरी छ कि छैन भनेर निर्धारण गर्नुहोस्। ऐनामा र दृश्यात्मक रूपमा जाँच गर्नुहोस्, संकेत दिनुहोस्, र त्यसपछि सहज रूपमा सार्नुहोस्। पर्खनुहोस् यदि तपाईं आफ्नो पछाडिको गाडी अचानक ब्रेक गर्न वा अचानक चोरी गर्न चाहनुहुन्छ भने।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းကြောင်းပြောင်းရာတွင် သွားမည့်လမ်းကြောင်း သို့မဟုတ် ဘေး၌ လုံခြုံသောနေရာရှိမရှိ ဆုံးဖြတ်ပါ။ မှန်နှင့် တိုက်ရိုက်စစ်၊ အချက်ပြပြီး ညင်သာစွာရွှေ့ပါ။ နောက်ကားကို အပြင်းဘရိတ်နင်းစေရမည်ဆိုလျှင် စောင့်ပါ။"
+            "text": "၎င်းသည် သင့်အား ယာဉ်ကြောပိတ်ဆို့မှုအခြေအနေကို တိကျစွာဖတ်ရှုနိုင်ပြီး သင်တန်းကို အချိန်နှင့်တစ်ပြေးညီ ပြောင်းလဲနိုင်စေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
-            "text": "လမ်းကြောင်းပြောင်းသည့်အခါ အချက်ပြရုံသက်သက် မလုပ်ပါနှင့်။ မှန်များကို စစ်ဆေးခြင်း၊ ပတ်ပတ်လည်ကြည့်ရှုခြင်းနှင့် မြန်နှုန်းချိန်ညှိခြင်း အပါအဝင် လုပ်ဆောင်ချက်များစွာကို လုပ်ဆောင်ပါ။"
+            "text": "သင်တန်းပြောင်းသည့်အခါ ကျေးဇူးပြု၍ အချက်ပြရုံသာမက သင့်ကြည့်မှန်များကိုပါ စစ်ဆေးပါ၊ အမြင်အာရုံနှင့် သင့်အရှိန်ကို ချိန်ညှိကာ ဖြည်းဖြည်းချင်း ပြောင်းလဲပါ။"
           },
           {
             "label": "စာမေးပွဲအချက်",
@@ -41531,7 +41531,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "သင့်မှန်များကိုစစ်ဆေးပြီး ဘေးကင်းကြောင်း မျက်မြင်အားဖြင့် အတည်ပြုပြီးနောက် အချက်ပြမီးပြပြီး လမ်းကြောင်းကို ဖြည်းဖြည်းချင်းပြောင်းပါ။"
+            "text": "ဦးတည်ရာကိုပြောင်းသည့်အခါ သင်နှင့် သင်သွားနေသောလမ်းကြားတွင် ဘေးကင်းသောအကွာအဝေးရှိမရှိ ဆုံးဖြတ်ပါ။ မှန်ကိုကြည့်၍ အမြင်အာရုံဖြင့် စစ်ဆေးပါ၊ အချက်ပြပါ၊ ထို့နောက် ချောမွေ့စွာ ရွှေ့ပါ။ သင့်နောက်မှ ကားကို ရုတ်တရက် ဘရိတ်အုပ်ရန် သို့မဟုတ် ရုတ်တရက် တိမ်းရှောင်လိုပါက စောင့်ပါ။"
           }
         ]
       },
@@ -42602,7 +42602,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "信号は進行や停止の指示を示し、道路標識と道路標示は速度や進行方向などを示します。前方を広く見て、指示を早めに読み取り、余裕をもって従いましょう。"
+            "text": "信号、標識・標示などを的確に読みとり、適切に対応できるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -42622,13 +42622,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "信号と標識を早めに確認して、指示に従ってください。"
+            "text": "信号は進行や停止の指示を示し、道路標識と道路標示は速度や進行方向などを示します。前方を広く見て、指示を早めに読み取り、余裕をもって従いましょう。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Đèn chỉ dẫn đi hoặc dừng. Biển và vạch đường thể hiện quy định như tốc độ và hướng đi. Quan sát rộng phía trước, đọc sớm và có thời gian thực hiện."
+            "text": "Đọc chính xác đèn giao thông, biển báo, vạch kẻ, v.v. để có phản ứng phù hợp."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -42648,13 +42648,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Kiểm tra tín hiệu giao thông và biển báo sớm và tuân theo chỉ dẫn."
+            "text": "Đèn giao thông cho biết hướng đi tiếp hoặc dừng, đồng thời biển báo và vạch kẻ đường cho biết những thứ như tốc độ và hướng di chuyển. Nhìn rộng về phía trước, đọc hướng dẫn sớm và làm theo chúng với nhiều thời gian rảnh rỗi."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Signals direct traffic to go or stop. Signs and road markings indicate rules such as speed limits and directions. Scan ahead, read them early and allow time to respond."
+            "text": "Accurately read traffic lights, signs, markings, etc. so that you can respond appropriately."
           },
           {
             "label": "Instructor tip",
@@ -42674,13 +42674,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Check traffic signals and signs early and follow the instructions."
+            "text": "Traffic lights indicate directions to proceed or stop, and road signs and road markings indicate things like speed and direction of travel. Look wide ahead, read instructions early, and follow them with plenty of time to spare."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "信号指示通行或停车，标志和标线说明限速、方向等规则。观察前方，及早辨认并留出反应时间。"
+            "text": "准确地阅读交通信号灯、标志、标记等，以便您能够做出适当的反应。"
           },
           {
             "label": "教练提示",
@@ -42700,13 +42700,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请提前查看交通信号灯和标志，并遵照指示行事。"
+            "text": "交通灯指示前进或停止的方向，路标和道路标记指示行驶速度和方向等信息。放眼未来，尽早阅读说明，并留出充足的时间遵循它们。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Os semáforos indicam quando seguir ou parar. Placas e marcas indicam regras de velocidade e direção. Observe à frente e leia com antecedência para agir com tempo."
+            "text": "Leia com precisão os semáforos, sinais, marcações, etc. para que você possa responder adequadamente."
           },
           {
             "label": "Dica do instrutor",
@@ -42726,13 +42726,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Verifique os semáforos e a sinalização com antecedência e siga as instruções."
+            "text": "Os semáforos indicam direções para prosseguir ou parar, e os sinais e marcações rodoviárias indicam coisas como velocidade e direção da viagem. Olhe bem à frente, leia as instruções com antecedência e siga-as com bastante tempo de sobra."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Lampu mengatur jalan atau berhenti. Rambu dan marka menunjukkan aturan kecepatan dan arah. Amati ke depan, baca sejak awal dan beri waktu untuk bertindak."
+            "text": "Bacalah lampu lalu lintas, rambu, marka, dll secara akurat sehingga Anda dapat merespons dengan tepat."
           },
           {
             "label": "Poin instruktur",
@@ -42752,13 +42752,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Periksa rambu dan sinyal lalu lintas sejak dini dan ikuti petunjuknya."
+            "text": "Lampu lalu lintas menunjukkan arah untuk melanjutkan atau berhenti, dan rambu jalan serta marka jalan menunjukkan hal-hal seperti kecepatan dan arah perjalanan. Lihatlah ke depan, baca instruksi lebih awal, dan ikuti instruksi tersebut dengan banyak waktu luang."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "बत्तीले जाने वा रोकिने निर्देशन दिन्छ। चिन्ह र सडक रेखाले गति र दिशा जस्ता नियम देखाउँछन्। अगाडि हेरेर चाँडै बुझ्नुहोस् र समयमै पालना गर्नुहोस्।"
+            "text": "ट्राफिक लाइटहरू, चिन्हहरू, चिन्हहरू, आदि सही रूपमा पढ्नुहोस् ताकि तपाईंले उचित प्रतिक्रिया दिन सक्नुहुन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -42778,13 +42778,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "ट्राफिक संकेतहरू र संकेतहरू चाँडै जाँच गर्नुहोस् र निर्देशनहरू पालना गर्नुहोस्।"
+            "text": "ट्राफिक लाइटहरूले अगाडि बढ्न वा रोक्नको लागि निर्देशनहरू संकेत गर्दछ, र सडक चिन्हहरू र सडक चिन्हहरूले गति र यात्राको दिशा जस्ता चीजहरू संकेत गर्दछ। फराकिलो अगाडि हेर्नुहोस्, निर्देशनहरू चाँडै पढ्नुहोस्, र प्रशस्त समयको साथ तिनीहरूलाई पछ्याउनुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "မီးပွိုင့်က သွားရန် သို့မဟုတ် ရပ်ရန် ညွှန်ပြသည်။ ဆိုင်းဘုတ်နှင့် လမ်းအမှတ်အသားများက အမြန်နှုန်းနှင့် ဦးတည်ချက်ကို ဖော်ပြသည်။ ရှေ့ကိုကြည့်၍ စောစောဖတ်ပြီး အချိန်မီလိုက်နာပါ။"
+            "text": "မီးပွိုင့်များ၊ ဆိုင်းဘုတ်များ၊ အမှတ်အသားများ စသည်တို့ကို မှန်ကန်စွာ မှန်ကန်စွာ ဖတ်ရှုနိုင်စေရန်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -42804,7 +42804,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ယာဉ်အသွားအလာအချက်ပြမှုများနှင့် ဆိုင်းဘုတ်များကို စောစောစီးစီးစစ်ဆေးပြီး ညွှန်ကြားချက်များကို လိုက်နာပါ။"
+            "text": "မီးပွိုင့်များသည် ရှေ့ဆက်ရန် သို့မဟုတ် ရပ်တန့်ရန် လမ်းညွှန်ချက်များကို ညွှန်ပြပြီး လမ်းအမှတ်အသားများနှင့် လမ်းအမှတ်အသားများသည် အရှိန်နှင့် ခရီးသွား၏ ဦးတည်ရာကဲ့သို့သော အရာများကို ညွှန်ပြသည်။ ရှေ့ကို ကျယ်ကျယ်ကြည့်၊ ညွှန်ကြားချက်များကို စောစောဖတ်ပြီး အားလပ်ချိန်များစွာဖြင့် လိုက်နာပါ။"
           }
         ]
       },
@@ -43875,7 +43875,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "交差点に近づいたら、信号や標識、左右から来る車、自転車、横断歩道を順に確認します。見通しや交通量に合わせて早めに速度を調整し、進んだ先に停止するおそれがあれば交差点に入る前に待ちます。"
+            "text": "交差点とその付近の交通に対する気配りができ、安全な速度と方法で通行できるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -43895,13 +43895,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "交差点です。速度を落として、周囲をよく確認してください。"
+            "text": "交差点に近づいたら、信号や標識、左右から来る車、自転車、横断歩道を順に確認します。見通しや交通量に合わせて早めに速度を調整し、進んだ先に停止するおそれがあれば交差点に入る前に待ちます。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Khi đến giao lộ, xem đèn, biển, xe từ hai bên, xe đạp và vạch qua đường. Giảm tốc sớm theo tầm nhìn và giao thông. Chờ bên ngoài nếu có thể bị kẹt trong giao lộ."
+            "text": "Hãy chú ý đến giao thông tại và xung quanh các giao lộ và đảm bảo rằng bạn di chuyển với tốc độ và cách thức an toàn."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -43921,13 +43921,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Đây là ngã tư. Vui lòng giảm tốc độ và quan sát kỹ xung quanh."
+            "text": "Khi bạn đến gần một giao lộ, hãy kiểm tra đèn giao thông, biển báo, ô tô đến từ hai bên, xe đạp và lối sang đường dành cho người đi bộ. Hãy điều chỉnh tốc độ sớm cho phù hợp với tầm nhìn và lưu lượng giao thông, đồng thời đợi trước khi vào giao lộ nếu có nguy cơ phải dừng lại phía trước."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "On approach, check signals and signs, traffic from both sides, cyclists and crossings. Adjust speed early to visibility and traffic. Wait outside if you may get stuck in the intersection."
+            "text": "Be aware of the traffic at and around intersections and ensure that you travel at a safe speed and manner."
           },
           {
             "label": "Instructor tip",
@@ -43947,13 +43947,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "This is an intersection. Please slow down and carefully check your surroundings."
+            "text": "As you approach an intersection, check for traffic lights, signs, cars coming from both sides, bicycles, and crosswalks. Adjust your speed early to suit the visibility and traffic volume, and wait before entering an intersection if there is a risk of stopping further ahead."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "接近路口时依次查看信号、标志、两侧来车、自行车和人行横道。根据视野和车流及早调整速度，若可能堵在路口，应在路口外等待。"
+            "text": "注意十字路口及其周围的交通，确保您以安全的速度和方式行驶。"
           },
           {
             "label": "教练提示",
@@ -43973,13 +43973,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "这是十字路口，请减速慢行，仔细观察周围环境。"
+            "text": "当您接近十字路口时，请检查交通灯、标志、两侧驶来的汽车、自行车和人行横道。尽早调整速度以适应能见度和交通量，如果前方有停车的风险，请在进入十字路口之前等待。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Ao chegar ao cruzamento, confira sinais, veículos dos dois lados, bicicletas e faixas. Ajuste a velocidade cedo conforme a visibilidade e o trânsito. Espere fora se puder ficar preso no cruzamento."
+            "text": "Esteja atento ao tráfego nos cruzamentos e ao redor deles e certifique-se de viajar em velocidade e maneira seguras."
           },
           {
             "label": "Dica do instrutor",
@@ -43999,13 +43999,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Este é um cruzamento. Diminua a velocidade e verifique cuidadosamente seus arredores."
+            "text": "Ao se aproximar de um cruzamento, verifique se há semáforos, placas, carros vindo de ambos os lados, bicicletas e faixas de pedestres. Ajuste a velocidade com antecedência para se adequar à visibilidade e ao volume do tráfego e espere antes de entrar em um cruzamento se houver risco de parar mais à frente."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Saat mendekati simpang, cek lampu, rambu, kendaraan dari kedua sisi, pesepeda dan penyeberangan. Atur kecepatan lebih awal sesuai pandangan dan lalu lintas. Tunggu di luar jika bisa terjebak."
+            "text": "Waspadai lalu lintas di dan sekitar persimpangan dan pastikan Anda bepergian dengan kecepatan dan cara yang aman."
           },
           {
             "label": "Poin instruktur",
@@ -44025,13 +44025,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Ini adalah persimpangan. Harap kurangi kecepatan dan perhatikan lingkungan sekitar dengan saksama."
+            "text": "Saat Anda mendekati persimpangan, periksa lampu lalu lintas, rambu, mobil yang datang dari kedua sisi, sepeda, dan penyeberangan. Sesuaikan kecepatan Anda lebih awal agar sesuai dengan jarak pandang dan volume lalu lintas, dan tunggulah sebelum memasuki persimpangan jika ada risiko berhenti jauh di depan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "चोक नजिकिँदा बत्ती, चिन्ह, दुवैतिरका गाडी, साइकल र पैदल बाटो जाँच्नुहोस्। दृश्य र ट्राफिकअनुसार गति चाँडै मिलाउनुहोस्। चोकमा अड्किने भए बाहिर पर्खनुहोस्।"
+            "text": "चौराहेमा र वरपर ट्राफिकको बारेमा सचेत रहनुहोस् र सुनिश्चित गर्नुहोस् कि तपाइँ सुरक्षित गति र तरिकामा यात्रा गर्नुहुन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -44051,13 +44051,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "यो एउटा चौबाटो हो। कृपया गति कम गर्नुहोस् र आफ्नो वरपरको वातावरण ध्यानपूर्वक जाँच गर्नुहोस्।"
+            "text": "जब तपाईं एक चौराहेमा पुग्नुहुन्छ, ट्राफिक लाइटहरू, चिन्हहरू, दुबै तर्फबाट आउने कारहरू, साइकलहरू, र क्रसवाकहरू जाँच गर्नुहोस्। दृश्यता र ट्राफिक भोल्युम अनुरूप आफ्नो गति चाँडै समायोजन गर्नुहोस्, र अगाडि रोकिने जोखिम छ भने एक चौराहेमा प्रवेश गर्नु अघि पर्खनुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းဆုံနီးလျှင် မီးပွိုင့်၊ ဆိုင်းဘုတ်၊ နှစ်ဖက်မှယာဉ်၊ စက်ဘီးနှင့် လမ်းကူးနေရာကို စစ်ပါ။ မြင်ကွင်းနှင့် ယာဉ်ကြောအလိုက် အရှိန်စောစောညှိပါ။ လမ်းဆုံတွင် ပိတ်မိနိုင်လျှင် အပြင်တွင်စောင့်ပါ။"
+            "text": "လမ်းဆုံများအနီးနှင့် လမ်းဆုံများတွင် ယာဉ်ကြောပိတ်ဆို့မှုများကို သတိပြုပြီး အန္တရာယ်ကင်းသော အရှိန်နှင့် နည်းလမ်းဖြင့် သွားလာရန် သေချာပါစေ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -44077,7 +44077,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဒါက လမ်းဆုံပါ။ ကျေးဇူးပြု၍ အရှိန်လျှော့ပြီး သင့်ပတ်ဝန်းကျင်ကို သေချာစစ်ဆေးပါ။"
+            "text": "လမ်းဆုံတစ်ခုအနီးသို့ ချဉ်းကပ်ရာတွင် မီးပွိုင့်များ၊ ဆိုင်းဘုတ်များ၊ ဘေးနှစ်ဖက်မှလာသော ကားများ၊ စက်ဘီးများနှင့် လူကူးမျဉ်းကြားများကို စစ်ဆေးပါ။ မြင်နိုင်စွမ်းနှင့် ယာဉ်အသွားအလာ ပမာဏနှင့် ကိုက်ညီရန် သင့်အမြန်နှုန်းကို စောစီးစွာ ချိန်ညှိပြီး ရှေ့တွင် ရပ်တန့်နိုင်ခြေရှိပါက လမ်းဆုံတစ်ခုသို့ မဝင်မီ စောင့်ပါ။"
           }
         ]
       },
@@ -46203,7 +46203,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "歩行者や自転車は車体より見えにくく、急に進路を変えることもあります。前方と道路の両側を広く見て、動きを予測し、安全な間隔と速度で通行します。危険を感じたら早めに減速し、必要なら停止します。"
+            "text": "歩行者、自転車の動きを的確に読みとり、安全に通行させるための気配りができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -46223,13 +46223,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "歩行者と自転車の動きをよく見てください。"
+            "text": "歩行者や自転車は車体より見えにくく、急に進路を変えることもあります。前方と道路の両側を広く見て、動きを予測し、安全な間隔と速度で通行します。危険を感じたら早めに減速し、必要なら停止します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Người đi bộ và xe đạp khó nhìn thấy và có thể đổi hướng đột ngột. Quan sát phía trước và hai bên, dự đoán chuyển động, giữ khoảng cách. Giảm tốc sớm và dừng nếu cần."
+            "text": "Nó cho phép bạn đọc chính xác chuyển động của người đi bộ và xe đạp và thực hiện các biện pháp phòng ngừa để đảm bảo đi lại an toàn."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -46249,13 +46249,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy chú ý quan sát chuyển động của người đi bộ và người đi xe đạp."
+            "text": "Người đi bộ và xe đạp khó nhìn thấy hơn ô tô và có thể đột ngột chuyển hướng. Nhìn rộng về phía trước và hai bên đường, đoán trước chuyển động và lái xe ở khoảng cách và tốc độ an toàn. Nếu bạn cảm thấy bị đe dọa, hãy giảm tốc độ nhanh chóng và dừng lại nếu cần thiết."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Pedestrians and cyclists can be hard to see and may change direction suddenly. Scan ahead and both sides, anticipate their movements and leave space. Slow early and stop if necessary."
+            "text": "It allows you to accurately read the movements of pedestrians and bicycles and take precautions to ensure safe passage."
           },
           {
             "label": "Instructor tip",
@@ -46275,13 +46275,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please pay close attention to the movements of pedestrians and cyclists."
+            "text": "Pedestrians and bicycles are harder to see than cars, and may suddenly change course. Look widely ahead and on both sides of the road, anticipate movement, and drive at a safe distance and speed. If you feel threatened, slow down quickly and stop if necessary."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "行人和骑车人可能不易看见，也可能突然改变方向。观察前方和两侧，预测其动作并保持距离。及早减速，必要时停车。"
+            "text": "它可以让您准确读取行人和自行车的动向，并采取预防措施，确保安全通行。"
           },
           {
             "label": "教练提示",
@@ -46301,13 +46301,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请密切注意行人和骑自行车者的动向。"
+            "text": "行人和自行车比汽车更难看见，并且可能会突然改变路线。广泛观察前方和道路两侧，预测运动情况，并以安全距离和速度行驶。如果您感到受到威胁，请迅速减速并在必要时停下来。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Pedestres e ciclistas podem ser difíceis de ver e mudar de direção de repente. Observe à frente e dos lados, antecipe movimentos e deixe espaço. Reduza cedo e pare se necessário."
+            "text": "Ele permite ler com precisão os movimentos de pedestres e bicicletas e tomar precauções para garantir uma passagem segura."
           },
           {
             "label": "Dica do instrutor",
@@ -46327,13 +46327,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Por favor, preste muita atenção aos movimentos de pedestres e ciclistas."
+            "text": "Os pedestres e as bicicletas são mais difíceis de ver do que os carros e podem mudar repentinamente de rumo. Olhe bem para frente e para ambos os lados da estrada, antecipe o movimento e dirija a uma distância e velocidade seguras. Se você se sentir ameaçado, diminua a velocidade rapidamente e pare se necessário."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pejalan kaki dan pesepeda sulit terlihat dan bisa tiba-tiba berubah arah. Amati depan dan kedua sisi, perkirakan gerak mereka dan beri jarak. Perlambat sejak awal dan berhenti bila perlu."
+            "text": "Ini memungkinkan Anda membaca pergerakan pejalan kaki dan sepeda secara akurat dan mengambil tindakan pencegahan untuk memastikan perjalanan yang aman."
           },
           {
             "label": "Poin instruktur",
@@ -46353,13 +46353,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Harap perhatikan dengan saksama pergerakan pejalan kaki dan pengendara sepeda."
+            "text": "Pejalan kaki dan sepeda lebih sulit dilihat dibandingkan mobil, dan mungkin tiba-tiba berubah arah. Lihatlah jauh ke depan dan ke kedua sisi jalan, antisipasi pergerakan, dan berkendaralah dengan jarak dan kecepatan yang aman. Jika Anda merasa terancam, segera perlambat dan hentikan jika perlu."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "पैदलयात्री र साइकल चालक देख्न गाह्रो हुन सक्छ र अचानक दिशा बदल्न सक्छन्। अगाडि र दुवै छेउ हेरी उनीहरूको चाल अनुमान गर्नुहोस् र दूरी राख्नुहोस्। चाँडै गति घटाउनुहोस्, आवश्यक भए रोक्नुहोस्।"
+            "text": "यसले तपाईंलाई पैदल यात्रीहरू र साइकलहरूको चालहरू सही रूपमा पढ्न र सुरक्षित मार्ग सुनिश्चित गर्न सावधानीहरू लिन अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -46379,13 +46379,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "कृपया पैदल यात्री र साइकल चालकहरूको चालमा ध्यान दिनुहोस्।"
+            "text": "पैदल यात्रीहरू र साइकलहरू कारहरू भन्दा देख्न गाह्रो हुन्छन्, र अचानक बाटो परिवर्तन हुन सक्छ। अगाडि र सडकको दुबै छेउमा व्यापक रूपमा हेर्नुहोस्, आन्दोलनको अनुमान गर्नुहोस्, र सुरक्षित दूरी र गतिमा ड्राइभ गर्नुहोस्। यदि तपाइँ धम्की महसुस गर्नुहुन्छ भने, छिटो ढिलो गर्नुहोस् र आवश्यक भएमा रोक्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းလျှောက်သူနှင့် စက်ဘီးစီးသူကို မြင်ရန်ခက်ပြီး ရုတ်တရက်လမ်းပြောင်းနိုင်သည်။ ရှေ့နှင့်နှစ်ဖက်ကိုကြည့်၍ လှုပ်ရှားမှုကိုခန့်မှန်းကာ အကွာအဝေးထားပါ။ စောစောအရှိန်လျှော့၍ လိုအပ်လျှင်ရပ်ပါ။"
+            "text": "၎င်းသည် လမ်းသွားလမ်းလာများနှင့် စက်ဘီးများ၏ လှုပ်ရှားမှုများကို တိကျစွာဖတ်ရှုနိုင်ပြီး ဘေးကင်းလုံခြုံစွာဖြတ်သန်းသွားလာနိုင်စေရန်အတွက် ကြိုတင်သတိထားပါ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -46405,7 +46405,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "လမ်းသွားလမ်းလာများနှင့် စက်ဘီးစီးသူများ၏ လှုပ်ရှားမှုများကို အထူးဂရုပြုပါ။"
+            "text": "လမ်းသွားလမ်းလာများနှင့် စက်ဘီးများသည် ကားများထက် မြင်ရန်ပိုမိုခက်ခဲပြီး ချက်ခြင်းလမ်းကြောင်းပြောင်းသွားနိုင်သည်။ ရှေ့နှင့်လမ်းနှစ်ဖက်စလုံးကို ကျယ်ကျယ်ပြန့်ပြန့်ကြည့်ရှုပါ၊ ရွေ့လျားမှုကိုကြိုတင်ခန့်မှန်းပြီး ဘေးကင်းသောအကွာအဝေးနှင့် အရှိန်ဖြင့်မောင်းနှင်ပါ။ ခြိမ်းခြောက်ခံရတယ်လို့ ခံစားရရင် အရှိန်လျှော့ပြီး လိုအပ်ရင် ရပ်လိုက်ပါ။"
           }
         ]
       },
@@ -47265,7 +47265,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "道路の幅、見通し、路面の状態、交通量を見て、状況に合う速度と間隔を選びます。危険が予想される場所では早めにアクセルを戻し、必要なら停止できるよう備えます。"
+            "text": "道路および交通の状況を読みとり、それにあわせた運転ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -47285,13 +47285,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "道路と交通の状況に合わせて運転してください。"
+            "text": "道路の幅、見通し、路面の状態、交通量を見て、状況に合う速度と間隔を選びます。危険が予想される場所では早めにアクセルを戻し、必要なら停止できるよう備えます。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Chọn tốc độ và khoảng cách theo độ rộng đường, tầm nhìn, mặt đường và giao thông. Nhả ga sớm nơi có nguy cơ và sẵn sàng dừng."
+            "text": "Nó cho phép bạn đọc tình trạng đường và giao thông và lái xe phù hợp."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -47311,13 +47311,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy lái xe phù hợp với điều kiện đường xá và giao thông."
+            "text": "Nhìn vào chiều rộng đường, tầm nhìn, tình trạng mặt đường và lưu lượng giao thông để chọn tốc độ và quãng đường phù hợp nhất với tình huống. Ở những khu vực có thể nguy hiểm, hãy nhả chân ga sớm và sẵn sàng dừng lại nếu cần thiết."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Choose speed and space based on road width, visibility, surface and traffic. Ease off the accelerator early where hazards are likely and be ready to stop."
+            "text": "It allows you to read road and traffic conditions and drive accordingly."
           },
           {
             "label": "Instructor tip",
@@ -47337,13 +47337,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please drive according to road and traffic conditions."
+            "text": "Look at the road width, visibility, road surface condition, and traffic volume to choose the speed and interval that best suits the situation. In areas where danger is anticipated, release the accelerator early and be prepared to stop if necessary."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "根据路宽、视野、路面和车流选择速度与间距。预见危险时及早松开油门，准备停车。"
+            "text": "它允许您读取道路和交通状况并相应地驾驶。"
           },
           {
             "label": "教练提示",
@@ -47363,13 +47363,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请根据路况和交通状况谨慎驾驶。"
+            "text": "考虑道路宽度、能见度、路面状况和交通量，选择最适合情况的速度和间隔。在预计有危险的区域，请尽早松开油门，并做好必要时停车的准备。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Escolha velocidade e distância conforme largura, visibilidade, piso e trânsito. Tire o pé do acelerador cedo onde houver risco e prepare-se para parar."
+            "text": "Ele permite que você leia as condições da estrada e do tráfego e dirija de acordo."
           },
           {
             "label": "Dica do instrutor",
@@ -47389,13 +47389,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Por favor, dirija de acordo com as condições da estrada e do trânsito."
+            "text": "Observe a largura da estrada, a visibilidade, as condições da superfície da estrada e o volume de tráfego para escolher a velocidade e o intervalo que melhor se adaptam à situação. Em áreas onde se prevê perigo, libere o acelerador antecipadamente e esteja preparado para parar, se necessário."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pilih kecepatan dan jarak sesuai lebar jalan, pandangan, permukaan dan lalu lintas. Lepas gas lebih awal di tempat berisiko dan bersiap berhenti."
+            "text": "Ini memungkinkan Anda membaca kondisi jalan dan lalu lintas dan mengemudi sesuai dengan itu."
           },
           {
             "label": "Poin instruktur",
@@ -47415,13 +47415,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Harap berkendara sesuai dengan kondisi jalan dan lalu lintas."
+            "text": "Perhatikan lebar jalan, jarak pandang, kondisi permukaan jalan, dan volume lalu lintas untuk memilih kecepatan dan interval yang paling sesuai dengan situasi. Di area yang diperkirakan terdapat bahaya, lepaskan pedal gas lebih awal dan bersiaplah untuk berhenti jika perlu."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "सडकको चौडाइ, दृश्य, सतह र ट्राफिकअनुसार गति र दूरी छान्नुहोस्। जोखिम देखिने ठाउँमा चाँडै एक्सिलरेटर छोडेर रोक्न तयार रहनुहोस्।"
+            "text": "यसले तपाईंलाई सडक र ट्राफिक अवस्थाहरू पढ्न र तदनुसार ड्राइभ गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -47441,13 +47441,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "कृपया सडक र ट्राफिक अवस्था अनुसार गाडी चलाउनुहोस्।"
+            "text": "सडकको चौडाइ, दृश्यता, सडकको सतहको अवस्था, र ट्राफिकको भोल्युमलाई स्थितिमा उपयुक्त हुने गति र अन्तराल छनौट गर्न हेर्नुहोस्। खतराको अनुमान गरिएको क्षेत्रहरूमा, एक्सेलेटर चाँडै छोड्नुहोस् र आवश्यक भएमा रोक्न तयार हुनुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းအကျယ်၊ မြင်ကွင်း၊ လမ်းမျက်နှာပြင်နှင့် ယာဉ်ကြောအလိုက် အရှိန်နှင့်အကွာအဝေးကို ရွေးပါ။ အန္တရာယ်ဖြစ်နိုင်ရာတွင် စောစောလီဗာလွှတ်၍ ရပ်ရန်ပြင်ဆင်ပါ။"
+            "text": "၎င်းသည် သင့်အား လမ်းနှင့် ယာဉ်ကြောအခြေအနေများကို ဖတ်ရှုနိုင်ပြီး လိုက်လျောညီထွေ မောင်းနှင်နိုင်စေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -47467,7 +47467,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "လမ်းနှင့် ယာဉ်ကြောအခြေအနေများအတိုင်း မောင်းနှင်ပါ။"
+            "text": "အခြေအနေနှင့် အကိုက်ညီဆုံး အမြန်နှုန်းနှင့် ကြားကာလကို ရွေးချယ်ရန် လမ်းအကျယ်၊ မြင်နိုင်စွမ်း၊ လမ်းမျက်နှာပြင် အခြေအနေနှင့် ယာဉ်အသွားအလာ ပမာဏတို့ကို ကြည့်ပါ။ အန္တရာယ်ဖြစ်နိုင်သည့်နေရာများတွင် အရှိန်မြှင့်စက်ကို စောစီးစွာလွှတ်ပြီး လိုအပ်ပါက ရပ်တန့်ရန် ပြင်ဆင်ပါ။"
           }
         ]
       },
@@ -48749,7 +48749,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "駐車は、車が継続して止まることや、運転者が車を離れてすぐに運転できない状態などを指します。停車は駐車に当たらない短い停止です。人の乗降や荷物の積卸しでも、場所と止め方の規則を確認しましょう。"
+            "text": "道路や交通の状況に応じて駐・停車ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -48769,13 +48769,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "安全な場所を選び、後方を確認して左へ寄せてください。"
+            "text": "駐車は、車が継続して止まることや、運転者が車を離れてすぐに運転できない状態などを指します。停車は駐車に当たらない短い停止です。人の乗降や荷物の積卸しでも、場所と止め方の規則を確認しましょう。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Đỗ xe gồm việc dừng lâu hoặc người lái rời xe không thể lái ngay, có ngoại lệ như bốc dỡ ngắn. Dừng xe là ngừng mà không thuộc diện đỗ. Khi đón khách cũng phải xem quy định nơi và cách dừng."
+            "text": "Cho phép bạn đỗ và dừng tùy thuộc vào điều kiện đường xá và giao thông."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -48795,13 +48795,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Chọn một vị trí an toàn, kiểm tra phía sau và tấp vào lề bên trái."
+            "text": "Đỗ xe là tình huống xe dừng liên tục hoặc người lái xe không thể lái xe ngay sau khi rời xe. Điểm dừng là điểm dừng ngắn không liên quan đến việc đỗ xe. Kiểm tra các quy định về địa điểm và cách dừng, ngay cả khi xếp/dỡ người hoặc xếp/dỡ hành lý."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Parking includes leaving a vehicle unable to be driven immediately or stopping continuously, subject to exceptions such as brief loading. Stopping is a halt that does not count as parking. Check the rules for the location and position even when picking up passengers."
+            "text": "Allows you to park and stop depending on road and traffic conditions."
           },
           {
             "label": "Instructor tip",
@@ -48821,13 +48821,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Choose a safe location, check behind you, and pull over to the left."
+            "text": "Parking refers to situations where a car stops continuously or where the driver is unable to drive immediately after leaving the car. A stop is a short stop that does not involve parking. Check the rules for where and how to stop, even when loading/unloading people or loading/unloading luggage."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "停车包括持续停放或驾驶人离车无法立即驾驶等情况，短时装卸等有例外。临时停靠指不构成停车的停止。接送乘客时也要确认地点和停法规定。"
+            "text": "允许您根据道路和交通状况停车和停车。"
           },
           {
             "label": "教练提示",
@@ -48847,13 +48847,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "选择一个安全的地方，查看身后，然后靠左停车。"
+            "text": "停车是指汽车连续停止或驾驶员下车后无法立即行驶的情况。停靠站是不涉及停车的短暂停留。即使在装卸人员或装卸行李时，也要检查停车地点和方式的规则。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Estacionar inclui ficar parado continuamente ou sair sem poder dirigir de imediato, com exceções como carga breve. Parada é a imobilização que não conta como estacionamento. Confira o local e a posição mesmo ao embarcar pessoas."
+            "text": "Permite estacionar e parar dependendo das condições da estrada e do trânsito."
           },
           {
             "label": "Dica do instrutor",
@@ -48873,13 +48873,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Escolha um local seguro, olhe para trás e encoste à esquerda."
+            "text": "Estacionamento refere-se a situações em que um carro para continuamente ou em que o condutor não consegue conduzir imediatamente após sair do carro. Uma parada é uma parada curta que não envolve estacionamento. Verifique as regras de onde e como parar, mesmo ao carregar/descarregar pessoas ou carregar/descarregar bagagens."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Parkir mencakup berhenti terus atau ditinggal sehingga tidak bisa segera dikemudikan, dengan pengecualian seperti bongkar muat singkat. Berhenti sesaat bukan parkir. Periksa aturan lokasi dan posisi meski hanya menjemput."
+            "text": "Memungkinkan Anda parkir dan berhenti tergantung pada kondisi jalan dan lalu lintas."
           },
           {
             "label": "Poin instruktur",
@@ -48899,13 +48899,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Pilih lokasi yang aman, periksa ke belakang, dan menepi ke kiri."
+            "text": "Parkir mengacu pada situasi di mana mobil berhenti terus menerus atau pengemudi tidak dapat langsung mengemudi setelah meninggalkan mobil. Perhentian adalah perhentian singkat yang tidak melibatkan parkir. Periksa peraturan di mana dan bagaimana berhenti, bahkan ketika memuat/membongkar orang atau memuat/membongkar barang bawaan."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "पार्किङमा लगातार रोकिनु वा चालक टाढा गएर तुरुन्त चलाउन नसक्नु पर्छ, छोटो सामान चढाउने छुटजस्ता अपवाद छन्। पार्किङमा नपर्ने रोकाइलाई रोक्नु भनिन्छ। यात्रु चढाउँदा पनि स्थान र तरिका जाँच्नुहोस्।"
+            "text": "तपाईंलाई सडक र ट्राफिक अवस्थाहरूमा निर्भर गर्दै पार्क गर्न र रोक्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -48925,13 +48925,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "सुरक्षित स्थान छनौट गर्नुहोस्, आफ्नो पछाडि जाँच गर्नुहोस्, र बायाँतिर तान्नुहोस्।"
+            "text": "पार्किङ भन्नाले कार निरन्तर रोकिने वा चालकले कार छोडेपछि तुरुन्तै चलाउन नसक्ने अवस्थालाई जनाउँछ। स्टप भनेको छोटो स्टप हो जसमा पार्किङ समावेश हुँदैन। मान्छे लोड/अनलोड गर्दा वा सामान लोड/अनलोड गर्दा पनि कहाँ र कसरी रोक्ने नियमहरू जाँच गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ကားပါကင်တွင် ဆက်လက်ရပ်ထားခြင်း သို့မဟုတ် ယာဉ်မောင်းထွက်သွား၍ ချက်ချင်းမမောင်းနိုင်ခြင်း ပါဝင်သည်။ ခဏကုန်တင်ခြင်းကဲ့သို့ ခြွင်းချက်ရှိသည်။ ပါကင်မဟုတ်သော ရပ်ခြင်းကို ခဏရပ်ခြင်းဟု သတ်မှတ်သည်။ ခရီးသည်တင်စဉ်လည်း နေရာနှင့်ရပ်ပုံကို စစ်ပါ။"
+            "text": "လမ်းနှင့် ယာဉ်ကြောအခြေ အနေပေါ်မူတည်၍ ကားရပ်ရန် ရပ်နားခွင့်ပြုသည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -48951,7 +48951,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဘေးကင်းသောနေရာတစ်ခုကို ရွေးချယ်ပါ၊ သင့်နောက်တွင် စစ်ဆေးပြီး ဘယ်ဘက်သို့ ရပ်ပါ။"
+            "text": "ပါကင်ဆိုသည်မှာ ကားတစ်စီးသည် အဆက်မပြတ်ရပ်တန့်နေသည့် သို့မဟုတ် ကားမှထွက်ခွာပြီးနောက် ယာဉ်မောင်းသည် ချက်ချင်းမမောင်းနှင်နိုင်သည့် အခြေအနေများကို ရည်ညွှန်းသည်။ မှတ်တိုင်သည် ကားပါကင်မပါဝင်သည့် တိုတောင်းသော မှတ်တိုင်တစ်ခုဖြစ်သည်။ လူများကို တင်ခြင်း/ချခြင်း သို့မဟုတ် ခရီးဆောင်အိတ်များ တင်ခြင်း/ပြန်ဖွင့်သည့်အခါတွင်ပင် မည်သည့်နေရာနှင့် မည်ကဲ့သို့ ရပ်တန့်ရမည့် စည်းမျဉ်းများကို စစ်ဆေးပါ။"
           }
         ]
       },
@@ -50233,7 +50233,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "駐停車場所にあわせて、安全に縦列駐車や方向変換ができるようにします。"
+            "text": "駐・停車場所にあわせた駐・停車ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -50259,7 +50259,7 @@ const MOBILE_ITEMS = [
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Hệ thống này cho phép đỗ xe song song an toàn và thay đổi hướng tùy thuộc vào vị trí đỗ xe."
+            "text": "Chúng tôi sẽ tạo điều kiện để đỗ và dừng theo vị trí đỗ xe."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -50285,7 +50285,7 @@ const MOBILE_ITEMS = [
         "en": [
           {
             "label": "Explanation",
-            "text": "This system allows for safe parallel parking and direction changes depending on the parking location."
+            "text": "We will make it possible to park and stop according to the parking location."
           },
           {
             "label": "Instructor tip",
@@ -50311,7 +50311,7 @@ const MOBILE_ITEMS = [
         "zh": [
           {
             "label": "说明",
-            "text": "该系统可根据停车位置安全地进行平行停车和方向改变。"
+            "text": "我们将根据停车位置实现停车和停车。"
           },
           {
             "label": "教练提示",
@@ -50337,7 +50337,7 @@ const MOBILE_ITEMS = [
         "pt": [
           {
             "label": "Explicação",
-            "text": "Este sistema permite estacionamento paralelo seguro e mudanças de direção dependendo do local de estacionamento."
+            "text": "Tornaremos possível estacionar e parar de acordo com o local de estacionamento."
           },
           {
             "label": "Dica do instrutor",
@@ -50363,7 +50363,7 @@ const MOBILE_ITEMS = [
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Sistem ini memungkinkan parkir paralel yang aman dan perubahan arah tergantung pada lokasi parkir."
+            "text": "Kami akan memungkinkan untuk parkir dan berhenti sesuai dengan lokasi parkir."
           },
           {
             "label": "Poin instruktur",
@@ -50389,7 +50389,7 @@ const MOBILE_ITEMS = [
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "यो प्रणालीले पार्किङ स्थानको आधारमा सुरक्षित समानान्तर पार्किङ र दिशा परिवर्तन गर्न अनुमति दिन्छ।"
+            "text": "हामी पार्किङ स्थान अनुसार पार्क गर्न र रोक्न सम्भव बनाउँछौं।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -50415,7 +50415,7 @@ const MOBILE_ITEMS = [
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ဤစနစ်သည် ကားရပ်နားရာနေရာပေါ် မူတည်၍ ဘေးကင်းသော အပြိုင်ကားပါကင်နှင့် ဦးတည်ရာပြောင်းလဲခြင်းများကို ခွင့်ပြုသည်။"
+            "text": "ကားပါကင်နေရာအလိုက် ရပ်နားနိုင်စေရန် ဆောင်ရွက်ပေးပါမည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -52943,7 +52943,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "急ブレーキの体験は指導員の指示に従い、指定された教習コースと速度で行います。危険を発見してから停止するまでには距離が必要です。速度を変えたときの停止位置の違いを学び、普段は余裕を持って減速できる速度を選びましょう。"
+            "text": "はやい速度からの急ブレーキによる停止および危険の回避などができるとともに、道路の形状にあった速度が選べるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -52963,13 +52963,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "危険です。ブレーキを強く踏み続けてください。"
+            "text": "急ブレーキの体験は指導員の指示に従い、指定された教習コースと速度で行います。危険を発見してから停止するまでには距離が必要です。速度を変えたときの停止位置の違いを学び、普段は余裕を持って減速できる速度を選びましょう。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Chỉ tập phanh gấp trên sân và ở tốc độ giáo viên chỉ định. Từ lúc nhận ra nguy hiểm đến khi dừng, xe vẫn đi một quãng. So sánh vị trí dừng theo tốc độ được hướng dẫn và chọn tốc độ có dư khoảng an toàn khi lái thường ngày."
+            "text": "Nó cho phép bạn dừng nhanh và tránh nguy hiểm bằng cách phanh gấp, đồng thời cho phép bạn chọn tốc độ phù hợp với hình dạng của đường."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -52989,13 +52989,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Rất nguy hiểm. Hãy nhấn mạnh phanh."
+            "text": "Trải nghiệm phanh gấp sẽ được thực hiện ở lộ trình huấn luyện và tốc độ quy định theo hướng dẫn của người hướng dẫn. Cần có khoảng cách giữa việc phát hiện nguy hiểm và dừng lại. Tìm hiểu sự khác biệt về vị trí dừng khi thay đổi tốc độ và chọn tốc độ cho phép bạn giảm tốc độ trong thời gian rảnh rỗi."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Practice emergency braking only on the designated training course at the speed set by your instructor. A vehicle needs distance to stop after a hazard is seen. Compare stopping positions at the instructed speeds and choose a speed that allows a safe margin in normal driving."
+            "text": "It allows you to stop quickly and avoid danger by braking suddenly, and also allows you to select a speed that matches the shape of the road."
           },
           {
             "label": "Instructor tip",
@@ -53015,13 +53015,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "It's dangerous. Keep pressing the brake firmly."
+            "text": "The sudden braking experience will be performed at the specified training course and speed according to the instructor's instructions. Distance is required between detecting danger and stopping. Learn the difference in stopping positions when changing speeds, and choose a speed that allows you to decelerate with plenty of time to spare."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "紧急制动练习仅在指定教练场按教练规定速度进行。发现危险后车辆仍需一定距离才能停下。比较规定速度下的停车位置，日常选择留有安全余量的速度。"
+            "text": "它可以让您快速停车并通过突然制动避免危险，还可以让您选择与道路形状相匹配的速度。"
           },
           {
             "label": "教练提示",
@@ -53041,13 +53041,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "很危险。请牢牢踩住刹车。"
+            "text": "急刹车体验将按照教练的指示，以规定的训练路线和速度进行。检测到危险和停止之间需要保持距离。了解改变速度时停止位置的差异，并选择一个可以让您有足够时间减速的速度。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Treine a frenagem de emergência apenas no circuito e na velocidade definidos pelo instrutor. Após perceber o perigo, o veículo ainda precisa de distância para parar. Compare os pontos de parada e escolha uma velocidade com margem de segurança no dia a dia."
+            "text": "Permite-lhe parar rapidamente e evitar o perigo ao travar repentinamente, e também permite-lhe selecionar uma velocidade que corresponda ao formato da estrada."
           },
           {
             "label": "Dica do instrutor",
@@ -53067,13 +53067,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "É perigoso. Continue pressionando o freio firmemente."
+            "text": "A experiência de frenagem repentina será realizada no curso de treinamento e velocidade especificados de acordo com as instruções do instrutor. É necessária distância entre detectar o perigo e parar. Aprenda a diferença nas posições de parada ao mudar de velocidade e escolha uma velocidade que lhe permita desacelerar com bastante tempo de sobra."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Latih pengereman darurat hanya di lintasan dan pada kecepatan yang ditentukan instruktur. Setelah bahaya terlihat, kendaraan masih memerlukan jarak untuk berhenti. Bandingkan posisi berhenti dan pilih kecepatan dengan jarak aman saat berkendara biasa."
+            "text": "Ini memungkinkan Anda berhenti dengan cepat dan menghindari bahaya dengan mengerem secara tiba-tiba, dan juga memungkinkan Anda memilih kecepatan yang sesuai dengan bentuk jalan."
           },
           {
             "label": "Poin instruktur",
@@ -53093,13 +53093,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Ini berbahaya. Terus tekan rem dengan kuat."
+            "text": "Pengalaman pengereman mendadak akan dilakukan pada jalur latihan dan kecepatan yang ditentukan sesuai instruksi instruktur. Diperlukan jarak antara mendeteksi bahaya dan berhenti. Pelajari perbedaan posisi berhenti saat mengubah kecepatan, dan pilih kecepatan yang memungkinkan Anda mengurangi kecepatan dengan banyak waktu luang."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "आकस्मिक ब्रेक अभ्यास प्रशिक्षकले तोकेको ट्र्याक र गतिमा मात्र गर्नुहोस्। खतरा देखेदेखि रोकिन दूरी चाहिन्छ। तोकिएको गतिमा रोकिने स्थानको फरक बुझेर सामान्य यात्रामा सुरक्षित दूरी राख्न मिल्ने गति छान्नुहोस्।"
+            "text": "यसले तपाईंलाई द्रुत रूपमा रोक्न र अचानक ब्रेक गरेर खतराबाट बच्न अनुमति दिन्छ, र तपाईंलाई सडकको आकारसँग मिल्ने गति चयन गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -53119,13 +53119,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "यो खतरनाक छ। ब्रेकलाई बलियोसँग थिचिरहनुहोस्।"
+            "text": "अचानक ब्रेकिङ अनुभव प्रशिक्षकको निर्देशन अनुसार निर्दिष्ट प्रशिक्षण पाठ्यक्रम र गति मा प्रदर्शन गरिनेछ। खतरा पत्ता लगाउन र रोक्न बीच दूरी आवश्यक छ। गति परिवर्तन गर्दा रोक्ने स्थितिहरूमा भिन्नता जान्नुहोस्, र गति छनोट गर्नुहोस् जसले तपाईंलाई धेरै समय खाली गर्न अनुमति दिन्छ।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "အရေးပေါ်ဘရိတ်လေ့ကျင့်မှုကို နည်းပြသတ်မှတ်သောကွင်းနှင့် အရှိန်တွင်သာ လုပ်ပါ။ အန္တရာယ်မြင်ချိန်မှ ရပ်သည်အထိ အကွာအဝေးလိုသည်။ သတ်မှတ်အရှိန်အလိုက် ရပ်သည့်နေရာကွာခြားမှုကိုလေ့လာ၍ ပုံမှန်မောင်းရာတွင် လုံခြုံသောအရှိန်ရွေးပါ။"
+            "text": "၎င်းသည် သင့်အား ရုတ်တရက် ဘရိတ်အုပ်ခြင်းဖြင့် အန္တရာယ်ကို လျင်မြန်စွာ ရပ်တန့်စေပြီး အန္တရာယ်ကို ရှောင်ရှားနိုင်စေကာ လမ်း၏ ပုံသဏ္ဍာန်နှင့် ကိုက်ညီသော အရှိန်ကို ရွေးချယ်နိုင်စေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -53145,7 +53145,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "အန္တရာယ်များတယ်။ ဘရိတ်ကို တင်းတင်းကျပ်ကျပ် နှိပ်ထားပါ။"
+            "text": "နည်းပြ၏ ညွှန်ကြားချက်များနှင့်အညီ ရုတ်တရက် ဘရိတ်အုပ်ခြင်းအတွေ့အကြုံကို သတ်မှတ်ထားသော လေ့ကျင့်ရေးသင်တန်းနှင့် အရှိန်ဖြင့် လုပ်ဆောင်မည်ဖြစ်ပါသည်။ အန္တရာယ်ရှာဖွေခြင်းနှင့် ရပ်တန့်ခြင်းကြား အကွာအဝေး လိုအပ်သည်။ အမြန်နှုန်းပြောင်းသည့်အခါ ရပ်တန့်နေသောနေရာများ၏ ခြားနားချက်ကို လေ့လာပြီး အားလပ်ချိန်များစွာဖြင့် အရှိန်လျှော့နိုင်စေမည့် အမြန်နှုန်းကို ရွေးချယ်ပါ။"
           }
         ]
       },
@@ -54427,7 +54427,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "出発前に地図で目的地と通る道路を確認し、自分で経路を決めます。走行中は信号や標識、周囲の交通を優先して確認し、道順を意識しながら安全に運転します。"
+            "text": "自主的に走行経路を設定し、他の交通に気配りをしながら主体的な運転ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -54447,13 +54447,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "出発前に経路を確認し、自分で判断して走行してください。"
+            "text": "出発前に地図で目的地と通る道路を確認し、自分で経路を決めます。走行中は信号や標識、周囲の交通を優先して確認し、道順を意識しながら安全に運転します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Trước khi đi, dùng bản đồ xác định đích và chọn lộ trình. Khi lái, chú ý đèn, biển và giao thông xung quanh để đi đúng đường an toàn."
+            "text": "Nó cho phép bạn thiết lập lộ trình lái xe của mình một cách độc lập và lái xe độc ​​lập trong khi chú ý đến các phương tiện giao thông khác."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -54473,13 +54473,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Vui lòng kiểm tra lộ trình trước khi khởi hành và tự đánh giá cách lái xe."
+            "text": "Trước khi khởi hành, hãy kiểm tra điểm đến và đường đi trên bản đồ và quyết định lộ trình của riêng bạn. Trong khi lái xe, hãy ưu tiên đèn giao thông, biển báo và các phương tiện giao thông xung quanh, lái xe an toàn đồng thời lưu ý chỉ đường."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Before leaving, use a map to locate the destination and choose your route. While driving, keep signals, signs and surrounding traffic in view as you follow the route safely."
+            "text": "It allows you to independently set your driving route and drive independently while paying attention to other traffic."
           },
           {
             "label": "Instructor tip",
@@ -54499,13 +54499,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please check the route before departure and make your own judgments about how to drive."
+            "text": "Before you depart, check your destination and roads on a map and decide on your own route. While driving, give priority to traffic lights, signs, and surrounding traffic, and drive safely while being aware of the directions."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "出发前用地图确认目的地并自行选定路线。行驶时注意信号、标志和周围交通，安全地按路线行驶。"
+            "text": "它可以让您独立设置驾驶路线并独立驾驶，同时关注其他交通。"
           },
           {
             "label": "教练提示",
@@ -54525,13 +54525,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请在出发前查看路线，并自行判断如何驾驶。"
+            "text": "出发前，在地图上查看您的目的地和道路并决定您自己的路线。开车时，优先考虑红绿灯、标志和周围交通，在了解方向的同时安全驾驶。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Antes de sair, localize o destino no mapa e escolha o trajeto. Ao dirigir, observe sinais, placas e o trânsito ao redor enquanto segue a rota com segurança."
+            "text": "Ele permite que você defina sua rota de direção de forma independente e dirija de forma independente, prestando atenção ao outro tráfego."
           },
           {
             "label": "Dica do instrutor",
@@ -54551,13 +54551,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Por favor, verifique o trajeto antes da partida e tome suas próprias decisões sobre como dirigir."
+            "text": "Antes de partir, verifique seu destino e estradas em um mapa e decida sua própria rota. Ao dirigir, dê prioridade aos semáforos, placas e ao trânsito ao redor e dirija com segurança, estando atento às instruções."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Sebelum berangkat, gunakan peta untuk menentukan tujuan dan rute. Saat berkendara, perhatikan lampu, rambu dan lalu lintas sekitar sambil mengikuti rute dengan aman."
+            "text": "Ini memungkinkan Anda mengatur rute mengemudi secara mandiri dan mengemudi secara mandiri sambil memperhatikan lalu lintas lainnya."
           },
           {
             "label": "Poin instruktur",
@@ -54577,13 +54577,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Harap periksa rute sebelum berangkat dan pertimbangkan sendiri cara mengemudi."
+            "text": "Sebelum Anda berangkat, periksa tujuan dan jalan Anda di peta dan tentukan rute Anda sendiri. Saat mengemudi, utamakan lampu lalu lintas, rambu-rambu, dan lalu lintas di sekitarnya, dan berkendaralah dengan aman sambil tetap memperhatikan petunjuk arah."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "निस्कनुअघि नक्सामा गन्तव्य हेरी मार्ग छान्नुहोस्। चलाउँदा बत्ती, चिन्ह र वरिपरिको ट्राफिक ध्यान दिएर सुरक्षित रूपमा मार्ग पछ्याउनुहोस्।"
+            "text": "यसले तपाईंलाई स्वतन्त्र रूपमा तपाईंको ड्राइभिङ मार्ग सेट गर्न र अन्य ट्राफिकमा ध्यान दिँदै स्वतन्त्र रूपमा ड्राइभ गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -54603,13 +54603,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "प्रस्थान गर्नु अघि कृपया रुट जाँच गर्नुहोस् र कसरी ड्राइभ गर्ने भन्ने बारे आफ्नै निर्णय गर्नुहोस्।"
+            "text": "तपाईं प्रस्थान गर्नु अघि, नक्सामा आफ्नो गन्तव्य र सडकहरू जाँच गर्नुहोस् र आफ्नै मार्गमा निर्णय गर्नुहोस्। ड्राइभिङ गर्दा, ट्राफिक बत्ती, संकेतहरू, र वरपरको ट्राफिकलाई प्राथमिकता दिनुहोस्, र दिशाहरू बारे सचेत भएर सुरक्षित रूपमा ड्राइभ गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "မထွက်မီ မြေပုံတွင် ခရီးဆုံးကိုရှာ၍ လမ်းကြောင်းရွေးပါ။ မောင်းစဉ် မီးပွိုင့်၊ ဆိုင်းဘုတ်နှင့် ပတ်ဝန်းကျင်ယာဉ်ကြောကိုကြည့်ကာ လုံခြုံစွာသွားပါ။"
+            "text": "၎င်းသည် သင့်အား လွတ်လပ်စွာမောင်းနှင်သည့်လမ်းကြောင်းကို သတ်မှတ်ပြီး အခြားအသွားအလာများကို အာရုံစိုက်နေချိန်တွင် လွတ်လပ်စွာမောင်းနှင်နိုင်စေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -54629,7 +54629,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ထွက်ခွာခြင်းမပြုမီ လမ်းကြောင်းကို စစ်ဆေးပြီး မည်သို့မောင်းနှင်ရမည်ကို သင့်ကိုယ်ပိုင်ဆုံးဖြတ်ချက်များ ချမှတ်ပါ။"
+            "text": "သင်မထွက်ခွာမီ သင်၏ ဦးတည်ရာနှင့် လမ်းများကို မြေပုံပေါ်တွင် စစ်ဆေးပြီး သင့်ကိုယ်ပိုင်လမ်းကြောင်းကို ဆုံးဖြတ်ပါ။ ကားမောင်းနေစဉ်၊ မီးပွိုင့်များ၊ ဆိုင်းဘုတ်များနှင့် အနီးတစ်ဝိုက်ရှိ ယာဉ်ကြောပိတ်ဆို့မှုများကို ဦးစားပေးပါ၊ လမ်းညွှန်ချက်များကို သိရှိထားစဉ် ဘေးကင်းစွာမောင်းနှင်ပါ။"
           }
         ]
       },
@@ -55700,7 +55700,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "道路の状況と周囲の動きから、次に何が起こり得るかを考えます。危険が現れてから慌てて操作しないよう、早めに速度と間隔を調整し、必要なら停止できる余裕を作ります。"
+            "text": "他の交通とのかかわりにおける危険を的確に予測し、危険を回避する運転行動を選べるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -55720,13 +55720,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "この先の危険を予測して、早めに速度を落としてください。"
+            "text": "道路の状況と周囲の動きから、次に何が起こり得るかを考えます。危険が現れてから慌てて操作しないよう、早めに速度と間隔を調整し、必要なら停止できる余裕を作ります。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Dựa vào đường và chuyển động xung quanh, dự đoán điều có thể xảy ra. Sớm điều chỉnh tốc độ và khoảng cách để có thể dừng khi cần, tránh xử lý đột ngột."
+            "text": "Dự đoán chính xác các mối nguy hiểm khi tương tác với các phương tiện giao thông khác, cho phép bạn lựa chọn hành vi lái xe để tránh nguy hiểm."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -55746,13 +55746,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy lường trước nguy hiểm phía trước và giảm tốc độ sớm."
+            "text": "Hãy suy nghĩ về những gì có thể xảy ra tiếp theo dựa trên điều kiện đường sá và các chuyển động xung quanh. Để tránh hoảng sợ khi nguy hiểm xuất hiện, hãy điều chỉnh tốc độ và khoảng cách sớm để có thời gian dừng lại nếu cần thiết."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Use the road layout and the movement of others to anticipate what might happen next. Adjust speed and space early so you can stop if needed without a sudden reaction."
+            "text": "Accurately predicts dangers in interactions with other traffic, allowing you to choose driving behavior to avoid dangers."
           },
           {
             "label": "Instructor tip",
@@ -55772,13 +55772,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Anticipate the danger ahead and slow down early."
+            "text": "Think about what might happen next based on the road conditions and surrounding movements. To avoid panicking when danger appears, adjust your speed and spacing early to allow time to stop if necessary."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "根据道路状况和周围动态预测接下来可能发生的情况。及早调整速度和间距，留出必要时停车的余量，避免慌乱操作。"
+            "text": "准确预测与其他交通交互中的危险，让您选择驾驶行为以避免危险。"
           },
           {
             "label": "教练提示",
@@ -55798,13 +55798,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "预判前方危险，提前减速。"
+            "text": "根据路况和周围的运动，思考接下来可能发生的情况。为了避免出现危险时惊慌失措，请尽早调整速度和间距，以便在必要时有时间停下来。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Use a configuração da via e os movimentos ao redor para prever o que pode acontecer. Ajuste cedo a velocidade e a distância para poder parar se necessário."
+            "text": "Prevê com precisão os perigos nas interações com outro tráfego, permitindo que você escolha o comportamento de direção para evitar perigos."
           },
           {
             "label": "Dica do instrutor",
@@ -55824,13 +55824,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Antecipe o perigo à frente e reduza a velocidade com antecedência."
+            "text": "Pense no que pode acontecer a seguir com base nas condições da estrada e nos movimentos circundantes. Para evitar entrar em pânico quando o perigo aparecer, ajuste a velocidade e o espaçamento antecipadamente para dar tempo de parar, se necessário."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Gunakan kondisi jalan dan gerak sekitar untuk memperkirakan kejadian berikutnya. Atur kecepatan dan jarak lebih awal agar bisa berhenti bila perlu tanpa panik."
+            "text": "Secara akurat memprediksi bahaya dalam interaksi dengan lalu lintas lain, memungkinkan Anda memilih perilaku mengemudi untuk menghindari bahaya."
           },
           {
             "label": "Poin instruktur",
@@ -55850,13 +55850,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Antisipasi bahaya di depan dan kurangi kecepatan lebih awal."
+            "text": "Pikirkan tentang apa yang mungkin terjadi selanjutnya berdasarkan kondisi jalan dan pergerakan di sekitarnya. Untuk menghindari kepanikan saat bahaya muncul, sesuaikan kecepatan dan jarak Anda lebih awal agar ada waktu untuk berhenti jika perlu."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "सडकको अवस्था र वरिपरिको चालबाट अब के हुन सक्छ अनुमान गर्नुहोस्। गति र दूरी चाँडै मिलाएर आवश्यक भए रोक्न सक्ने ठाउँ राख्नुहोस्।"
+            "text": "अन्य ट्राफिकसँगको अन्तरक्रियामा खतराहरू सही रूपमा भविष्यवाणी गर्दछ, तपाईंलाई खतराहरूबाट बच्न ड्राइभिङ व्यवहार छनौट गर्न अनुमति दिन्छ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -55876,13 +55876,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "अगाडिको खतराको अनुमान गर्नुहोस् र चाँडै गति कम गर्नुहोस्।"
+            "text": "सडकको अवस्था र वरपरको आन्दोलनको आधारमा अब के हुन सक्छ भनेर सोच्नुहोस्। खतरा देखा पर्दा आतंकित हुनबाट बच्नको लागि, आवश्यक भएमा समय रोक्नको लागि आफ्नो गति र स्पेसिङ चाँडै समायोजन गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "လမ်းအခြေအနေနှင့် ပတ်ဝန်းကျင်လှုပ်ရှားမှုမှ နောက်ဘာဖြစ်နိုင်သည်ကို ခန့်မှန်းပါ။ အရှိန်နှင့်အကွာအဝေးကို စောစောညှိ၍ လိုအပ်လျှင်ရပ်နိုင်ရန် ပြင်ဆင်ပါ။"
+            "text": "အခြားအသွားအလာများနှင့် ထိတွေ့မှုများတွင် အန္တရာယ်များကို တိကျစွာ ကြိုတင်ခန့်မှန်းနိုင်ပြီး အန္တရာယ်များကို ရှောင်ရှားရန် မောင်းနှင်သည့်အပြုအမူကို ရွေးချယ်နိုင်စေမည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -55902,7 +55902,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ရှေ့မှာရှိနေတဲ့ အန္တရာယ်ကို ကြိုတင်ခန့်မှန်းပြီး စောစောစီးစီး အရှိန်လျှော့ပါ။"
+            "text": "လမ်းအခြေအနေနှင့် ပတ်ဝန်းကျင် လှုပ်ရှားမှုများအပေါ် အခြေခံ၍ နောက်ဘာဖြစ်လာနိုင်သည်ကို စဉ်းစားပါ။ အန္တရာယ် ပေါ်လာသောအခါ ထိတ်လန့်ခြင်းမှ ရှောင်ရှားရန် လိုအပ်ပါက ရပ်တန့်ရန် အချိန်ခွင့်ပြုရန် သင်၏ အမြန်နှုန်းနှင့် အကွာအဝေးကို စောစီးစွာ ချိန်ညှိပါ။"
           }
         ]
       },
@@ -57184,7 +57184,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "高速道路では速度が高く、判断や停止に長い距離が必要です。速度規制と道路状況を確認し、合流から本線走行、出口まで早めに準備して安全に通行します。"
+            "text": "高速走行の特性を知り、高速道路において安全に運転できるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -57204,13 +57204,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "速度と車間距離を保ち、早めに判断してください。"
+            "text": "高速道路では速度が高く、判断や停止に長い距離が必要です。速度規制と道路状況を確認し、合流から本線走行、出口まで早めに準備して安全に通行します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Trên cao tốc, tốc độ cao khiến việc quyết định và dừng cần quãng đường dài hơn. Tuân thủ giới hạn và tình trạng đường, chuẩn bị sớm khi nhập làn, chạy và ra cao tốc."
+            "text": "Tìm hiểu về đặc điểm của việc lái xe tốc độ cao và có thể lái xe an toàn trên đường cao tốc."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -57230,13 +57230,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Duy trì tốc độ và khoảng cách an toàn, và đưa ra quyết định sớm."
+            "text": "Đường cao tốc có tốc độ cao và cần khoảng cách xa để đưa ra quyết định và dừng lại. Kiểm tra quy định về tốc độ và tình trạng đường, chuẩn bị sớm để nhập làn, lái xe trên đường chính và thoát ra để có thể vượt an toàn."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "At highway speeds, decisions and stops take more distance. Observe speed limits and road conditions, and prepare early for merging, driving and leaving the highway."
+            "text": "Learn about the characteristics of high-speed driving and be able to drive safely on highways."
           },
           {
             "label": "Instructor tip",
@@ -57256,13 +57256,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Maintain a safe speed and distance, and make decisions early."
+            "text": "Highways have high speeds and require long distances to make decisions and stop. Check the speed regulations and road conditions, prepare early for merging, driving on the main road, and exiting so you can pass safely."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "高速行驶时判断和停车需要更长距离。遵守限速，观察路况，及早为汇入、主线行驶和驶出做好准备。"
+            "text": "了解高速行驶的特点，能够在高速公路上安全行驶。"
           },
           {
             "label": "教练提示",
@@ -57282,13 +57282,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "保持安全车速和车距，并尽早做出决定。"
+            "text": "高速公路的速度很高，需要很长的距离才能做出决定和停车。检查速度规定和路况，尽早做好并道、主路行驶、驶出的准备，确保安全通过。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "Na rodovia, decidir e parar exige mais distância. Respeite os limites e as condições da via e prepare-se cedo para entrar, circular e sair."
+            "text": "Aprenda sobre as características da direção em alta velocidade e seja capaz de dirigir com segurança nas rodovias."
           },
           {
             "label": "Dica do instrutor",
@@ -57308,13 +57308,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Mantenha uma velocidade e distância seguras e tome decisões com antecedência."
+            "text": "As rodovias têm altas velocidades e exigem longas distâncias para tomar decisões e parar. Verifique os regulamentos de velocidade e as condições da estrada, prepare-se com antecedência para a fusão, dirija na estrada principal e saia para poder passar com segurança."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Di jalan tol, kecepatan tinggi membuat jarak untuk menilai dan berhenti lebih panjang. Patuhi batas dan kondisi jalan, siapkan diri sejak awal untuk masuk, melaju dan keluar."
+            "text": "Pelajari tentang ciri-ciri mengemudi kecepatan tinggi dan dapat berkendara dengan aman di jalan raya."
           },
           {
             "label": "Poin instruktur",
@@ -57334,13 +57334,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Pertahankan kecepatan dan jarak yang aman, dan ambil keputusan sedini mungkin."
+            "text": "Jalan raya memiliki kecepatan tinggi dan memerlukan jarak yang jauh untuk mengambil keputusan dan berhenti. Periksa peraturan kecepatan dan kondisi jalan, persiapkan sejak dini untuk penggabungan, berkendara di jalan utama, dan keluar agar dapat melintas dengan aman."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "राजमार्गमा उच्च गतिले निर्णय र रोक्न बढी दूरी चाहिन्छ। गति सीमा र सडक अवस्था हेरी प्रवेश, मुख्य मार्ग र निकासका लागि चाँडै तयारी गर्नुहोस्।"
+            "text": "उच्च-स्पीड ड्राइभिङका विशेषताहरू बारे जान्नुहोस् र राजमार्गहरूमा सुरक्षित रूपमा ड्राइभ गर्न सक्षम हुनुहोस्।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -57360,13 +57360,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "सुरक्षित गति र दूरी कायम राख्नुहोस्, र चाँडै निर्णय लिनुहोस्।"
+            "text": "राजमार्गहरूको गति उच्च छ र निर्णय लिन र रोक्न लामो दूरी चाहिन्छ। गति नियमहरू र सडक अवस्थाहरू जाँच गर्नुहोस्, मर्जरको लागि चाँडै तयारी गर्नुहोस्, मुख्य सडकमा ड्राइभिङ गर्नुहोस्, र बाहिर निस्कनुहोस् ताकि तपाईं सुरक्षित रूपमा पार गर्न सक्नुहुन्छ।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "အမြန်လမ်းတွင် ဆုံးဖြတ်ရန်နှင့်ရပ်ရန် အကွာအဝေးပိုလိုသည်။ အရှိန်ကန့်သတ်ချက်နှင့် လမ်းအခြေအနေကိုကြည့်၍ ဝင်ခြင်း၊ မောင်းခြင်းနှင့်ထွက်ခြင်းအတွက် စောစောပြင်ဆင်ပါ။"
+            "text": "မြန်နှုန်းမြင့်မောင်းနှင်ခြင်း၏ ဝိသေသလက္ခဏာများကို လေ့လာပြီး အဝေးပြေးလမ်းများတွင် အန္တရာယ်ကင်းစွာ မောင်းနှင်နိုင်စေရန်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -57386,7 +57386,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ဘေးကင်းသောအမြန်နှုန်းနှင့် အကွာအဝေးကို ထိန်းသိမ်းပြီး စောစောစီးစီး ဆုံးဖြတ်ချက်များချပါ။"
+            "text": "အဝေးပြေးလမ်းများသည် အရှိန်မြင့်ပြီး ဆုံးဖြတ်ချက်များချရန်နှင့် ရပ်ရန် ဝေးကွာရန် လိုအပ်သည်။ အမြန်လမ်းစည်းကမ်းနှင့် လမ်းအခြေအနေများကို စစ်ဆေးပါ၊ ပေါင်းစည်းရန်၊ လမ်းမကြီးပေါ်တွင် မောင်းနှင်ရန်နှင့် ထွက်ရန် စောစောပြင်ဆင်ပါ။"
           }
         ]
       },
@@ -59512,7 +59512,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "地域の道路や季節によって、山道、積雪、都市高速など特に注意が必要な場面があります。道路の特徴と危険を予測し、速度や車間距離、操作の仕方を状況に合わせましょう。"
+            "text": "地域特性などからみて必要性の高い運転技能を修得します。"
           },
           {
             "label": "教官ワンポイント",
@@ -59532,13 +59532,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "道路状況に合わせて、速度と操作を調整してください。"
+            "text": "地域の道路や季節によって、山道、積雪、都市高速など特に注意が必要な場面があります。道路の特徴と危険を予測し、速度や車間距離、操作の仕方を状況に合わせましょう。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Tùy vùng và mùa, đường núi, tuyết và cao tốc đô thị có nguy cơ riêng. Dự đoán nguy hiểm và điều chỉnh tốc độ, khoảng cách, thao tác theo điều kiện."
+            "text": "Học các kỹ năng lái xe rất cần thiết dựa trên đặc điểm khu vực."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -59558,13 +59558,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy điều chỉnh tốc độ và phong cách lái xe của bạn cho phù hợp với điều kiện đường xá."
+            "text": "Tùy thuộc vào đường địa phương và mùa, có một số cảnh cần đặc biệt chú ý, chẳng hạn như đường núi, tuyết rơi và đường cao tốc đô thị. Dự đoán các đặc điểm và mối nguy hiểm trên đường và điều chỉnh tốc độ, khoảng cách bám sát cũng như khả năng di chuyển của bạn cho phù hợp với tình huống."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "Local roads and seasons bring different challenges, such as mountain bends, snow and urban expressways. Anticipate the hazards and adjust speed, distance and control to the conditions."
+            "text": "Learn driving skills that are highly needed based on regional characteristics."
           },
           {
             "label": "Instructor tip",
@@ -59584,13 +59584,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Please adjust your speed and driving style according to the road conditions."
+            "text": "Depending on the local roads and the season, there are some scenes that require special attention, such as mountain roads, snowfall, and urban highways. Anticipate road characteristics and hazards and adapt your speed, following distance, and maneuvering to the situation."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "地区和季节不同，山路、积雪和城市高速各有风险。预判道路特点，按情况调整车速、车距和操作。"
+            "text": "根据地区特点，学习急需的驾驶技能。"
           },
           {
             "label": "教练提示",
@@ -59610,13 +59610,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "请根据路况调整车速和驾驶方式。"
+            "text": "根据当地道路和季节的不同，有些场景需要特别注意，如山路、降雪、城市高速公路等。预测道路特征和危险，并根据情况调整速度、跟车距离和操纵方式。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "A região e a estação trazem desafios como serras, neve e vias expressas urbanas. Preveja riscos e ajuste velocidade, distância e comandos às condições."
+            "text": "Aprenda habilidades de direção altamente necessárias com base nas características regionais."
           },
           {
             "label": "Dica do instrutor",
@@ -59636,13 +59636,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Ajuste sua velocidade e estilo de direção de acordo com as condições da estrada."
+            "text": "Dependendo das estradas locais e da estação do ano, existem algumas cenas que requerem atenção especial, como estradas de montanha, nevascas e rodovias urbanas. Antecipe as características e perigos da estrada e adapte sua velocidade, distância de seguimento e manobras à situação."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Daerah dan musim memberi tantangan seperti jalan gunung, salju dan jalan tol kota. Antisipasi bahaya lalu sesuaikan kecepatan, jarak dan pengendalian."
+            "text": "Pelajari keterampilan mengemudi yang sangat dibutuhkan berdasarkan karakteristik daerah."
           },
           {
             "label": "Poin instruktur",
@@ -59662,13 +59662,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Harap sesuaikan kecepatan dan gaya mengemudi Anda dengan kondisi jalan."
+            "text": "Tergantung pada jalan setempat dan musim, ada beberapa pemandangan yang memerlukan perhatian khusus, seperti jalan pegunungan, hujan salju, dan jalan raya perkotaan. Antisipasi karakteristik jalan dan bahaya serta sesuaikan kecepatan, jarak tempuh, dan manuver Anda dengan situasi."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "क्षेत्र र मौसमअनुसार पहाडी मोड, हिउँ र सहरका द्रुतमार्गमा फरक जोखिम हुन्छ। जोखिम अनुमान गरी गति, दूरी र नियन्त्रण मिलाउनुहोस्।"
+            "text": "क्षेत्रीय विशेषताहरूको आधारमा अत्यधिक आवश्यक पर्ने ड्राइभिङ सीपहरू सिक्नुहोस्।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -59688,13 +59688,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "सडकको अवस्था अनुसार आफ्नो गति र ड्राइभिङ शैली समायोजन गर्नुहोस्।"
+            "text": "स्थानीय सडकहरू र मौसममा निर्भर गर्दै, त्यहाँ केही दृश्यहरू छन् जसमा विशेष ध्यान दिनुपर्छ, जस्तै पहाडी सडकहरू, हिमपात, र शहरी राजमार्गहरू। सडक विशेषताहरू र खतराहरू अनुमान गर्नुहोस् र तपाईंको गति, निम्न दूरी, र परिस्थिति अनुसार चाल अनुकूलन गर्नुहोस्।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "ဒေသနှင့်ရာသီအလိုက် တောင်လမ်း၊ နှင်းလမ်းနှင့် မြို့အမြန်လမ်းတွင် အန္တရာယ်ကွာသည်။ ကြိုတင်ခန့်မှန်း၍ အရှိန်၊ အကွာအဝေးနှင့် ထိန်းချုပ်ပုံကိုညှိပါ။"
+            "text": "ဒေသဆိုင်ရာ လက္ခဏာရပ်များအပေါ် အခြေခံ၍ အလွန်လိုအပ်သော ယာဉ်မောင်းစွမ်းရည်ကို လေ့လာပါ။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -59714,7 +59714,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "လမ်းအခြေအနေအလိုက် သင့်အမြန်နှုန်းနှင့် မောင်းနှင်မှုပုံစံကို ချိန်ညှိပါ။"
+            "text": "ဒေသလမ်းများနှင့် ရာသီပေါ် မူတည်၍ တောင်လမ်းများ၊ နှင်းကျခြင်းနှင့် မြို့ပြအဝေးပြေးလမ်းမကြီးများကဲ့သို့ အထူးဂရုပြုရမည့် မြင်ကွင်းအချို့ရှိပါသည်။ လမ်းသွင်ပြင်လက္ခဏာများနှင့် အန္တရာယ်များကို ကြိုတင်ခန့်မှန်းပြီး သင်၏အမြန်နှုန်း၊ အကွာအဝေးနောက်လိုက်၊ နှင့် လမ်းကြောင်းအတိုင်း လိုက်လျောညီထွေဖြစ်အောင် လုပ်ဆောင်ပါ။"
           }
         ]
       },
@@ -60996,7 +60996,7 @@ const MOBILE_ITEMS = [
         "ja": [
           {
             "label": "説明",
-            "text": "みきわめは第2段階の技能が身についているかを指導員が総合的に確認する時間です。道路や交通に合わせ、自分で判断して安全かつ円滑に運転します。結果は良好または不良で、不足があれば必要な教習を受けて再確認します。"
+            "text": "第２段階の内容全般について、道路や交通の状況にすばやく対応して、安全・円滑かつ自主的な運転ができるようにします。"
           },
           {
             "label": "教官ワンポイント",
@@ -61016,13 +61016,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教習で使う一言",
-            "text": "周囲を広く見て、自分で判断しながら運転してください。"
+            "text": "みきわめは第2段階の技能が身についているかを指導員が総合的に確認する時間です。道路や交通に合わせ、自分で判断して安全かつ円滑に運転します。結果は良好または不良で、不足があれば必要な教習を受けて再確認します。"
           }
         ],
         "vi": [
           {
             "label": "Giải thích",
-            "text": "Buổi kiểm tra cuối giai đoạn đánh giá tổng thể kỹ năng giai đoạn 2. Tự quyết định để lái an toàn, êm theo đường và giao thông. Kết quả đạt hoặc chưa đạt; nếu cần, học thêm rồi kiểm tra lại."
+            "text": "Về nội dung chung của giai đoạn thứ hai, người lái xe sẽ có khả năng phản ứng nhanh với các điều kiện đường xá, giao thông và lái xe an toàn, êm ái và độc lập."
           },
           {
             "label": "Lời khuyên của giáo viên",
@@ -61042,13 +61042,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Câu nói dùng khi dạy lái",
-            "text": "Hãy quan sát xung quanh cẩn thận và lái xe trong khi tự đưa ra phán đoán của mình."
+            "text": "Giai đoạn cuối cùng là thời điểm người hướng dẫn kiểm tra toàn diện xem học sinh đã tiếp thu được các kỹ năng của giai đoạn thứ hai hay chưa. Lái xe an toàn và thuận lợi bằng cách tự đưa ra quyết định dựa trên đường đi và giao thông. Kết quả dù tốt hay xấu, nếu có bất kỳ thiếu sót nào, chúng tôi sẽ tiến hành đào tạo cần thiết và xác nhận lại."
           }
         ],
         "en": [
           {
             "label": "Explanation",
-            "text": "The final lesson check assesses your overall second-stage skills. Make your own safe, smooth decisions for the road and traffic. The result is satisfactory or unsatisfactory; if needed, take further lessons and be checked again."
+            "text": "Regarding the general contents of the second stage, the driver will be able to quickly respond to road and traffic conditions and drive safely, smoothly, and independently."
           },
           {
             "label": "Instructor tip",
@@ -61068,13 +61068,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Useful instruction phrase",
-            "text": "Look around carefully and drive while making your own judgments."
+            "text": "The final stage is the time when the instructor comprehensively checks whether the student has acquired the skills for the second stage. Drive safely and smoothly by making your own decisions based on the road and traffic. The results are good or bad, and if there are any deficiencies, we will take the necessary training and reconfirm."
           }
         ],
         "zh": [
           {
             "label": "说明",
-            "text": "阶段末的教学效果确认综合观察第二阶段技能。根据道路和交通自主判断，安全平顺驾驶。结果分为良好或不良，必要时补课后再次确认。"
+            "text": "第二阶段的总体内容是驾驶员能够快速响应道路和交通状况，安全、平稳、独立地驾驶。"
           },
           {
             "label": "教练提示",
@@ -61094,13 +61094,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "教习中常用一句话",
-            "text": "仔细观察周围环境，边开车边做出自己的判断。"
+            "text": "最后阶段是导师全面检查学生是否掌握了第二阶段技能的时候。根据道路和交通情况做出自己的决定，安全、平稳地驾驶。结果有好有坏，如有不足，我们会进行必要的培训并重新确认。"
           }
         ],
         "pt": [
           {
             "label": "Explicação",
-            "text": "A verificação final avalia o conjunto das habilidades da segunda etapa. Decida por conta própria e dirija com segurança e fluidez conforme a via e o trânsito. O resultado é satisfatório ou insatisfatório; se necessário, faça aulas adicionais e nova verificação."
+            "text": "Relativamente ao conteúdo geral da segunda fase, o condutor será capaz de responder rapidamente às condições da estrada e do trânsito e conduzir de forma segura, suave e independente."
           },
           {
             "label": "Dica do instrutor",
@@ -61120,13 +61120,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Frase útil na instrução",
-            "text": "Observe atentamente o ambiente ao redor e dirija, fazendo suas próprias avaliações."
+            "text": "A etapa final é o momento em que o instrutor verifica de forma abrangente se o aluno adquiriu as habilidades para a segunda etapa. Dirija com segurança e tranquilidade, tomando suas próprias decisões com base na estrada e no trânsito. Os resultados são bons ou ruins, e caso haja alguma deficiência, faremos o treinamento necessário e reconfirmaremos."
           }
         ],
         "id": [
           {
             "label": "Penjelasan",
-            "text": "Pemeriksaan akhir menilai seluruh keterampilan tahap kedua. Ambil keputusan sendiri sesuai jalan dan lalu lintas agar aman dan lancar. Hasilnya baik atau belum baik; bila perlu, ikuti pelajaran tambahan lalu diperiksa lagi."
+            "text": "Mengenai isi umum tahap kedua, pengemudi akan dapat cepat merespon kondisi jalan dan lalu lintas serta berkendara dengan aman, lancar, dan mandiri."
           },
           {
             "label": "Poin instruktur",
@@ -61146,13 +61146,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "Ungkapan saat pelajaran",
-            "text": "Perhatikan lingkungan sekitar dengan saksama dan mengemudilah sambil membuat penilaian sendiri."
+            "text": "Tahap terakhir adalah saat instruktur memeriksa secara menyeluruh apakah siswa telah memperoleh keterampilan untuk tahap kedua. Berkendara dengan aman dan lancar dengan membuat keputusan sendiri berdasarkan jalan dan lalu lintas. Hasilnya baik atau buruk, dan jika ada kekurangan, kami akan mengikuti pelatihan yang diperlukan dan konfirmasi ulang."
           }
         ],
         "ne": [
           {
             "label": "व्याख्या",
-            "text": "अन्तिम जाँचले दोस्रो चरणका सीप समग्रमा हेर्छ। सडक र ट्राफिकअनुसार आफैँ निर्णय गरी सुरक्षित र सहज चलाउनुहोस्। नतिजा राम्रो वा अपर्याप्त हुन्छ। आवश्यक भए थप सिकेर फेरि जाँच गरिन्छ।"
+            "text": "दोस्रो चरणको सामान्य सामग्रीको सन्दर्भमा, चालकले सडक र ट्राफिक अवस्थाहरूमा छिटो प्रतिक्रिया दिन र सुरक्षित, सहज र स्वतन्त्र रूपमा ड्राइभ गर्न सक्षम हुनेछ।"
           },
           {
             "label": "प्रशिक्षकको सुझाव",
@@ -61172,13 +61172,13 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "प्रशिक्षणमा प्रयोग हुने वाक्य",
-            "text": "वरिपरि ध्यानपूर्वक हेर्नुहोस् र आफ्नै निर्णय लिँदै गाडी चलाउनुहोस्।"
+            "text": "अन्तिम चरण भनेको समय हो जब प्रशिक्षकले विद्यार्थीले दोस्रो चरणको लागि सीपहरू हासिल गरेको छ कि छैन भनेर व्यापक रूपमा जाँच गर्दछ। सडक र ट्राफिकमा आधारित आफ्नै निर्णयहरू गरेर सुरक्षित र सहज रूपमा ड्राइभ गर्नुहोस्। नतिजा राम्रो वा नराम्रो छ, र यदि त्यहाँ कुनै कमी छ भने, हामी आवश्यक प्रशिक्षण लिन्छौं र पुन: पुष्टि गर्नेछौं।"
           }
         ],
         "my": [
           {
             "label": "ရှင်းလင်းချက်",
-            "text": "နောက်ဆုံးသင်ကြားမှုစစ်ဆေးခြင်းက ဒုတိယအဆင့်ကျွမ်းကျင်မှုအားလုံးကို ခြုံငုံစစ်သည်။ လမ်းနှင့်ယာဉ်ကြောအလိုက် ကိုယ်တိုင်ဆုံးဖြတ်၍ လုံခြုံချောမွေ့စွာမောင်းပါ။ ရလဒ်က ကောင်း သို့မဟုတ် မလုံလောက်ဖြစ်ပြီး လိုအပ်လျှင် ထပ်သင်၍ ပြန်စစ်သည်။"
+            "text": "ဒုတိယအဆင့်၏ ယေဘူယျအကြောင်းအရာများနှင့် ပတ်သက်၍ ယာဉ်မောင်းသည် လမ်းနှင့် ယာဉ်ကြောအခြေအနေများကို လျင်မြန်စွာ တုံ့ပြန်နိုင်ပြီး ဘေးကင်း၊ ချောမွေ့စွာနှင့် လွတ်လပ်စွာ မောင်းနှင်နိုင်မည်ဖြစ်သည်။"
           },
           {
             "label": "နည်းပြအကြံပြုချက်",
@@ -61198,7 +61198,7 @@ const MOBILE_ITEMS = [
           },
           {
             "label": "သင်ခန်းစာတွင်သုံးသောစကား",
-            "text": "ပတ်ဝန်းကျင်ကို သေချာကြည့်ပြီး ကိုယ်တိုင်ဆုံးဖြတ်ချက်ချရင်း မောင်းနှင်ပါ။"
+            "text": "နောက်ဆုံးအဆင့်သည် ကျောင်းသားသည် ဒုတိယအဆင့်အတွက် ကျွမ်းကျင်မှုရှိမရှိကို ဆရာမှ ပြည့်စုံစွာ စစ်ဆေးသည့်အချိန်ဖြစ်သည်။ လမ်းနှင့် ယာဉ်ကြောအသွားအလာပေါ်မူတည်၍ သင့်ကိုယ်ပိုင်ဆုံးဖြတ်ချက်များချခြင်းဖြင့် ဘေးကင်းပြီး ချောမွေ့စွာမောင်းနှင်ပါ။ ရလဒ်များသည် ကောင်းသည်ဖြစ်စေ၊ ဆိုးသည်ဖြစ်စေ ချို့ယွင်းချက်များရှိပါက လိုအပ်သော လေ့ကျင့်မှုများ ပြုလုပ်ပြီး ပြန်လည်အတည်ပြုပါမည်။"
           }
         ]
       },
